@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Document</title>
+		<link rel="stylesheet" href="https://www.cibil.com/content/dam/cibil/consumer/home/bootstrap.css">
+
+		<style>
+			@charset "UTF-8";
+
+			@font-face {
+				font-family: Intro Bold;
+				src: url("../font/Intro-Bold.eot");
+				src: local("☺"), url("../fonts/Intro-Bold.woff") format("woff"), url("../fonts/Intro-Bold.ttf") format("truetype"), url("../fonts/Intro-Bold.svg") format("svg");
+				font-weight: bold;
+				font-style: normal;
+			}
+
+			@font-face {
+				font-family: Intro Book;
+				src: url("../fonts/Intro-Book.eot");
+				src: local("☺"), url("../fonts/Intro-Book.woff") format("woff"), url("../fonts/Intro-Book.ttf") format("truetype"), url("../fonts/Intro-Book.svg") format("svg");
+				font-weight: normal;
+				font-style: normal;
+			}
+
+			@font-face {
+				font-family: "Intro-Light";
+				src: url("../fonts/Intro-Light.eot");
+				src: local("☺"), url("../fonts/Intro-Light.woff") format("woff"), url("../fonts/Intro-Light.ttf") format("truetype"), url("../fonts/Intro-Light.svg") format("svg");
+				font-weight: normal;
+				font-style: normal;
+			}
+
+			@font-face {
+				font-family: Intro Regular;
+				src: url("../fonts/Intro-Regular.eot");
+				src: local("☺"), url("../fonts/Intro-Regular.woff") format("woff"), url("../fonts/Intro-Regular.ttf") format("truetype"), url("../fonts/Intro-Regular.svg") format("svg");
+				font-weight: normal;
+				font-style: normal;
+			}
+
+			/* discover css */
+			.discover {
+				background-color: #F7F9FA;
+				padding: 72px 0;
+			}
+
+			.discover-title {
+				text-align: center;
+				font-family: "Intro Bold";
+				font-size: 28px;
+				font-weight: 700;
+				color: #000;
+				margin-bottom: 52px;
+			}
+
+			.discover-card {
+				padding: 40px;
+				border: 1px solid #E6E6E6;
+				border-radius: 16px;
+				background-color: #fff;
+				height: 100%;
+				position: relative;
+			}
+
+			@media (max-width: 768px) {
+				.discover-card {
+					height: inherit;
+					margin-bottom: 20px;
+					padding: 24px;
+				}
+			}
+
+			.discover-card::before {
+				position: absolute;
+				content: "";
+				width: 147px;
+				height: 75px;
+				top: 0;
+				right: 18px;
+				background-repeat: no-repeat;
+				background-size: contain;
+				background-position: center;
+			}
+
+			@media (max-width: 768px) {
+				.discover-card::before {
+					width: 118px;
+					height: 59px;
+				}
+			}
+
+			.discover-card.individuals::before {
+				background-image: url("./Individual.svg");
+			}
+
+			.discover-card.business::before {
+				background-image: url("./businesses.svg");
+			}
+
+			.discover-card-title {
+				font-size: 24px;
+				line-height: 32px;
+				font-weight: 700;
+				font-family: "Intro Bold";
+				color: #000;
+				margin-bottom: 8px;
+			}
+
+			@media (max-width: 768px) {
+				.discover-card-title {
+					font-size: 16px;
+					line-height: 20px;
+				}
+			}
+
+			.discover-card-desc {
+				font-size: 16px;
+				line-height: 24px;
+				font-weight: 400;
+				font-family: "Intro";
+				color: #222;
+				max-width: 377px;
+			}
+
+			@media (max-width: 768px) {
+				.discover-card-desc {
+					font-size: 14px;
+					line-height: 21px;
+				}
+			}
+
+			.discover-card-bottom {
+				padding-top: 32px;
+				margin-top: 32px;
+				position: relative;
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 16px;
+			}
+
+			@media (max-width: 768px) {
+				.discover-card-bottom {
+					flex-direction: column;
+				}
+			}
+
+			.discover-card-bottom::before {
+				position: absolute;
+				content: "";
+				top: 0;
+				left: 0;
+				width: 180px;
+				height: 1px;
+				background-color: #FCD800;
+			}
+
+			.discover-card-bottom+P {
+				margin-top: 16px;
+			}
+
+			.discover-card-bottom .cta-item {
+				flex: 1;
+			}
+
+			@media (max-width: 768px) {
+				.discover-card-bottom .cta-item {
+					width: 100%;
+				}
+			}
+
+			.discover-card-bottom .cta-item-label {
+				color: #262626;
+				text-align: center;
+				font-family: "Intro";
+				font-size: 12px;
+				font-weight: 400;
+				margin-bottom: 8px;
+			}
+
+			.discover-card-bottom .custom-border-btn {
+				padding: 13px 34px;
+				border: 1px solid #004364;
+				border-radius: 50px;
+				font-family: Intro;
+				font-size: 16px;
+				font-weight: 400;
+				line-height: 24px;
+				text-transform: capitalize;
+				text-decoration: none;
+				text-align: center;
+				color: #004364;
+				display: block;
+			}
+
+			.discover-card-info {
+				font-family: "Intro";
+				font-size: 16px;
+				line-height: 24px;
+				color: #222;
+			}
+
+			.discover-card-info a {
+				color: #004364;
+				text-decoration: underline;
+			}
+
+			/*# sourceMappingURL=style.css.map */
+		</style>
+	</head>
+
+	<body>
+		<section class="discover">
+			<div class="container">
+				<h2 class="discover-title">Discover how to manage your credit health effectively</h2>
+				<div class="row">
+					<div class="col-md-6">
+						<div class="discover-card individuals">
+							<p class="discover-card-title">Individuals</p>
+							<p class="discover-card-desc">If you are someone who has applied for loan or credit card.</p>
+							<div class="discover-card-bottom">
+								<div class="cta-item">
+									<p class="cta-item-label">Already have a CIBIL Account?</p>
+									<a href="#" class="custom-border-btn blue">Login</a>
+								</div>
+								<div class="cta-item">
+									<p class="cta-item-label">Here for the first time?</p>
+									<a href="#" class="custom-border-btn blue">Sign Up</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6">
+						<div class="discover-card business mb-0">
+							<p class="discover-card-title">Businesses</p>
+							<p class="discover-card-desc">If you are a business entity like MSME, sole proprietor or enterprises, who has applied for loan/credit cards.</p>
+							<div class="discover-card-bottom">
+								<div class="cta-item">
+									<p class="cta-item-label">Already have a CIBIL Account?</p>
+									<a href="#" class="custom-border-btn blue">Login</a>
+								</div>
+								<div class="cta-item">
+									<p class="cta-item-label">Here for the first time?</p>
+									<a href="#" class="custom-border-btn blue">Sign Up</a>
+								</div>
+							</div>
+							<p class="discover-card-info">If you have subscribed to your Company Credit Report on or before 31st March 2024, <a href="#">Click Here To Login</a> to your account</p>
+						</div>
+					</div>
+				</div>
+		</section>
+	</body>
+
+</html>

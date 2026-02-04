@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="x-apple-disable-message-reformatting">
+        <link rel="apple-touch-icon" sizes="180x180" href="https://ajency.github.io/cibil-dashboard-paid//favicons/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="https://ajency.github.io/cibil-dashboard-paid//favicons/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="https://ajency.github.io/cibil-dashboard-paid//favicons/favicon-16x16.png">
+        <link rel="manifest" href="https://ajency.github.io/cibil-dashboard-paid//favicons/site.webmanifest">
+        <title itemprop="name">Score Report | Cibil Dashboard</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="../../css/tu-main.css">
+        <link rel="stylesheet" href="../../css/style.css">
+        <link rel="stylesheet" href="../../css/style-report-file.css">
+    </head>
+
+    <body class="score-report">
+        <div class="main-container score-report" style="justify-content: center;">
+            <div class="page-container" style="max-width: 1008px;">
+                <div class="pagewidth mt-5 my-4">
+                    <div class="bar">
+                        <img class="bar-image" src="../../images/static-images/header-logo-image-report-file.svg">
+                    </div>
+                </div>
+                <div class="pagewidth mb-4 mt-3">
+                    <div class="header-info d-flex justify-content-between">
+                        <div>
+                            <h3>CIBIL Report</h3>
+                            <h4>Hello, Rahul Kumar Varma</h4>
+                        </div>
+                        <div class="num&date d-flex flex-column align-items-end">
+                            <span>Control Number : 3,865,813,852</span>
+                            <span>Date : 02/02/2023</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="simulator_sec">
+                    <div class="smilator_wraper row pb-4 flex-nowrap">
+                        <div class="simulator col-3">
+                            <div class="score-bar">
+                                <div class="bar">
+                                    <img class="bar-image" src="../../images/static-images/simulator.svg" width="164" height="82px">
+                                    <div class="score-pointer">
+                                        <div class="score-pointer__wraper">
+                                            <div class="pointer-image-wrap">
+                                                <img class="pointer-image" src="../../images/static-images/simulator-pointer.svg">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="score-point-wrap">
+                                    <p class="cibil-score">736</p>
+                                    <a class="score-points body" href="#cibil-score-history">
+                                        <div class="score-points__wraper">
+                                            <span class="point">0</span> Pts
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-9 simulator_info d-flex flex-column pl-4 py-2">
+                            <h3>Hello, Rahul L.</h3>
+                            <div class="simulator_info_details">
+                                <p>Your CIBIL Score is <b>736</b> as of 02/02/2023</p>
+                                <p class="pdesktop">
+                                    CIBIL Score is a 3 digit numeric summary of your credit history &
+                                    ranges from 300 to 900.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="pmobile">
+                        CIBIL Score is a 3 digit numeric summary of your credit history &
+                        ranges from 300 to 900.
+                    </p>
+                    <div class="simulator_content">
+                        <p>
+                            This section reflects your CIBIL Score, which is widely used by loan
+                            providers to evaluate loan applications. Your score ranges between 300 and
+                            900, and is calculated based on the information available in the
+                            "Accounts" and "Enquiry"section of your CIBIL Report. The closer your
+                            score is to 900, the more confidence the lender will have in your ability
+                            to repay the loan. Higher your score, the better chances of your
+                            application getting approved.<br />
+                            Please note in some cases you might be displayed a CIBIL Score of "NH*
+                            which indicates one of the following 3 things:<br>
+                            1. You have a credit card or loan account, but no credit activity in the last three years.<br>
+                            2. Lenders may have made enquiries, but you do not have any credit activity.<br>
+                            3. You only have add-on credit cards, and no credit exposure.
+                        </p>
+                    </div>
+                </div> -->
+                <div class="modal" id="thankYouPopup" tabindex="-1" role="dialog" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered" role="document">
+                        <div class="modal-content">
+                            <div class="no-title modal-header">
+                                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                    <span aria-hidden="true"><img src="../../images/static-images/close-icon.svg" alt=""></span>
+                                </button>
+                            </div>
+                            <div class="modal-body">
+                                <img src="../../images/static-images/checkmark-green-filled.svg" alt="" class="icon">
+                                <p class="h2">Thank you for your interest</p>
+                                <p class="body-medium">Your request has been forwarded to the financial institution and they will get in touch with you shortly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="report-profile">
+                    <div class="report-table ">
+                        <p class="table-title">Personal Details</p>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Name</span>
+                                <span class="item-text">Rahul Kumar Varma</span>
+                            </p>
+                            <p class="table-item half ">
+                                <span class="item-head">Date of Birth</span>
+                                <span class="item-text">14/07/1963</span>
+                            </p>
+                            <p class="table-item half ">
+                                <span class="item-head">Gender</span>
+                                <span class="item-text">Male</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="report-table ">
+                        <p class="table-title">Identification Details</p>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Identification Type</span>
+                                <span class="item-text">Income Tax PAN Card(e)</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">ID Number</span>
+                                <span class="item-text">BIMPB8931P</span>
+                            </p>
+                            <p class="table-item half ">
+                                <span class="item-head">Issue Date</span>
+                                <span class="item-text">--</span>
+                            </p>
+                            <p class="table-item half ">
+                                <span class="item-head">Expiry Date</span>
+                                <span class="item-text">--</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="report-table table-light">
+                        <p class="table-title">Address Details</p>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Address</span>
+                                <span class="item-text">1st Floor, Panjim Convention Center, Vistar Estates, Mala, Rua de Ourém, Neugi Nagar, Panaji, Goa 403001</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Category</span>
+                                <span class="item-text">Residence Address</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Residence Code</span>
+                                <span class="item-text">--</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date Reported</span>
+                                <span class="item-text">11/02/2021</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Address</span>
+                                <span class="item-text">NH 66, Alto Porvorim, Pilerne, Goa 403521</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Category</span>
+                                <span class="item-text">Office Address</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Residence Code</span>
+                                <span class="item-text">--</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date Reported</span>
+                                <span class="item-text">11/02/2021</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="report-table table-light">
+                        <p class="table-title">Contact Details</p>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Number Type</span>
+                                <span class="item-text">Office Phone (e)</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Number</span>
+                                <span class="item-text">987654321</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Extension</span>
+                                <span class="item-text">--</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Number Type</span>
+                                <span class="item-text">Personal Number (e)</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Number</span>
+                                <span class="item-text">786543216</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Extension</span>
+                                <span class="item-text">--</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Number Type</span>
+                                <span class="item-text">Office Phone (e)</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Number</span>
+                                <span class="item-text">987654321</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Telephone Extension</span>
+                                <span class="item-text">--</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="report-table table-light">
+                        <p class="table-title">Email Details</p>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Email ID</span>
+                                <span class="item-text">rahul@gmail.com</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Email ID</span>
+                                <span class="item-text">rahul10@gmail.com</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="report-table ">
+                        <p class="table-title">employment Details</p>
+                        <div class="table-content">
+                            <p class="table-item half ">
+                                <span class="item-head">Account Type</span>
+                                <span class="item-text">Loan</span>
+                            </p>
+                            <p class="table-item half ">
+                                <span class="item-head">Date Reported</span>
+                                <span class="item-text">21/10/2021</span>
+                            </p>
+                            <p class="table-item half ">
+                                <span class="item-head">Occupation</span>
+                                <span class="item-text">General Manager</span>
+                            </p>
+                            <p class="table-item half ">
+                                <span class="item-head">Income</span>
+                                <span class="item-text">₹80,000</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Monthly / Annual Income Indicator</span>
+                                <span class="item-text">₹40,000</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Net / Gross Income Indicator</span>
+                                <span class="item-text">₹80,000</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <p class="section-heading section-heading-small">ALL ACCOUNTS</p>
+                <div class="accounts-container open_accounts">
+                    <p class="account_status">OPEN ACCOUNTS</p>
+                    <div class="account-body">
+                        <div class="accordion accountsAccordion" id="accountsAccordion1">
+                            <div class="card">
+                                <div class="account-head columnStyle">
+                                    <p class="head-col">Member Name</p>
+                                    <p class="head-col">Account Type</p>
+                                    <p class="head-col">Account Number</p>
+                                    <p class="head-col">Ownership</p>
+                                </div>
+                                <div class="card-header " id="heading0">
+                                    <div class="card-header-link columnStyle" data-toggle="collapse" data-target="#collapse0" aria-expanded="false" aria-controls="collapse0">
+                                        <p class="head-col"><b>HDFC Bank</b></p>
+                                        <p class="head-col">Consumer Loan</p>
+                                        <p class="head-col">0000036115055594465</p>
+                                        <p class="head-col">Individual</p>
+                                    </div>
+                                </div>
+                                <div id="collapse0" class="collapse account-collapse show" aria-labelledby="heading0" data-parent="#accountsAccordion1">
+                                    <div class="card-body">
+                                        <div class="clear-dues-bar">
+                                            <div class="under-dispute">
+                                                <div class="under-dispute-text hairline">
+                                                    <img src="../../images/static-images/under-dispute.svg" alt="" class="icon">
+                                                    <div class="text-container">
+                                                        <p class="text-row hairline"><b>Account information under dispute</b></p>
+                                                        <p class="text-row hairline"><b>CIBIL Remarks:</b> Multiple Disputes in Account (TL) Segment</p>
+                                                        <p class="text-row hairline"><b>Dispute Date:</b> 17/07/2022</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body__wraper">
+                                            <ul class="nav nav-pills" id="pills-tab" role="tablist">
+                                                <li class="nav-item" role="presentation">
+                                                    <button class="nav-link active" id="acDetails-0-tab" data-toggle="pill" data-target="#acDetails-0" type="button" role="tab" aria-controls="acDetails-0" aria-selected="true">account details</button>
+                                                </li>
+                                            </ul>
+                                            <div class="tab-content" id="pills-tabContent">
+                                                <div class="tab-pane fade show active" id="acDetails-0" role="tabpanel" aria-labelledby="acDetails-0-tab">
+                                                    <div class="detail-row">
+                                                        <span>Credit Limit</span><span>₹56,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>High Credit</span><span>₹1,00,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Current Balance</span><span>₹20,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Cash Limit</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Amount Overdue</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Rate of Interest</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Repayment Tenure</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>EMI Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Payment Frequency</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Actual Payment Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Opened / Disbursed</span><span>04/10/2021</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Closed</span><span>--</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date of Last Payment</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Reported and Certified</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Value of Collateral</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Type of Collateral</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Suit - Filed / Willful Default</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Credit Facility Status</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Written-off Amount (Total)</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Written-off Amount (Principal)</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Settlement Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body__wraper">
+                                            <ul class="nav nav-pills withBorder" id="pills-tab" role="tablist">
+                                                <li class="nav-item" role="presentation">
+                                                    <button class="nav-link active" id="paymentStatus-0-tab" data-toggle="pill" data-target="#paymentStatus-0" type="button" role="tab" aria-controls="paymentStatus-0" aria-selected="false">payment status</button>
+                                                </li>
+                                            </ul>
+                                            <div class="tab-content" id="pills-tabContent">
+                                                <div class="tab-pane fade active show" id="paymentStatus-0" role="tabpanel" aria-labelledby="paymentStatus-0-tab">
+                                                    <div class="dates">
+                                                        <div class="date">
+                                                            <p class="bold-title">Payment Start Date</p>
+                                                            01/04/2021
+                                                        </div>
+                                                        <div class="date">
+                                                            <p class="bold-title">Payment End Date</p>
+                                                            01/08/2021
+                                                        </div>
+                                                    </div>
+                                                    <div class="history">
+                                                        <p class="bold-title">Payment History</p>
+                                                        <div class="detail-row">
+                                                            <span>August 2021</span><span>₹0.00</span>
+                                                        </div>
+                                                        <div class="detail-row">
+                                                            <span>July 2021</span><span>₹0.00</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="shortforms">
+                                                        <span><b>STD</b>: Standard</span><span><b>DBT</b>: Doubtful</span><span><b>###</b>: Number of Days Past Due</span><span><b>SMA</b>: Special Mention Account</span><span><b>SUB</b>: Substandard</span><span><b>LSS</b>: Loss</span><span><b>XXX</b>: Not Reported</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="account-head columnStyle">
+                                    <p class="head-col">Member Name</p>
+                                    <p class="head-col">Account Type</p>
+                                    <p class="head-col">Account Number</p>
+                                    <p class="head-col">Ownership</p>
+                                </div>
+                                <div class="card-header " id="heading1">
+                                    <div class="card-header-link columnStyle" data-toggle="collapse" data-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                                        <p class="head-col"><b>Axis Bank</b></p>
+                                        <p class="head-col">Home Loan</p>
+                                        <p class="head-col">0937948700028378900</p>
+                                        <p class="head-col">Joint</p>
+                                    </div>
+                                </div>
+                                <div id="collapse1" class="collapse account-collapse show" aria-labelledby="heading1" data-parent="#accountsAccordion1">
+                                    <div class="card-body">
+                                        <div class="clear-dues-bar">
+                                            <div class="under-dispute">
+                                                <div class="under-dispute-text hairline">
+                                                    <img src="../../images/static-images/under-dispute.svg" alt="" class="icon">
+                                                    <div class="text-container">
+                                                        <p class="text-row hairline"><b>Account information under dispute</b></p>
+                                                        <p class="text-row hairline"><b>CIBIL Remarks:</b> Multiple Disputes in Account (TL) Segment</p>
+                                                        <p class="text-row hairline"><b>Dispute Date:</b> 17/07/2022</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body__wraper">
+                                            <ul class="nav nav-pills" id="pills-tab" role="tablist">
+                                                <li class="nav-item" role="presentation">
+                                                    <button class="nav-link active" id="acDetails-1-tab" data-toggle="pill" data-target="#acDetails-1" type="button" role="tab" aria-controls="acDetails-1" aria-selected="true">account details</button>
+                                                </li>
+                                            </ul>
+                                            <div class="tab-content" id="pills-tabContent">
+                                                <div class="tab-pane fade show active" id="acDetails-1" role="tabpanel" aria-labelledby="acDetails-1-tab">
+                                                    <div class="detail-row">
+                                                        <span>Credit Limit</span><span>₹56,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>High Credit</span><span>₹1,00,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Current Balance</span><span>₹20,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Cash Limit</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Amount Overdue</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Rate of Interest</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Repayment Tenure</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>EMI Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Payment Frequency</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Actual Payment Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Opened / Disbursed</span><span>04/10/2021</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Closed</span><span>--</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date of Last Payment</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Reported and Certified</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Value of Collateral</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Type of Collateral</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Suit - Filed / Willful Default</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Credit Facility Status</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Written-off Amount (Total)</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Written-off Amount (Principal)</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Settlement Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body__wraper">
+                                            <ul class="nav nav-pills withBorder" id="pills-tab" role="tablist">
+                                                <li class="nav-item" role="presentation">
+                                                    <button class="nav-link active" id="paymentStatus-1-tab" data-toggle="pill" data-target="#paymentStatus-1" type="button" role="tab" aria-controls="paymentStatus-1" aria-selected="false">payment status</button>
+                                                </li>
+                                            </ul>
+                                            <div class="tab-content" id="pills-tabContent">
+                                                <div class="tab-pane fade active show" id="paymentStatus-1" role="tabpanel" aria-labelledby="paymentStatus-1-tab">
+                                                    <div class="dates">
+                                                        <div class="date">
+                                                            <p class="bold-title">Payment Start Date</p>
+                                                            01/04/2021
+                                                        </div>
+                                                        <div class="date">
+                                                            <p class="bold-title">Payment End Date</p>
+                                                            01/08/2021
+                                                        </div>
+                                                    </div>
+                                                    <div class="history">
+                                                        <p class="bold-title">Payment History</p>
+                                                        <div class="detail-row">
+                                                            <span>August 2021</span><span>₹0.00</span>
+                                                        </div>
+                                                        <div class="detail-row">
+                                                            <span>July 2021</span><span>₹0.00</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="shortforms">
+                                                        <span>STD: Standard</span><span>DBT: Doubtful</span><span>###: Number of Days Past Due</span><span>SMA: Special Mention Account</span><span>SUB: Substandard</span><span>LSS: Loss</span><span>XXX: Not Reported</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="accounts-container closed_accounts">
+                    <p class="account_status">CLOSED ACCOUNTS</p>
+                    <div class="account-head columnStyle">
+                        <p class="head-col">Member Name</p>
+                        <p class="head-col">Account Type</p>
+                        <p class="head-col">Account Number</p>
+                        <p class="head-col">Ownership</p>
+                    </div>
+                    <div class="account-body">
+                        <div class="accordion accountsAccordion" id="accountsAccordion2">
+                            <div class="card">
+                                <div class="card-header " id="heading-0">
+                                    <div class="card-header-link columnStyle" data-toggle="collapse" data-target="#collapse-0" aria-expanded="false" aria-controls="collapse-0">
+                                        <p class="head-col"><b>HDFC Bank</b></p>
+                                        <p class="head-col">Consumer Loan</p>
+                                        <p class="head-col">0000036115055594465</p>
+                                        <p class="head-col">Individual</p>
+                                    </div>
+                                </div>
+                                <div id="collapse-0" class="collapse account-collapse show" aria-labelledby="heading-0" data-parent="#accountsAccordion2">
+                                    <div class="card-body">
+                                        <div class="clear-dues-bar">
+                                            <div class="under-dispute">
+                                                <div class="under-dispute-text hairline">
+                                                    <img src="../../images/static-images/under-dispute.svg" alt="" class="icon">
+                                                    <div class="text-container">
+                                                        <p class="text-row hairline"><b>Account information under dispute</b></p>
+                                                        <p class="text-row hairline"><b>CIBIL Remarks:</b> Multiple Disputes in Account (TL) Segment</p>
+                                                        <p class="text-row hairline"><b>Dispute Date:</b> 17/07/2022</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body__wraper">
+                                            <ul class="nav nav-pills" id="pills-tab" role="tablist">
+                                                <li class="nav-item" role="presentation">
+                                                    <button class="nav-link active" id="acDetails--0-tab" data-toggle="pill" data-target="#acDetails--0" type="button" role="tab" aria-controls="acDetails--0" aria-selected="true">account details</button>
+                                                </li>
+                                            </ul>
+                                            <div class="tab-content" id="pills-tabContent">
+                                                <div class="tab-pane fade show active" id="acDetails--0" role="tabpanel" aria-labelledby="acDetails--0-tab">
+                                                    <div class="detail-row">
+                                                        <span>Credit Limit</span><span>₹56,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>High Credit</span><span>₹1,00,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Current Balance</span><span>₹20,000.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Cash Limit</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Amount Overdue</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Rate of Interest</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Repayment Tenure</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>EMI Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Payment Frequency</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Actual Payment Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Opened / Disbursed</span><span>04/10/2021</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Closed</span><span>04/11/2022</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date of Last Payment</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Date Reported and Certified</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Value of Collateral</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Type of Collateral</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Suit - Filed / Willful Default</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Credit Facility Status</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Written-off Amount (Total)</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Written-off Amount (Principal)</span><span>₹0.00</span>
+                                                    </div>
+                                                    <div class="detail-row">
+                                                        <span>Settlement Amount</span><span>₹0.00</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body__wraper">
+                                            <ul class="nav nav-pills withBorder" id="pills-tab" role="tablist">
+                                                <li class="nav-item" role="presentation">
+                                                    <button class="nav-link active" id="paymentStatus--0-tab" data-toggle="pill" data-target="#paymentStatus--0" type="button" role="tab" aria-controls="paymentStatus--0" aria-selected="false">payment status</button>
+                                                </li>
+                                            </ul>
+                                            <div class="tab-content" id="pills-tabContent">
+                                                <div class="tab-pane fade show active" id="paymentStatus--0" role="tabpanel" aria-labelledby="paymentStatus--0-tab">
+                                                    <div class="dates">
+                                                        <div class="date">
+                                                            <p class="bold-title">Payment Start Date</p>
+                                                            01/04/2021
+                                                        </div>
+                                                        <div class="date">
+                                                            <p class="bold-title">Payment End Date</p>
+                                                            01/08/2021
+                                                        </div>
+                                                    </div>
+                                                    <div class="history">
+                                                        <p class="bold-title">Payment History</p>
+                                                        <div class="detail-row">
+                                                            <span>August 2021</span><span>₹0.00</span>
+                                                        </div>
+                                                        <div class="detail-row">
+                                                            <span>July 2021</span><span>₹0.00</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="shortforms">
+                                                        <span><b>STD</b>: Standard</span><span><b>DBT</b>: Doubtful</span><span><b>###</b>: Number of Days Past Due</span><span><b>SMA</b>: Special Mention Account</span><span><b>SUB</b>: Substandard</span><span><b>LSS</b>: Loss</span><span><b>XXX</b>: Not Reported</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="report-enquiry">
+                    <div class="report-table table-light">
+                        <p class="table-title">Enquiry Details</p>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Member Name</span>
+                                <span class="item-text">HDFC Bank</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date of Enquiry</span>
+                                <span class="item-text">11/12/2020</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Enquiry Purpose</span>
+                                <span class="item-text">Credit Card</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Member Name</span>
+                                <span class="item-text">Axis Bank</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date of Enquiry</span>
+                                <span class="item-text">18/09/2020</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Enquiry Purpose</span>
+                                <span class="item-text">Home Loan</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Member Name</span>
+                                <span class="item-text">Bajaj Finserv</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date of Enquiry</span>
+                                <span class="item-text">14/04/2020</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Enquiry Purpose</span>
+                                <span class="item-text">Personal Loan</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Member Name</span>
+                                <span class="item-text">HDFC Bank</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date of Enquiry</span>
+                                <span class="item-text">01/10/2020</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Enquiry Purpose</span>
+                                <span class="item-text">Credit Card</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Member Name</span>
+                                <span class="item-text">IDBI Bank</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date of Enquiry</span>
+                                <span class="item-text">15/06/2021</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Enquiry Purpose</span>
+                                <span class="item-text">Car Loan</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Member Name</span>
+                                <span class="item-text">HDFC Bank</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date of Enquiry</span>
+                                <span class="item-text">11/12/2020</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Enquiry Purpose</span>
+                                <span class="item-text">Credit Card</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Member Name</span>
+                                <span class="item-text">Axis Bank</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date of Enquiry</span>
+                                <span class="item-text">18/09/2020</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Enquiry Purpose</span>
+                                <span class="item-text">Home Loan</span>
+                            </p>
+                        </div>
+                        <div class="table-content">
+                            <p class="table-item  ">
+                                <span class="item-head">Member Name</span>
+                                <span class="item-text">Bajaj Finserv</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Date of Enquiry</span>
+                                <span class="item-text">14/04/2020</span>
+                            </p>
+                            <p class="table-item  ">
+                                <span class="item-head">Enquiry Purpose</span>
+                                <span class="item-text">Personal Loan</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="container mt-3 pt-3">
+                    <div class="end-title">
+                        <P>End of report</P>
+                    </div>
+                    <div class="end-content">
+                        <p>
+                            Disclaimer: All information contained in this credit report has been collated by TransUnion CIBIL Limited (TU CIBIL) based on information provided/ submitted by its various members"Members*), as part of periodic data submission and Members are required to ensure accuracy, completeness and veracity of the information submitted. The credit report is generated using the proprietary search and match logic of TU CIBIL.
+                            <br>TU CIBIL uses its best efforts to ensure accuracy, completeness and veracity of the information contained in the Report, and shall only be liable and / or responsible if any discrepancies are directly attributable to TU CIBIL. The use of this report is governed by the terms and conditions of the
+                            Operating Rules for TU CIBIL and its Members
+                        </p>
+                    </div>
+                    <div class="copyright">
+                        <p>
+                            <span> COPYRIGHT 2023 TRANSUNION CIBIL. ALL RIGHTS RESERVED.</span><br>
+                            <span>For more information, please visit our website at <a href="#">www.cibil.com</a></span>
+                        </p>
+                    </div>
+                    <div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="../../js/jquery.min.js"></script>
+        <script src="../../js/global.js"></script>
+    </body>
+
+</html>

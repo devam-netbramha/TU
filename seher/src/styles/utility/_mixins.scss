@@ -1,0 +1,196 @@
+//mixin for media queries
+@mixin mq($size) {
+    @if $size ==large-desktop {
+        @media (min-width: #{$extra-large-device-width}) {
+            @content;
+        }
+    }
+
+    @else if $size ==desktop {
+        @media (max-width: #{$large-device-width}) {
+            @content;
+        }
+    }
+
+    @else if $size ==tablet {
+        @media (max-width: #{$medium-device-width}) {
+            @content;
+        }
+    }
+
+    @else if $size ==tablet-landscape {
+        @media (max-width: #{$tablet-landscape}) {
+            @content;
+        }
+    }
+
+    @else if $size ==mobile {
+        @media (max-width: #{$small-device-width}) {
+            @content;
+        }
+    }
+
+    @else if $size ==extra-small-mobile {
+        @media (max-width: #{$extra-small-device-width}) {
+            @content;
+        }
+    }
+}
+
+// ----------- mixin for typo --------- //
+
+//font size
+@mixin font($size) {
+    @if $size=='64' {
+        font-size: 64px;
+        line-height: 82px;
+
+        @include mq(mobile) {
+            font-size: 56px;
+            line-height: 72px;
+        }
+    }
+
+    @else if $size=='56' {
+        font-size: 56px;
+        line-height: 72px;
+
+        @include mq(mobile) {
+            font-size: 36px;
+            line-height: 46px;
+        }
+    }
+
+    @else if $size=='40' {
+        font-size: 40px;
+        line-height: 64px;
+
+        @include mq(mobile) {
+            font-size: 24px;
+            line-height: 38px;
+        }
+    }
+
+    @else if $size=='36' {
+        font-size: 36px;
+        line-height: 46px;
+
+        @include mq(mobile) {
+            font-size: 28px;
+            line-height: 36px;
+        }
+    }
+
+    @else if $size=='32' {
+        font-size: 32px;
+        line-height: 42px;
+
+        @include mq(mobile) {
+            font-size: 24px;
+            line-height: 38px;
+        }
+    }
+
+    @else if $size=='28' {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    @else if $size=='24' {
+        font-size: 24px;
+        line-height: 38px;
+
+        @include mq(mobile) {
+            font-size: 18px;
+            line-height: 24px;
+        }
+    }
+
+    @else if $size=='20' {
+        font-size: 20px;
+        line-height: 32px;
+
+        @include mq(mobile) {
+            font-size: 16px;
+            line-height: 20px;
+        }
+    }
+
+    @else if $size=='18' {
+        font-size: 18px;
+        line-height: 24px;
+
+        @include mq(mobile) {
+            font-size: 14px;
+            line-height: 18px;
+        }
+    }
+
+    @else if $size=='16' {
+        font-size: 16px;
+        line-height: 20px;
+
+        @include mq(mobile) {
+            font-size: 14px;
+            line-height: 18px;
+        }
+    }
+
+    @else if $size=='14' {
+        font-size: 14px;
+        line-height: 18px;
+
+        @include mq(mobile) {
+            font-size: 12px;
+            line-height: 16px;
+        }
+    }
+
+    @else if $size=='12' {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    @else if $size=='10' {
+        font-size: 10px;
+        line-height: 14px;
+    }
+}
+
+// font weight
+@mixin weight($size) {
+    @if $size=='700' {
+        font-weight: 700;
+    }
+
+    @else if $size=='500' {
+        font-weight: 500;
+    }
+
+    @else if $size=='400' {
+        font-weight: 400;
+    }
+}
+
+//ellipses mixin
+@mixin line($size) {
+    @if $size=='2' {
+        -webkit-line-clamp: 2;
+        /* autoprefixer: off */
+        -webkit-box-orient: vertical;
+        /* autoprefixer: on */
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+    }
+
+    @else if $size=='3' {
+        -webkit-line-clamp: 3;
+        /* autoprefixer: off */
+        -webkit-box-orient: vertical;
+        /* autoprefixer: on */
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+    }
+}

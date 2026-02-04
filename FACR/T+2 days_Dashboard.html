@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <!-- utf-8 works for most cases -->
+    <meta name="viewport" content="width=device-width">
+    <!-- Forcing initial-scale shouldn't be necessary -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Use the latest (edge) version of IE rendering engine -->
+    <meta name="x-apple-disable-message-reformatting">
+    <!-- Disable auto-scale in iOS 10 Mail entirely -->
+    <title></title>
+    <!--[if mso]>
+        <style>
+            * { font-family: 'Roboto', sans-serif; !important; }
+        </style>
+    <![endif]-->
+    <!--[if !mso]><!-->
+    <!-- Insert font reference, e.g. <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet"> -->
+    <!--<![endif]-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *,
+        *:after,
+        *:before {
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        html,
+        body,
+        .document {
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        table,
+        td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        table {
+            border-spacing: 0;
+            border-collapse: collapse;
+            table-layout: fixed;
+            margin: 0 auto;
+        }
+
+        table table{
+            border-collapse: separate;
+            width: 100%;
+            text-align: center;
+        }
+
+        img {
+            -ms-interpolation-mode: bicubic;
+            max-width: 100%;
+            border: 0;
+        }
+
+        *[x-apple-data-detectors] {
+            color: inherit !important;
+            text-decoration: none !important;
+        }
+
+        .x-gmail-data-detectors,
+        .x-gmail-data-detectors *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+        }
+        .link{
+            color: #00A6CA !important;
+            text-decoration: underline;
+        }
+        .btn {
+            background: #FCD800;
+            border-radius: 25px;
+            padding: 19px 40px 15px;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 16px;
+            font-weight: 700;
+            text-align: center;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+            color: #262626 !important;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn.outline {
+            background: #FFFFFF;
+            border: 1px solid #FCD800;
+        }
+        @media(min-width:769px){
+            .hide-desk{
+                display: none;
+            }
+        }
+        @media(max-width:768px){
+            .hide-mob{
+                display: none;
+            }
+        }
+    </style>
+    <style type="text/css">
+     a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: none !important;
+      }
+
+      .pc-gmail-fix {
+        display: none;
+        display: none !important;
+      }
+
+      @media (min-width: 621px) {
+        .pc-lg-hide {
+          display: none;
+        }
+
+        .pc-lg-bg-img-hide {
+          background-image: none !important;
+        }
+      }
+
+      @media (max-width: 620px) {
+        .pc-project-body {
+          min-width: 0px !important;
+        }
+
+        .pc-project-container {
+          width: 100% !important;
+        }
+
+        .pc-sm-hide {
+          display: none !important;
+        }
+
+        .pc-sm-bg-img-hide {
+          background-image: none !important;
+        }
+
+        .pc-w620-padding-20-0 {
+          padding-top: 10px !important;
+          padding-bottom: 10px !important;
+        }
+
+        .pc-w620-padding-25-35-25-35 {
+          padding: 25px 35px 25px 35px !important;
+        }
+
+        .pc-w620-padding-40-0 {
+          padding-top: 20px !important;
+          padding-bottom: 20px !important;
+        }
+
+        .pc-w620-padding-0-40 {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+
+        table.pc-w620-spacing-0-0-0-0 {
+          margin: 0px 0px 0px 0px !important;
+        }
+
+        td.pc-w620-spacing-0-0-0-0,
+        th.pc-w620-spacing-0-0-0-0 {
+          margin: 0 !important;
+          padding: 0px 0px 0px 0px !important;
+        }
+
+        .pc-w620-padding-0-0-0-0 {
+          padding: 0px 0px 0px 0px !important;
+        }
+
+        .pc-w620-valign-top {
+          vertical-align: top !important;
+        }
+
+        td.pc-w620-halign-center {
+          text-align: center !important;
+        }
+
+        table.pc-w620-halign-center {
+          float: none !important;
+          margin-right: auto !important;
+          margin-left: auto !important;
+        }
+
+        img.pc-w620-halign-center {
+          margin-right: auto !important;
+          margin-left: auto !important;
+        }
+
+        div.pc-w620-align-center,
+        th.pc-w620-align-center,
+        a.pc-w620-align-center,
+        td.pc-w620-align-center {
+          text-align: center !important;
+          text-align-last: center !important;
+        }
+
+        table.pc-w620-align-center {
+          float: none !important;
+          margin-right: auto !important;
+          margin-left: auto !important;
+        }
+
+        img.pc-w620-align-center {
+          margin-right: auto !important;
+          margin-left: auto !important;
+        }
+
+        .pc-w620-padding-0-10 {
+          padding-left: 5px !important;
+          padding-right: 5px !important;
+        }
+
+        .pc-w620-valign-middle {
+          vertical-align: middle !important;
+        }
+
+        .pc-w620-padding-35-35-35-35 {
+          padding: 35px 35px 35px 35px !important;
+        }
+
+        .pc-w620-gridCollapsed-1>tbody,
+        .pc-w620-gridCollapsed-1>tbody>tr,
+        .pc-w620-gridCollapsed-1>tr {
+          display: inline-block !important;
+        }
+
+        .pc-w620-gridCollapsed-1.pc-width-fill>tbody,
+        .pc-w620-gridCollapsed-1.pc-width-fill>tbody>tr,
+        .pc-w620-gridCollapsed-1.pc-width-fill>tr {
+          width: 100% !important;
+        }
+
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tbody,
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tbody>tr,
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tr {
+          width: 100% !important;
+        }
+
+        .pc-w620-gridCollapsed-1>tbody>tr>td,
+        .pc-w620-gridCollapsed-1>tr>td {
+          display: block !important;
+          width: auto !important;
+          padding-left: 0 !important;
+          padding-right: 0 !important;
+        }
+
+        .pc-w620-gridCollapsed-1.pc-width-fill>tbody>tr>td,
+        .pc-w620-gridCollapsed-1.pc-width-fill>tr>td {
+          width: 100% !important;
+        }
+
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tbody>tr>td,
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tr>td {
+          width: 100% !important;
+        }
+
+        .pc-w620-gridCollapsed-1>tbody>.pc-grid-tr-first>.pc-grid-td-first,
+        pc-w620-gridCollapsed-1>.pc-grid-tr-first>.pc-grid-td-first {
+          padding-top: 0 !important;
+        }
+
+        .pc-w620-gridCollapsed-1>tbody>.pc-grid-tr-last>.pc-grid-td-last,
+        pc-w620-gridCollapsed-1>.pc-grid-tr-last>.pc-grid-td-last {
+          padding-bottom: 0 !important;
+        }
+
+        .pc-w620-gridCollapsed-0>tbody>.pc-grid-tr-first>td,
+        .pc-w620-gridCollapsed-0>.pc-grid-tr-first>td {
+          padding-top: 0 !important;
+        }
+
+        .pc-w620-gridCollapsed-0>tbody>.pc-grid-tr-last>td,
+        .pc-w620-gridCollapsed-0>.pc-grid-tr-last>td {
+          padding-bottom: 0 !important;
+        }
+
+        .pc-w620-gridCollapsed-0>tbody>tr>.pc-grid-td-first,
+        .pc-w620-gridCollapsed-0>tr>.pc-grid-td-first {
+          padding-left: 0 !important;
+        }
+
+        .pc-w620-gridCollapsed-0>tbody>tr>.pc-grid-td-last,
+        .pc-w620-gridCollapsed-0>tr>.pc-grid-td-last {
+          padding-right: 0 !important;
+        }
+
+        .pc-w620-tableCollapsed-1>tbody,
+        .pc-w620-tableCollapsed-1>tbody>tr,
+        .pc-w620-tableCollapsed-1>tr {
+          display: block !important;
+        }
+
+        .pc-w620-tableCollapsed-1.pc-width-fill>tbody,
+        .pc-w620-tableCollapsed-1.pc-width-fill>tbody>tr,
+        .pc-w620-tableCollapsed-1.pc-width-fill>tr {
+          width: 100% !important;
+        }
+
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tbody,
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tbody>tr,
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tr {
+          width: 100% !important;
+        }
+
+        .pc-w620-tableCollapsed-1>tbody>tr>td,
+        .pc-w620-tableCollapsed-1>tr>td {
+          display: block !important;
+          width: auto !important;
+        }
+
+        .pc-w620-tableCollapsed-1.pc-width-fill>tbody>tr>td,
+        .pc-w620-tableCollapsed-1.pc-width-fill>tr>td {
+          width: 100% !important;
+        }
+
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tbody>tr>td,
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tr>td {
+          width: 100% !important;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .pc-w520-padding-25-30-25-30 {
+          padding: 25px 30px 25px 30px !important;
+        }
+
+        .pc-w520-padding-30-30-30-30 {
+          padding: 30px 30px 30px 30px !important;
+        }
+      }
+ </style>
+</head>
+
+<body>
+    <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" width="600"
+        class="document" style="max-width: 600px;min-width: 600px;width: 100%;margin: 0 auto;background: #ffffff;font-family: 'Roboto', sans-serif; border:1px solid #F6F7FC;border-radius: 4px;">
+        <tr>
+            <td valign="top">
+                <table id="header" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="padding:30px 30px 0px; ">
+                    <tr>
+                        <td style="text-align: left;">
+                            <a href="https://www.cibil.com/"><img src="https://www.cibil.com/content/dam/cibil/emailers/logo.png" alt="CIBIL logo" width="90"></a>
+                        </td>
+                    </tr>
+                </table>
+                <table id="blue-section" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="padding: 30px 30px 0px;">
+                    <tr>
+                        <td>
+                            <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="background-color: #E6F6FA;padding: 14px 15px 30px 26px;">
+                                <tr>
+                                    <td style="height: 244px;background-image:url(https://ik.imagekit.io/nbnewsletter/cibil_emailer/FACR/t_2_days_zJXC7DJQm.png);background-size: contain;background-repeat: no-repeat;background-position: center;"></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-left:28px; padding-right: 39px;">
+                                        <h1 style="margin-top: 26px;margin-bottom: 20px;font-weight: 700;font-size: 32px;line-height: 38px; color: #262626;">Elevate your CIBIL Experience</h1>
+                                        <p style="margin-top: 0px;margin-bottom: 0px;font-weight: 400;font-size: 18px;line-height: 24px;text-align: center;letter-spacing: 0.02em;color: #595959;"><b style="font-weight: 600;color:#262626;">Hi Saiesh,</b><br><br>You have taken the first step in your journey towards becoming a credit expert and building a healthy credit profile. </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <table id="body-content" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="padding: 40px 0px 20px;">
+                    <tr>
+                        <td>
+                            <table class="" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="margin-bottom: 10px;padding-left: 50px;padding-right: 49px;">
+                                <tr>
+                                    <td style=" width: 61px;">
+                                        <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="border-top: 1px solid #DDDDDD;"><tr><td></td></tr></table>
+                                    </td>
+                                    <td>
+                                        <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center"><tr><td style="font-weight: 500;font-size: 20px;line-height: 23px;color: #262626;">On your free CIBIL Dashboard you can</td></tr></table>
+                                    </td>
+                                    <td style=" width: 61px;">
+                                        <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="border-top: 1px solid #DDDDDD;"><tr><td></td></tr></table>
+                                    </td>
+                                </tr>
+                            </table>
+                            <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="border-spacing: 20px;padding-left: 30px;padding-right: 30px;">
+                                <tr>
+                                    <td style="border: 1px solid #EDEDED;border-radius: 4px;">
+                                        <table style="padding: 15px 25px 20px 0px;text-align: left;" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center">
+                                            <tr>
+                                                <td style="width: 84px;padding-left: 15px;vertical-align: top;"><img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/FACR/credit-profile_LfR1Enfzo.png" width="44"></td>
+                                                <td style="vertical-align: top;">
+                                                    <h3 style="font-weight: 600;font-size: 16px;line-height: 24px;letter-spacing: 0.02em;color: #262626;margin-top: 0px;margin-bottom: 10px;">Monitor your credit profile</h3>
+                                                    <p style="font-weight: 400;font-size: 14px;line-height: 20px;letter-spacing: 0.02em;color: #595959;margin: 0px;">Get access to your CIBIL Score and Report. Get a snapshot of all credit enquiries, credit and loan accounts.
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #EDEDED;border-radius: 4px;">
+                                        <table style="padding: 15px 25px 20px 0px;text-align: left;" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center">
+                                            <tr>
+                                                <td style="width: 84px;padding-left: 15px;vertical-align: top;"><img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/FACR/analysis_I8XdHvyvPg.png" width="40"></td>
+                                                <td style="vertical-align: top;">
+                                                    <h3 style="font-weight: 600;font-size: 16px;line-height: 24px;letter-spacing: 0.02em;color: #262626;margin-top: 0px;margin-bottom: 10px;">Get an analysis of your CIBIL Score</h3>
+                                                    <p style="font-weight: 400;font-size: 14px;line-height: 20px;letter-spacing: 0.02em;color: #595959;margin: 0px;">Check CIBIL Score Analysis to see what factors contribute to your score and learn what you can do to improve it.</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #EDEDED;border-radius: 4px;">
+                                        <table style="padding: 15px 25px 20px 0px;text-align: left;" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center">
+                                            <tr>
+                                                <td style="width: 84px;padding-left: 15px;vertical-align: top;"><img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/FACR/education-section_xkHXh_xS_.png" width="40"></td>
+                                                <td style="vertical-align: top;">
+                                                    <h3 style="font-weight: 600;font-size: 16px;line-height: 24px;letter-spacing: 0.02em;color: #262626;margin-top: 0px;margin-bottom: 10px;">Learn more through CIBIL Blogs</h3>
+                                                    <p style="font-weight: 400;font-size: 14px;line-height: 20px;letter-spacing: 0.02em;color: #595959;margin: 0px;">Get financial advice and how to go about taking decisions that can help you to maintain a healthy credit profile.</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 10px;">
+                                        <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL" class="btn">Access your CIBIL dashboard</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

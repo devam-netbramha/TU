@@ -1,0 +1,40 @@
+// @import "../../../node_modules/reset-css/reset";
+
+// @import "../../../node_modules/reset-css/reset";
+// @font-face {
+//   font-family: "Intro Regular";
+//   font-weight: 400;
+//   src: url("../assets/fonts/IntroRegular.ttf");
+// }
+
+@font-face {
+  font-family: 'IntroRegular';
+  src: url('../assets/fonts/2C3BD6_4_0.eot');
+  src: url('../assets/fonts/2C3BD6_4_0.eot?#iefix') format('embedded-opentype'), url('../assets/fonts/2C3BD6_4_0.woff') format('woff'), url('../assets/fonts/2C3BD6_4_0.ttf') format('truetype'), url('../assets/fonts/2C3BD6_4_0.svg#wf') format('svg');
+}
+
+@font-face {
+  font-family: "Intro Thin";
+  font-weight: 300;
+  src: url("../assets/fonts/Intro-Light.otf");
+}
+
+@font-face {
+  font-family: "Intro Semi";
+  font-weight: 400;
+  src: url("../assets/fonts/IntroSemiBold.ttf");
+}
+
+@font-face {
+  font-family: "Intro Bold";
+  font-weight: 700;
+  src: url("../assets/fonts/Fontfabric-Intro-Bold.otf");
+}
+
+html,
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+  font-family: 'IntroRegular', sans-serif;
+}

@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="utf-8">
+
+        <meta name="viewport" content="width=device-width">
+
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <meta name="x-apple-disable-message-reformatting">
+
+
+        <link rel="apple-touch-icon" sizes="180x180" href="https://ajency.github.io/cibil-dashboard-paid//favicons/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="https://ajency.github.io/cibil-dashboard-paid//favicons/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="https://ajency.github.io/cibil-dashboard-paid//favicons/favicon-16x16.png">
+        <link rel="manifest" href="https://ajency.github.io/cibil-dashboard-paid//favicons/site.webmanifest">
+
+        <title itemprop="name">Score Simulator | Cibil Dashboard</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="./css/tu-main.css">
+        <link rel="stylesheet" href="./css/slick.css">
+        <link rel="stylesheet" type="text/css" href="./css/introjs.min.css">
+        <link rel="stylesheet" href="./css/video-js.css">
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+
+    <body class="score-simulator">
+        <div class="main-container">
+            <div class="">
+                <div class="page-header-section ">
+                    <div class="page-header-section__wraper">
+                        <div class="left-panel">
+                            <a href="https://simulator.cibilsalesdemo.com/" class="page-title"><img class="icon" src="./images/static-images/score-simulator-yellow.svg" />Score Simulator</a>
+                            <p class="page-desc">Make the right credit decisions with score simulator. Find out how your credit actions can impact your CIBIL Score.</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="score-simulator-section">
+                        <div class="scenario-container">
+                            <p class="scenario-container-title">Try how the tool works to help you estimate the impact of key credit decisions on your CIBIL Score</p>
+                            <div class="scenario-list hasBlank">
+                                <div class="scenario blank">
+                                    <div class="scenario-header">
+                                        <div class="confirmation">
+                                            <div class="confirmation__Wraper">
+                                                <span class="confirmation-text">Are you sure you want to remove this Scenario?</span>
+
+                                                <span class="warning-cta deleteScenario" onclick="deleteScenario(this),cancelAction(this)"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M0 8C0 3.58172 3.58172 0 8 0H32C36.4183 0 40 3.58172 40 8V32C40 36.4183 36.4183 40 32 40H8C3.58172 40 0 36.4183 0 32V8Z" fill="#F2EAB9" />
+                                                        <path d="M27.5 15L17.5 25L13 20.5" stroke="#2C2C2C" stroke-width="1.6" />
+                                                    </svg>
+                                                </span>
+                                                <span class="warning-cta" onclick="cancelAction(this)"><svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M1 9C1 4.58172 4.58172 1 9 1H33C37.4183 1 41 4.58172 41 9V33C41 37.4183 37.4183 41 33 41H9C4.58172 41 1 37.4183 1 33V9Z" stroke="#F2EAB9" />
+                                                        <path d="M26 16L16 26" stroke="#2C2C2C" stroke-width="1.6" />
+                                                        <path d="M26 26L16 16" stroke="#2C2C2C" stroke-width="1.6" />
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <p class="scenario-name">Add Scenario <span>1</span></p>
+                                        <p class="scenatio-cta">
+                                            <a class="minimize" onclick="minimizeScenario(this)"><svg width="14" height="2" viewBox="0 0 14 2" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M14 1H0" stroke="#2C2C2C" stroke-width="1.6" />
+                                                </svg>
+                                                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M14 7H0" stroke="#2C2C2C" stroke-width="1.6" />
+                                                    <path d="M7 4.11765e-07L7 14" stroke="#2C2C2C" stroke-width="1.6" />
+                                                </svg>
+                                            </a>
+                                            <a onclick="showConfirmation(this)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                                                    <path d="M17.875 7.15H22.75V9.1H20.8V21.775C20.8 22.0336 20.6973 22.2816 20.5144 22.4644C20.3316 22.6473 20.0836 22.75 19.825 22.75H6.175C5.91641 22.75 5.66842 22.6473 5.48557 22.4644C5.30272 22.2816 5.2 22.0336 5.2 21.775V9.1H3.25V7.15H8.125V4.225C8.125 3.96641 8.22772 3.71842 8.41057 3.53557C8.59342 3.35272 8.84141 3.25 9.1 3.25H16.9C17.1586 3.25 17.4066 3.35272 17.5894 3.53557C17.7723 3.71842 17.875 3.96641 17.875 4.225V7.15ZM18.85 9.1H7.15V20.8H18.85V9.1ZM10.075 12.025H12.025V17.875H10.075V12.025ZM13.975 12.025H15.925V17.875H13.975V12.025ZM10.075 5.2V7.15H15.925V5.2H10.075Z" fill="#2C2C2C" />
+                                                </svg>
+                                            </a>
+                                        </p>
+                                    </div>
+                                    <div class="scenario-body">
+
+                                        <div class="scenario-options">
+                                            <div class="scenario-option" onclick="addOption(this, 'missPayment')">
+                                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="13" cy="13" r="12" stroke="#00A6CA" stroke-width="2" />
+                                                    <path d="M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z" fill="#00A6CA" />
+                                                </svg>
+
+                                                <span>Miss a payment</span>
+                                            </div>
+                                            <div class="scenario-option" onclick="addOption(this, 'newLoan')">
+                                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="13" cy="13" r="12" stroke="#00A6CA" stroke-width="2" />
+                                                    <path d="M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z" fill="#00A6CA" />
+                                                </svg>
+
+                                                <span>Add a New Loan or Credit Card</span>
+                                            </div>
+                                            <div class="scenario-option" onclick="addOption(this, 'closeCreditCard')">
+                                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="13" cy="13" r="12" stroke="#00A6CA" stroke-width="2" />
+                                                    <path d="M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z" fill="#00A6CA" />
+                                                </svg>
+
+                                                <span>Close your oldest credit card</span>
+                                            </div>
+                                            <div class="scenario-option" onclick="addOption(this, 'clearAccountBalance')">
+                                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="13" cy="13" r="12" stroke="#00A6CA" stroke-width="2" />
+                                                    <path d="M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z" fill="#00A6CA" />
+                                                </svg>
+
+                                                <span>Clear the outstanding balances (Active accounts)</span>
+                                            </div>
+                                            <div class="scenario-option" onclick="addOption(this, 'clearBalance')">
+                                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="13" cy="13" r="12" stroke="#00A6CA" stroke-width="2" />
+                                                    <path d="M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z" fill="#00A6CA" />
+                                                </svg>
+                                                <span>Clear the outstanding balances (Active credit cards)</span>
+                                            </div>
+                                            <div class="scenario-option" onclick="addOption(this, 'newEnquiry')">
+                                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="13" cy="13" r="12" stroke="#00A6CA" stroke-width="2" />
+                                                    <path d="M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z" fill="#00A6CA" />
+                                                </svg>
+                                                <span>Add a New Enquiry</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scenario-cta">
+                                <a class="cibil-button smiluate-now-cta disabled" onclick="showSimulatedScore()">SIMULATE NOW</a>
+                                <a class="primary-link add-scenario" onclick="addScenario()">+Add another scenario</a>
+                            </div>
+                            <div class="upgrade-plan-cta" id="upgrade-plan-cta">
+                                <div class="upgrade-plan-cta__wraper">
+                                    <img src="./images/static-images/warning-icon.svg" alt="" class="cta-icon">
+                                    <div class="cta-content">
+                                        To view your simulated CIBIL Score <a href='../../overview_paid/upgrade-plan/' class='cibil-link font-inherit'>UPGRADE NOW</a>.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="score-display-container">
+                            <div class="score-wrap">
+                                <!-- <div class="link-cta">
+                                    <p class="score-message">Your current score is 3 days old</p>
+                                    <a href="javascript:void(0)" class="score-refresh-link">Refresh Now</a>
+                                </div> -->
+                                <div class="score-display-box">
+                                    <div class="score-display-box__wraper">
+                                        <div>
+                                            <div class="simulator">
+                                                <div class="score-bar">
+                                                    <div class="bar">
+                                                        <img class="bar-image" src="./images/static-images/simulator.svg">
+                                                        <div class="score-pointer">
+                                                            <div class="score-pointer__wraper">
+                                                                <div class="pointer-image-wrap">
+                                                                    <img class="pointer-image" src="./images/static-images/simulator-pointer.svg">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="score-point-wrap">
+                                                        <p class="cibil-score">720</p>
+                                                        <a class="score-points body" href="#cibil-score-history">
+                                                            <div class="score-points__wraper"><span class="point">0</span> Pts</div>
+                                                        </a>
+                                                    </div>
+                                                    <p class="score-text"><b>Current <strong class='highlight-text-blue'>CIBIL</strong> Score</b></p>
+
+                                                </div>
+                                            </div>
+
+                                            <div style="display: none;">
+                                                <div class="simulator no-score-simulator default-simulator">
+                                                    <div class="score-bar">
+                                                        <div class="bar">
+                                                            <img class="bar-image" src="./images/static-images/simulator-na.svg">
+
+                                                            <div class="score-pointer">
+                                                                <div class="score-pointer__wraper">
+
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="not-aplicable">
+                                                            <p class="cibil-score-na">N/A</p>
+                                                            <p class="score-text hide-sm-down"><b>Your <span class="highlight-text-blue">CIBIL</span> Score is<br>not available at the moment</b></p>
+                                                            <p class="score-text hide-md-up"><b>Your <span class="highlight-text-blue">CIBIL</span> Score is not available<br>at the moment</b></p>
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <hr class="horizontal-seperator">
+                                        <div>
+                                            <div class="simulator no-score-simulator empty-simulator">
+                                                <div class="score-bar">
+                                                    <div class="bar">
+                                                        <img class="bar-image" src="./images/static-images/empty-score.svg">
+                                                    </div>
+                                                    <p class="cibil-score">?</p>
+                                                    <p class="score-text"><b>Your simulated <strong class='highlight-text-blue'>CIBIL</strong> Score</b></p>
+                                                </div>
+                                            </div>
+
+                                            <div class="simulated-score" style="display:none;">
+                                                <div class="simulator">
+                                                    <div class="score-bar">
+                                                        <div class="bar">
+                                                            <img class="bar-image" src="./images/static-images/simulator.svg">
+                                                            <div class="score-pointer">
+                                                                <div class="score-pointer__wraper">
+                                                                    <div class="pointer-image-wrap">
+                                                                        <img class="pointer-image" src="./images/static-images/simulator-pointer.svg">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="score-point-wrap">
+                                                            <p class="cibil-score">740</p>
+                                                            <a class="score-points body" href="#cibil-score-history">
+                                                                <div class="score-points__wraper"><span class="point">0</span> Pts</div>
+                                                            </a>
+                                                        </div>
+                                                        <p class="score-text"><b>Your simulated <strong class='highlight-text-blue'>CIBIL</strong> Score</b></p>
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <input type="hidden" id="counter" value="1">
+                    <input type="hidden" id="optionsAdded" value="">
+                </div>
+
+                <style>
+                    .faq-section {
+                        padding-top: 30px;
+                        border-top: 1px solid #ABABAB;
+                    }
+
+                    @media (max-width: 1199.98px) {
+                        .faq-section {
+                            border: 0;
+                        }
+                    }
+                </style>
+
+                <script defer="defer">
+                    function addPayment(element) {
+                        let html = `
+                            <div class="group-wrap">
+                                <div class="group">
+                                    <label for="loantype">Choose account to pay</label>
+                                    <input type="hidden" id="loantype">
+                                    <div class="custom-select-input" onclick="customSelectInput(this)">
+                                        <span class="custom-select-value">Account Name / xx 1234</span>
+                                        <div class="custom-select-options">
+                                            <span onclick="customSelectOption(this)" class="valueTarget">Account Name / xx 5674</span>
+                                            <span onclick="customSelectOption(this)" class="selected valueTarget">Account Name / xx 1234</span>
+                                            <span onclick="customSelectOption(this)" class="valueTarget">Account Name / xx 1266</span>
+                                        </div>
+                                    </div>
+                                    <span class="message"></span>
+                                </div>
+                                <div class="group">
+                                    <label for="amount">Choose how much to pay</label>
+                                    <div class="input-holder">
+                                        <span class="currency">₹</span>
+                                        <input class="input-currency" onkeyup="formatCurrency(this)" type="text" id="amount" required>
+                                    </div>
+                                </div>
+                                <span class="delete-group" onclick="deleteGroup(this)">
+                                    \u003csvg width=\u002220\u0022 height=\u002220\u0022 viewBox=\u00220 0 20 20\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www\.w3\.org\/2000\/svg\u0022\u003e\r\n\u003ccircle cx=\u002210\u0022 cy=\u002210\u0022 r=\u002210\u0022 fill=\u0022#EDEDED\u0022\/\u003e\r\n\u003cpath d=\u0022M6 6L14 14\u0022 stroke=\u0022#707070\u0022\/\u003e\r\n\u003cpath d=\u0022M14 6L6\.00001 14\u0022 stroke=\u0022#707070\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n
+                                </span>
+                            </div>
+                        `
+                        let parent = $(element).parents('.scenario');
+                        let accountoption = parent.find('.chooseAccount-wrapper');
+                        accountoption.append(html)
+                        $('.scenario-cta .smiluate-now-cta').addClass('disabled');
+                    }
+
+
+                    function addScenario() {
+                        let counter = parseInt($('#counter').val()) + 1;
+                        counter > 5 ? $('.add-scenario').hide() : '';
+                        $('#counter').val(counter)
+                        let addedOptions = $('#optionsAdded').val().split(",");
+                        //console.log(addedOptions)
+                        let html = `
+                        <div class="scenario blank">
+                            <div class="scenario-header">
+                                <div class="confirmation">
+                                    <div class="confirmation__Wraper">
+                                        <span class="confirmation-text">
+                                            Are you sure you want to remove this Scenario?
+                                        </span>
+                                        <span class="warning-cta deleteScenario" onclick="deleteScenario(this)">\u003csvg width=\u002240\u0022 height=\u002240\u0022 viewBox=\u00220 0 40 40\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www\.w3\.org\/2000\/svg\u0022\u003e\r\n\u003cpath d=\u0022M0 8C0 3\.58172 3\.58172 0 8 0H32C36\.4183 0 40 3\.58172 40 8V32C40 36\.4183 36\.4183 40 32 40H8C3\.58172 40 0 36\.4183 0 32V8Z\u0022 fill=\u0022#F2EAB9\u0022\/\u003e\r\n\u003cpath d=\u0022M27\.5 15L17\.5 25L13 20\.5\u0022 stroke=\u0022#2C2C2C\u0022 stroke\-width=\u00221\.6\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n</span>
+                                        <span class="warning-cta"onclick="cancelAction(this)">"\u003csvg width=\"42\" height=\"42\" viewBox=\"0 0 42 42\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\r\n\u003cpath d=\"M1 9C1 4.58172 4.58172 1 9 1H33C37.4183 1 41 4.58172 41 9V33C41 37.4183 37.4183 41 33 41H9C4.58172 41 1 37.4183 1 33V9Z\" stroke=\"#F2EAB9\"/\u003e\r\n\u003cpath d=\"M26 16L16 26\" stroke=\"#2C2C2C\" stroke-width=\"1.6\"/\u003e\r\n\u003cpath d=\"M26 26L16 16\" stroke=\"#2C2C2C\" stroke-width=\"1.6\"/\u003e\r\n\u003c/svg\u003e\r\n"</span>
+                                    </div>
+                                </div>
+                                <p class="scenario-name">Add Scenario <span>${counter}</span></p>
+                                <p class="scenatio-cta">
+                                    <a class="minimize" onclick="minimizeScenario(this)">\u003csvg width=\u002214\u0022 height=\u00222\u0022 viewBox=\u00220 0 14 2\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www\.w3\.org\/2000\/svg\u0022\u003e\r\n\u003cpath d=\u0022M14 1H0\u0022 stroke=\u0022#2C2C2C\u0022 stroke\-width=\u00221\.6\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M14 7H0" stroke="#2C2C2C" stroke-width="1.6"/>
+                                    <path d="M7 4.11765e-07L7 14" stroke="#2C2C2C" stroke-width="1.6"/>
+                                    </svg></a>
+                                    <a onclick="showConfirmation(this)">\u003csvg xmlns=\u0022http:\/\/www.w3.org\/2000\/svg\u0022 width=\u002226\u0022 height=\u002226\u0022 viewBox=\u00220 0 26 26\u0022 fill=\u0022none\u0022\u003e\r\n    \u003cpath d=\u0022M17.875 7.15H22.75V9.1H20.8V21.775C20.8 22.0336 20.6973 22.2816 20.5144 22.4644C20.3316 22.6473 20.0836 22.75 19.825 22.75H6.175C5.91641 22.75 5.66842 22.6473 5.48557 22.4644C5.30272 22.2816 5.2 22.0336 5.2 21.775V9.1H3.25V7.15H8.125V4.225C8.125 3.96641 8.22772 3.71842 8.41057 3.53557C8.59342 3.35272 8.84141 3.25 9.1 3.25H16.9C17.1586 3.25 17.4066 3.35272 17.5894 3.53557C17.7723 3.71842 17.875 3.96641 17.875 4.225V7.15ZM18.85 9.1H7.15V20.8H18.85V9.1ZM10.075 12.025H12.025V17.875H10.075V12.025ZM13.975 12.025H15.925V17.875H13.975V12.025ZM10.075 5.2V7.15H15.925V5.2H10.075Z\u0022 fill=\u0022#2C2C2C\u0022\/\u003e\r\n    \u003c\/svg\u003e\r\n</a>
+                                </p>
+                            </div>
+                            <div class="scenario-body">
+                                <!-- options -->
+                                <div class="scenario-options">
+                                    ${!addedOptions.includes('missPayment') ? `<div class="scenario-option" onclick="addOption(this, 'missPayment')">
+                                            \u003csvg width=\u002226\u0022 height=\u002226\u0022 viewBox=\u00220 0 26 26\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www.w3.org\/2000\/svg\u0022\u003e\r\n\u003ccircle cx=\u002213\u0022 cy=\u002213\u0022 r=\u002212\u0022 stroke=\u0022#00A6CA\u0022 stroke-width=\u00222\u0022\/\u003e\r\n\u003cpath d=\u0022M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z\u0022 fill=\u0022#00A6CA\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n
+                                            <span>Miss a payment</span>
+                                        </div>`: ''
+                            }
+                                    ${!addedOptions.includes('newLoan') ? `<div class="scenario-option" onclick="addOption(this, 'newLoan')">
+                                        \u003csvg width=\u002226\u0022 height=\u002226\u0022 viewBox=\u00220 0 26 26\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www.w3.org\/2000\/svg\u0022\u003e\r\n\u003ccircle cx=\u002213\u0022 cy=\u002213\u0022 r=\u002212\u0022 stroke=\u0022#00A6CA\u0022 stroke-width=\u00222\u0022\/\u003e\r\n\u003cpath d=\u0022M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z\u0022 fill=\u0022#00A6CA\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n
+                                        <span>Add a New Loan or Credit Card</span>
+                                    </div>`: ''
+                            }
+                                    ${!addedOptions.includes('closeCreditCard') ? `<div class="scenario-option" onclick="addOption(this, 'closeCreditCard')">
+                                        \u003csvg width=\u002226\u0022 height=\u002226\u0022 viewBox=\u00220 0 26 26\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www.w3.org\/2000\/svg\u0022\u003e\r\n\u003ccircle cx=\u002213\u0022 cy=\u002213\u0022 r=\u002212\u0022 stroke=\u0022#00A6CA\u0022 stroke-width=\u00222\u0022\/\u003e\r\n\u003cpath d=\u0022M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z\u0022 fill=\u0022#00A6CA\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n
+                                        <span>Close your oldest credit card</span>
+                                    </div>`: ''
+                            }
+                                    ${!addedOptions.includes('clearBalance') ? `<div class="scenario-option" onclick="addOption(this, 'clearBalance')">
+                                        \u003csvg width=\u002226\u0022 height=\u002226\u0022 viewBox=\u00220 0 26 26\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www.w3.org\/2000\/svg\u0022\u003e\r\n\u003ccircle cx=\u002213\u0022 cy=\u002213\u0022 r=\u002212\u0022 stroke=\u0022#00A6CA\u0022 stroke-width=\u00222\u0022\/\u003e\r\n\u003cpath d=\u0022M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z\u0022 fill=\u0022#00A6CA\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n
+                                        <span>Clear the outstanding balances (Active credit cards)</span>
+                                    </div>`: ''
+                            }
+                                    ${!addedOptions.includes('clearAccountBalance') ? `<div class="scenario-option" onclick="addOption(this, 'clearAccountBalance')">
+                                        \u003csvg width=\u002226\u0022 height=\u002226\u0022 viewBox=\u00220 0 26 26\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www.w3.org\/2000\/svg\u0022\u003e\r\n\u003ccircle cx=\u002213\u0022 cy=\u002213\u0022 r=\u002212\u0022 stroke=\u0022#00A6CA\u0022 stroke-width=\u00222\u0022\/\u003e\r\n\u003cpath d=\u0022M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z\u0022 fill=\u0022#00A6CA\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n
+                                        <span>Clear the outstanding balances (Active accounts)</span>
+                                    </div>`: ''
+                            }
+                                    ${!addedOptions.includes('newEnquiry') ? `<div class="scenario-option" onclick="addOption(this, 'newEnquiry')">
+                                        \u003csvg width=\u002226\u0022 height=\u002226\u0022 viewBox=\u00220 0 26 26\u0022 fill=\u0022none\u0022 xmlns=\u0022http:\/\/www.w3.org\/2000\/svg\u0022\u003e\r\n\u003ccircle cx=\u002213\u0022 cy=\u002213\u0022 r=\u002212\u0022 stroke=\u0022#00A6CA\u0022 stroke-width=\u00222\u0022\/\u003e\r\n\u003cpath d=\u0022M14.2821 9.28205C14.2821 8.57399 13.7081 8 13 8C12.2919 8 11.7179 8.57399 11.7179 9.28205V11.7179H9.28205C8.57399 11.7179 8 12.2919 8 13C8 13.7081 8.57399 14.2821 9.28205 14.2821H11.7179V16.7179C11.7179 17.426 12.2919 18 13 18C13.7081 18 14.2821 17.426 14.2821 16.7179V14.2821H16.7179C17.426 14.2821 18 13.7081 18 13C18 12.2919 17.426 11.7179 16.7179 11.7179H14.2821V9.28205Z\u0022 fill=\u0022#00A6CA\u0022\/\u003e\r\n\u003c\/svg\u003e\r\n
+                                        <span>Add a New Enquiry</span>
+                                    </div>`: ''
+                            }
+                                </div>
+                            </div>
+                        </div>
+                        `
+                        $('.scenario-list').append(html)
+                        $('.scenario-list').addClass('hasBlank');
+                        $('.smiluate-now-cta').addClass('disabled')
+                    }
+
+                    function resetScenario() {
+                        // $('.score-simulator-section .scenario-list > .scenario:not(:first-child) .warning-cta').each(function(){
+                        //     deleteScenario($(this))
+                        // })
+                        // $('.score-simulator-section .scenario-list > .scenario:first-child .warning-cta').each(function(){
+                        //     closeScenario($(this));
+                        //     cancelAction($(this));
+                        // })
+                        // $('.scenario-body').show()
+                        $('.score-simulator-section .scenario-list > .scenario .deleteScenario').each(function () {
+                            setTimeout(deleteScenario($(this)), 500)
+                        })
+                        enableAddScenario();
+                    }
+
+
+                    function enableAddScenario() {
+                        $('.upgrade-plan-cta').hide("fast");
+                        $('.simulated-score').slideUp(300);
+                        $('.empty-simulator').fadeIn(300);
+                        $('.scenario-cta .reset-scenario').text('+Add another scenario');
+                        $('.scenario-cta .reset-scenario').attr("onclick", "addScenario()");
+                        $('.scenario-cta .reset-scenario').removeClass('reset-scenario').addClass('add-scenario');
+                    }
+
+                    function addOption(element, option) {
+                        let value = $('#optionsAdded').val();
+                        $('#optionsAdded').val(value + option + ",").trigger('change');;
+                        $(element).parents('.scenario').find('.scenario-options').fadeOut('slow');
+                        let html = '';
+
+                        //console.log(option)
+                        // <wimg src=""./images/static-images/grey-info.svg""/>
+                        switch (option) {
+                            case 'missPayment':
+                                html = `<div class="option-card" type="missPayment" style="display: none;">
+                        <div class="option-card-title"><span>Miss a payment on all Active Loan Accounts and Credit Cards</span>\r\n\u003cdiv class=\u0027cibil-tooltip cibil-tooltip-info tooltip-toggle\u0027 tooltip-target=\u0022#tooltipBox\u0022\u003e\r\n\u003c\/div\u003e\r\n\r\n\u003cdiv class=\u0022tooltip-box \u0022 id=\u0022tooltipBox\u0022\u003e\r\n  \u003cdiv class=\u0022tooltip-box__wraper\u0022\u003e\r\n      \u003cdiv class=\u0022content\u0022\u003e\r\n        Simulates the impact of missed EMIs\/payments on all active loan accounts and credit cards as reported on the consumer’s credit report.\u003cbr\u003ePaying on time, every time can help you build a high CIBIL score. Late payments can negatively impact your credit score. Lenders may view late payments as a sign of irresponsible credit behavior and this may affect your access to credit and loans in the future.\r\n      \u003c\/div\u003e\r\n  \u003c\/div\u003e\r\n\u003c\/div\u003e\r\n\r\n</div>
+                        <div class="options-container">
+                            <div class="group">
+                                <label for="pastDueDate">Past Due Date</label>
+                                <input type="hidden" id="pastDueDate">
+                                <div class="custom-select-input" onclick="customSelectInput(this)">
+                                    <span class="custom-select-value">30 Days</span>
+                                    <div class="custom-select-options">
+                                        <span onclick="customSelectOption(this)" class="selected">30 Days</span>
+                                        <span onclick="customSelectOption(this)">60 Days</span>
+                                        <span onclick="customSelectOption(this)">90 Days</span>
+                                    </div>
+                                </div>
+                                <span class="message"></span>
+                            </div>
+                        </div>
+                    </div>`;
+                                break;
+
+                            case 'newLoan':
+                                html = `<div class="option-card" type="newLoan" style="display: none;">
+                        <div class="option-card-title"><span>Add a New Loan or Credit Cards</span>\r\n\u003cdiv class=\u0027cibil-tooltip cibil-tooltip-info tooltip-toggle\u0027 tooltip-target=\u0022#tooltipBox\u0022\u003e\r\n\u003c\/div\u003e\r\n\r\n\u003cdiv class=\u0022tooltip-box \u0022 id=\u0022tooltipBox\u0022\u003e\r\n  \u003cdiv class=\u0022tooltip-box__wraper\u0022\u003e\r\n      \u003cdiv class=\u0022content\u0022\u003e\r\n        See the impact of adding a new loan \/ credit card.\u003cbr\u003eWhile applying for new credit cards and loans, make sure its in moderation as you do not want to give lenders the impression that you are continuously looking for credit. You should maintain a balanced mix of secured and unsecured loans as too many unsecured loans may be viewed negatively.\r\n      \u003c\/div\u003e\r\n  \u003c\/div\u003e\r\n\u003c\/div\u003e\r\n\r\n</div>
+                        <div class="options-container">
+                            <div class="group">
+                                <label for="loantype">Type</label>
+                                <input type="hidden" id="loantype">
+                                <div class="custom-select-input" onclick="customSelectInput(this)">
+                                    <span class="custom-select-value">Home Loan</span>
+                                    <div class="custom-select-options">
+                                        <span onclick="customSelectOption(this)" min="1000000" max="3000000" class="selected valueTarget">Home Loan</span>
+                                        <span onclick="customSelectOption(this)" min="2000000" max="4000000" class="valueTarget">Credit Card</span>
+                                        <span onclick="customSelectOption(this)" min="800000" max="3000000" class="valueTarget">Auto Loan</span>
+                                        <span onclick="customSelectOption(this)" min="100000" max="2000000" class="valueTarget">Personal Loan</span>
+                                    </div>
+                                </div>
+                                <span class="message"></span>
+                            </div>
+                            <div class="group">
+                                <label for="amount">Loan Amount/Credit Limit</label>
+                                <div class="input-holder">
+                                    <span class="currency">₹</span>
+                                    <input class="input-currency" type="text" id="amount" min="1000000" max="3000000" onkeyup="formatCurrency(this);validateLoanAmount(this)" required>
+                                </div>
+                                <span class="message loanLimitMessage">Min 10,00,000 to Max 30,00,000</span>
+                            </div>
+                        </div>
+                    </div>`;
+                                break;
+
+                            case 'closeCreditCard':
+                                html = `<div class="option-card" type="closeCreditCard" style="display: none;">
+                        <div class="option-card-title"><span>Close my oldest credit card</span>\r\n\u003cdiv class=\u0027cibil-tooltip cibil-tooltip-info tooltip-toggle\u0027 tooltip-target=\u0022#tooltipBox\u0022\u003e\r\n\u003c\/div\u003e\r\n\r\n\u003cdiv class=\u0022tooltip-box \u0022 id=\u0022tooltipBox\u0022\u003e\r\n  \u003cdiv class=\u0022tooltip-box__wraper\u0022\u003e\r\n      \u003cdiv class=\u0022content\u0022\u003e\r\n        Check the impact of closing your oldest credit card.\u003cbr\u003eA longer credit history can help in predicting your future credit behavior more accurately. In general, longer the duration of a clean credit history, the higher is your CIBIL score.\r\n      \u003c\/div\u003e\r\n  \u003c\/div\u003e\r\n\u003c\/div\u003e\r\n\r\n</div>
+                        <div class="options-container">
+                            <div class="custom-radio-input">
+                                <input type="radio" name="closeCard" id="true" value="yes" onchange="checkFilled()" required>
+                                <label for="true">Yes</label>
+                            </div>
+                            <div class="custom-radio-input">
+                                <input type="radio" name="closeCard" id="false" value="no" onchange="checkFilled()" required>
+                                <label for="false">No</label>
+                            </div>
+                        </div>
+                    </div>`;
+                                break;
+
+                            case 'clearBalance':
+                                html = `<div class="option-card" type="clearBalance" style="display: none;">
+                        <div class="option-card-title"><span>Clear the outstanding balances on all my active credit cards</span>\r\n\u003cdiv class=\u0027cibil-tooltip cibil-tooltip-info tooltip-toggle\u0027 tooltip-target=\u0022#tooltipBox\u0022\u003e\r\n\u003c\/div\u003e\r\n\r\n\u003cdiv class=\u0022tooltip-box \u0022 id=\u0022tooltipBox\u0022\u003e\r\n  \u003cdiv class=\u0022tooltip-box__wraper\u0022\u003e\r\n      \u003cdiv class=\u0022content\u0022\u003e\r\n         See how paying off all outstanding balance on your credit cards will impact your CIBIL Score. Controlling your outstanding balances indicates a reduced repayment burden which may positively impact your CIBIL score.\r\n      \u003c\/div\u003e\r\n  \u003c\/div\u003e\r\n\u003c\/div\u003e\r\n\r\n</div>
+                        <div class="options-container">
+                            <div class="custom-radio-input">
+                                <input type="radio" name="clearBalance" id="yes" value="yes" onchange="checkFilled()" required>
+                                <label for="yes">Yes</label>
+                            </div>
+                            <div class="custom-radio-input">
+                                <input type="radio" name="clearBalance" id="no" value="no" onchange="checkFilled()" required>
+                                <label for="no">No</label>
+                            </div>
+                        </div>
+                    </div>`;
+                                break;
+
+                            case 'clearAccountBalance':
+                                html = `<div class="option-card" type="clearAccountBalance" style="display: none;">
+                        <div class="option-card-title"><span>Clear the outstanding balances on your active accounts (s)</span>\r\n\u003cdiv class=\u0027cibil-tooltip cibil-tooltip-info tooltip-toggle\u0027 tooltip-target=\u0022#tooltipBox\u0022\u003e\r\n\u003c\/div\u003e\r\n\r\n\u003cdiv class=\u0022tooltip-box \u0022 id=\u0022tooltipBox\u0022\u003e\r\n  \u003cdiv class=\u0022tooltip-box__wraper\u0022\u003e\r\n      \u003cdiv class=\u0022content\u0022\u003e\r\n        Assess how your credit score is impacted when the outstanding balances on your accounts are settled.\u003cbr\u003eHaving your outstanding balances under control means less repayment burden, which can positively impact your credit score.\r\n      \u003c\/div\u003e\r\n  \u003c\/div\u003e\r\n\u003c\/div\u003e\r\n\r\n</div>
+                        <div class="options-container">
+
+                            <div class="group long-radio">
+                                <input name="chooseAccountRadio" onchange="chooseAccount(this)" type="radio" id="allaccount" value="allaccount" checked>
+                                <label for="allaccount">Clear all outstanding</label>
+                            </div>
+                            <div class="group long-radio">
+                                <input name="chooseAccountRadio" onchange="chooseAccount(this)" type="radio" id="chooseaccount" value="chooseaccount">
+                                <label for="chooseaccount">Choose accounts to pay</label>
+                            </div>
+
+                            <div class="chooseAccount-wrapper">
+                                <div class="group">
+                                    <label for="loantype">Choose account to pay</label>
+                                    <input type="hidden" id="loantype">
+                                    <div class="custom-select-input" onclick="customSelectInput(this)">
+                                        <span class="custom-select-value">Account Name / xx 1234</span>
+                                        <div class="custom-select-options">
+                                            <span onclick="customSelectOption(this)" class="selected valueTarget">Account Name / xx 1234</span>
+                                            <span onclick="customSelectOption(this)" class="valueTarget" >Account Name / xx 4567</span>
+                                        </div>
+                                    </div>
+                                    <span class="message"></span>
+                                </div>
+                                <div class="group">
+                                    <label for="amount">Choose how much to pay</label>
+                                    <div class="input-holder">
+                                        <span class="currency">₹</span>
+                                        <input class="input-currency" onkeyup="formatCurrency(this)" type="text" id="amount">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="group message-group"></div>
+                            <div class="group message-group" style="margin-right: 0">
+                                <span class="message">Added amount cannot be higher than the outstanding balance on this account</span>
+                            </div>
+                            <div class="addPaymnet-container">
+                                <a class="addPayment" onclick="addPayment(this)">+ Add another payment</a>
+                            </div>
+                        </div>
+                    </div>`;
+                                break;
+                            case 'newEnquiry':
+                                html = `<div class="option-card" type="newEnquiry" style="display: none;">
+                        <div class="option-card-title"><span>Add a New Enquiry</span>\r\n\u003cdiv class=\u0027cibil-tooltip cibil-tooltip-info tooltip-toggle\u0027 tooltip-target=\u0022#tooltipBox\u0022\u003e\r\n\u003c\/div\u003e\r\n\r\n\u003cdiv class=\u0022tooltip-box \u0022 id=\u0022tooltipBox\u0022\u003e\r\n  \u003cdiv class=\u0022tooltip-box__wraper\u0022\u003e\r\n      \u003cdiv class=\u0022content\u0022\u003e\r\n        Understand how a new credit enquiry by a lender on your account impacts your credit score.\u003cbr\u003eEnsure that you are applying for credit in moderation as multiple hard inquiries, such as applying for a credit card or a loan, could affect your score. Making frequent credit applications may also send a negative signal to lending institutions about your credit profile. Maintain an even mix of secured and unsecured credit as too much reliance on unsecured credit may negatively impact your credit score.\r\n      \u003c\/div\u003e\r\n  \u003c\/div\u003e\r\n\u003c\/div\u003e\r\n\r\n</div>
+                        <div class="options-container">
+                            <div class="group">
+                                <label for="loantype">Type</label>
+                                <input type="hidden" id="loantype">
+                                <div class="custom-select-input" onclick="customSelectInput(this)">
+                                    <span class="custom-select-value">Home Loan</span>
+                                    <div class="custom-select-options">
+                                        <span onclick="customSelectOption(this)" min="1000000" max="3000000" class="selected valueTarget">Home Loan</span>
+                                        <span onclick="customSelectOption(this)" min="2000000" max="4000000" class="valueTarget">Credit Card</span>
+                                        <span onclick="customSelectOption(this)" min="800000" max="3000000" class="valueTarget">Auto Loan</span>
+                                        <span onclick="customSelectOption(this)" min="100000" max="2000000" class="valueTarget">Personal Loan</span>
+                                    </div>
+                                </div>
+                                <span class="message"></span>
+                            </div>
+                            <div class="group">
+                                <label for="amount">Loan Amount/Credit Limit</label>
+                                <div class="input-holder">
+                                    <span class="currency">₹</span>
+                                    <input class="input-currency" type="text" id="amount" min="1000000" max="3000000" onkeyup="formatCurrency(this);validateLoanAmount(this)" required>
+                                </div>
+                                <span class="message loanLimitMessage">Min 10,00,000 to Max 30,00,000</span>
+                            </div>
+                        </div>
+                    </div>`;
+                                break;
+                        }
+
+                        //console.log(html)
+
+                        // $(element).parents('.scenario-body').hide()
+                        $(element).parents('.scenario-body').append(html)
+                        setTimeout(function () { $(element).parents('.scenario-body').find('.option-card').fadeIn('slow') }, 500)
+                        $(element).parents('.scenario').removeClass('blank');
+                        $('.scenario-list').removeClass('hasBlank')
+                        setTimeout(addTooltip(), 500)
+                        checkFilled()
+
+                        let scenarioCount = $(element).parents('.scenario').find('.scenario-name').text().replace(/\D/g, '');
+                        let text = $(element).text()
+                        $(element).parents('.scenario').find('.scenario-name').html("Scenario <b>" + scenarioCount + "</b><span class='scenario-heading'> : " + text + "</span>")
+                    }
+
+                    function deleteScenario(element) {
+                        let counter = parseInt($('#counter').val()) - 1;
+                        counter <= 5 ? $('.add-scenario, .reset-scenario').show() : '';
+                        $('#counter').val(counter)
+                        let parentElement = $(element).parents('.scenario')
+                        let optionValue = parentElement.find('.option-card').attr('type')
+                        let value = $('#optionsAdded').val();
+                        $('#optionsAdded').val(value.replace(optionValue + ",", "")).trigger('change');;
+                        parentElement.remove();
+                        $('.scenario-name b').each(function (i) {
+                            // $(this).text('Add Scenario '+(i+1))
+                            $(this).text($(this).text().replace(/[0-9]/g, i + 1))
+                        })
+                        enableAddScenario();
+                        checkFilled()
+                        counter < 1 ? addScenario() : '';
+                    }
+                    function cancelAction(element) {
+                        $(element).parents('.scenario-header').find('.confirmation').fadeOut("fast").removeClass('show');
+                        $(element).parents('.scenario-header').removeClass('confirmationOn');
+                    }
+                    function showConfirmation(element) {
+                        $(element).parents('.scenario-header').addClass('confirmationOn');
+                        $(element).parents('.scenario-header').find('.confirmation').fadeIn("fast").addClass('show');
+                        //console.log($(element).parents('.scenario-header'))
+                    }
+                    function deleteGroup(element) {
+                        $(element).parents('.group-wrap').remove();
+                    }
+                    function validateLoanAmount(element) {
+                        let loanAmount = parseInt($(element).val().replace(/[^\d]/g, ''));
+
+                        if (loanAmount >= $(element).attr('min') && loanAmount <= $(element).attr('max')) {
+                            $(element).parent().next(".message").hide("fast");
+                        } else {
+                            $(element).parent().next(".message").show("fast");
+                            $('.smiluate-now-cta').addClass('disabled')
+                        }
+                    }
+
+                    function checkFilled() {
+                        let valid = true;
+                        $('.score-simulator-section [required]').each(function () {
+                            if ($(this).is(':invalid') || !$(this).val()) valid = false;
+                        })
+                        if (!valid) $('.smiluate-now-cta').addClass('disabled');
+                        else $('.smiluate-now-cta').removeClass('disabled');
+                    }
+                </script>
+
+                <!-- <footer>
+                    <div class="page-width ">
+                        <p class="footer-text hide-sm-down">© Copyright 2022 TransUnion CIBIL Limited (Formerly: Credit Information Bureau (India) Limited). All Rights Reserved.</p>
+                        <p class="footer-text hide-md-up">© Copyright 2022 TransUnion CIBIL Limited<br>(Formerly: Credit Information Bureau (India) Limited). All Rights Reserved.</p>
+                        <div class="footer-list">
+                            <a href="" class="footer-list-item">FAQs</a>
+                            <a href="" class="footer-list-item">Terms and Conditions</a>
+                            <a href="" class="footer-list-item">Privacy Policy</a>
+
+                        </div>
+                    </div>
+                </footer> -->
+
+
+                <script src="./js/jquery.min.js"></script>
+                <script src="./js/bootstrap.bundle.min.js"></script>
+                <script src="./js/global.js"></script>
+                <script src="./js/video.min.js"></script>
+                <script src="./js/jquery.easypiechart.min.js"></script>
+                <script src="./js/chart.min.js"></script>
+                <script src="./js/slick.min.js"></script>
+                <script type="text/javascript" src="./js/intro.min.js"></script>
+                <script src="./js/scripts.js"></script>
+                <script src="./js/forms.js"></script>
+
+            </div>
+        </div>
+    </body>
+
+</html>

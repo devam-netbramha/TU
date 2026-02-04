@@ -1,0 +1,2084 @@
+<!DOCTYPE html>
+<html ⚡4email data-css-strict lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta content="text/html; charset=utf-8" />
+    <meta content="width=device-width, initial-scale=1.0 ,user-scalable=no" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="format-detection" content="date=no" />
+    <meta name="format-detection" content="address=no" />
+    <meta name="format-detection" content="email=no" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <meta name="description" content="CIBIL Emailer">
+    <meta name="keywords" content="CIBIL Emailer">
+
+    <script async src="https://cdn.ampproject.org/v0.js"></script>
+    <script async custom-element="amp-selector" src="https://cdn.ampproject.org/v0/amp-selector-0.1.js"></script>
+    <script async custom-element="amp-bind" src="https://cdn.ampproject.org/v0/amp-bind-0.1.js"></script>
+    <style amp4email-boilerplate>
+      body {
+        visibility: hidden
+      }
+    </style>
+    <style amp-custom>
+      * {
+        font-family: 'Intro';
+      }
+
+      .btn-next {
+        font-size: 14px;
+        font-family: 'Intro';
+      }
+
+      .bg_light_blue {
+        background: #F7F9FA;
+        border-radius: 20px;
+      }
+
+      .option {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 8px;
+        gap: 8px;
+        background: #FFFFFF;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        cursor: pointer;
+        border: 0px;
+        width: 100%;
+      }
+
+      .btn-width {
+        width: 328px;
+      }
+
+      .img-width {
+        width: 328px;
+      }
+
+      .outer-tabs {
+        padding: 24px 92px;
+      }
+
+      .socialImageWrapper {
+        padding: 8px;
+      }
+
+      ul li {
+        color: #00A6CA;
+        font-size: 1.6em;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      #MessageViewBody a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .desktop_hide,
+      .desktop_hide table {
+        display: none;
+        max-height: 0px;
+        overflow: hidden;
+      }
+
+      @media (max-width:700px) {
+        .desktop_hide table.icons-inner {
+          display: inline-block;
+        }
+
+        .icons-inner {
+          text-align: center;
+        }
+
+        .icons-inner td {
+          margin: 0 auto;
+        }
+
+        .fullMobileWidth,
+        .row-content {
+          width: 100%;
+        }
+
+        .mobile_hide {
+          display: none;
+        }
+
+        .stack .column {
+          width: 100%;
+          display: block;
+        }
+
+        .mobile_hide {
+          min-height: 0;
+          max-height: 0;
+          max-width: 0;
+          overflow: hidden;
+          font-size: 0px;
+        }
+
+        .desktop_hide,
+        .desktop_hide table {
+          display: table;
+          max-height: none;
+        }
+
+        .row-2 .column-1 .block-2.heading_block td.pad {
+          padding: 10px 60px 30px;
+        }
+
+        .row-2 .column-1 .block-2.heading_block h1 {
+          font-size: 33px;
+        }
+
+        .row-4 .column-1 .block-1.paragraph_block td.pad {
+          padding: 5px 30px;
+        }
+
+        .row-5 .column-1 .block-1.heading_block h3 {
+          font-size: 26px;
+        }
+
+        .row-5 .column-1 .block-2.heading_block h2,
+        .row-9 .column-1 .block-1.heading_block h2 {
+          font-size: 20px;
+        }
+
+        .row-6 .column-2 {
+          padding: 30px 30px 30px 50px;
+        }
+      }
+
+      .inner-table {
+        padding: 2em;
+        background-color: #ffffff;
+        margin-top: 0px;
+      }
+
+      .outer-table {
+        margin: 24px auto;
+        max-width: 640px;
+      }
+
+      .corner-radius {
+        border-radius: 0px;
+      }
+
+      .socialImageWrapper {
+        padding: 8px;
+      }
+
+      #firstCard {
+        margin-top: 0px;
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      .unstyle-auto-detected-links *,
+      .aBn {
+        border-bottom: 0;
+        color: inherit;
+        text-decoration: none;
+        font-size: inherit;
+        font-family: inherit;
+        font-weight: inherit;
+        line-height: inherit;
+      }
+
+      /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+      .a6S {
+        display: none;
+        opacity: 0.01;
+      }
+
+      /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+      .im {
+        color: inherit;
+      }
+
+      /* If the above doesn't work, add a .g-img class to any image in question. */
+      img.g-img+div {
+        display: none;
+      }
+
+      @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+        u~div .email-container {
+          min-width: 320px;
+        }
+
+        .corner-radius {
+          border-radius: 0px;
+        }
+
+        .inner-table {
+          padding: 1.5em 0em;
+          background-color: #ffffff;
+          margin-top: 0px;
+        }
+      }
+
+      /* iPhone 6, 6S, 7, 8, and X */
+      @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+        u~div .email-container {
+          min-width: 375px;
+        }
+
+        .corner-radius {
+          border-radius: 0px;
+        }
+
+        .inner-table {
+          padding: 1.5em 0em;
+          background-color: #ffffff;
+          margin-top: 0px;
+        }
+      }
+
+      /* for mobile view */
+      @media only screen and (max-device-width: 600px) {
+        u~div .email-container {
+          min-width: 375px;
+        }
+
+        .corner-radius {
+          border-radius: 0px;
+        }
+
+        .inner-table {
+          padding: 1.5em 0em;
+          background-color: #ffffff;
+          margin-top: 0px;
+        }
+
+        .login-text {
+          padding-right: 10px;
+        }
+
+        .slidecontainer {
+          width: 100%;
+        }
+
+        .btn-width {
+          width: 250px;
+        }
+
+        .img-width {
+          width: 250px;
+        }
+
+        .outer-tabs {
+          padding: 24px 10px;
+        }
+      }
+
+      /* iPhone 6+, 7+, and 8+ */
+      @media only screen and (min-device-width: 414px) {
+        u~div .email-container {
+          min-width: 414px;
+        }
+      }
+
+      /* custom css start */
+      .bg_white {
+        background: #ffffff;
+      }
+
+      .bg_grey {
+        background: #E5E5E5;
+      }
+
+      .bg_light_grey {
+        background: #F7F9FA;
+      }
+
+      .email-section {
+        padding: 0em;
+      }
+
+      /* custom css end */
+      /*BUTTON*/
+      .btn {
+        padding: 10px 15px;
+      }
+
+      .btn.btn-primary {
+        border-radius: 30px;
+        background: #f3a333;
+        color: #ffffff;
+      }
+
+      /*LOGO*/
+      .logo h1 {
+        margin: 0;
+      }
+
+      .logo h1 a {
+        color: #000;
+        font-size: 20px;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-family: 'Montserrat', sans-serif;
+      }
+
+      /*HERO*/
+      .hero {
+        position: relative;
+      }
+
+      .hero .text {
+        color: rgba(255, 255, 255, .8);
+      }
+
+      .hero .text h2 {
+        color: #ffffff;
+        font-size: 30px;
+        margin-bottom: 0;
+      }
+
+      .heading-section h2 {
+        color: #000000;
+        font-size: 28px;
+        margin-top: 0;
+        line-height: 1.4;
+      }
+
+      .heading-section .subheading {
+        margin-bottom: 20px;
+        display: inline-block;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: rgba(0, 0, 0, .4);
+        position: relative;
+      }
+
+      .heading-section-white {
+        color: rgba(255, 255, 255, .8);
+      }
+
+      .heading-section-white h2 {
+        font-size: 28px;
+        font-family: 'Intro';
+        line-height: 1;
+        padding-bottom: 0;
+      }
+
+      .heading-section-white h2 {
+        color: #ffffff;
+      }
+
+      .heading-section-white .subheading {
+        margin-bottom: 0;
+        display: inline-block;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: rgba(255, 255, 255, .4);
+      }
+
+      .icon {
+        text-align: center;
+      }
+
+      /*SERVICES*/
+      .text-services {
+        padding: 10px 10px 0;
+        text-align: center;
+      }
+
+      .text-services h3 {
+        font-size: 20px;
+      }
+
+      /*BLOG*/
+      .text-services .meta {
+        text-transform: uppercase;
+        font-size: 14px;
+      }
+
+      /*TESTIMONY*/
+      .text-testimony .name {
+        margin: 0;
+      }
+
+      .text-testimony .position {
+        color: rgba(0, 0, 0, .3);
+      }
+
+      /*VIDEO*/
+      .img {
+        width: 100%;
+        height: auto;
+        position: relative;
+      }
+
+      .img .icon {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        margin-top: -25px;
+      }
+
+      .img .icon a {
+        display: block;
+        width: 60px;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        margin-left: -25px;
+      }
+
+      @media screen and (max-width: 500px) {
+        .icon {
+          text-align: left;
+        }
+
+        .text-services {
+          padding-left: 0;
+          padding-right: 20px;
+          text-align: left;
+        }
+      }
+
+      /* Styles for the flex layout based tabs */
+      amp-selector[role=tablist].tabs-with-flex {
+        display: flex;
+        flex-wrap: wrap;
+        color: #595959;
+        font-size: 12px;
+        font-weight: 400;
+        margin: 0px;
+      }
+
+      amp-selector[role=tablist].tabs-with-flex [role=tab] {
+        flex-grow: 1;
+        /* custom styling, feel free to change */
+        text-align: center;
+        padding: 0.5rem;
+        border-bottom: 1px solid #BFBFBF;
+      }
+
+      amp-selector[role=tablist].tabs-with-flex [role=tab][selected] {
+        outline: none;
+        /* custom styling, feel free to change */
+        border-bottom: 2px solid #00A6CA;
+        color: #262626;
+        font-weight: 700;
+        font-family: 'Intro';
+        margin: 0px;
+      }
+
+      amp-selector[role=tablist].tabs-with-flex [role=tabpanel] {
+        display: none;
+        width: 100%;
+        order: 1;
+        padding: 2rem;
+      }
+
+      amp-selector[role=tablist].tabs-with-flex [role=tab][selected]+[role=tabpanel] {
+        display: block;
+      }
+
+      /* Styles for the selector based tabs */
+      amp-selector[role=tablist].tabs-with-selector {
+        display: flex;
+      }
+
+      amp-selector[role=tablist].tabs-with-selector [role=tab][selected] {
+        outline: none;
+        /* custom styling, feel free to change */
+        border-bottom: 2px solid #00A6CA;
+        color: #262626;
+        font-weight: 700;
+        font-family: 'Intro';
+      }
+
+      amp-selector[role=tablist].tabs-with-selector {
+        display: flex;
+      }
+
+      amp-selector[role=tablist].tabs-with-selector [role=tab] {
+        /* custom styling, feel free to change */
+        width: 100%;
+        text-align: center;
+        padding: 0.5rem;
+      }
+
+      amp-selector.tabpanels [role=tabpanel] {
+        display: none;
+        /* custom styling, feel free to change */
+        padding: 2rem;
+      }
+
+      amp-selector.tabpanels [role=tabpanel][selected] {
+        outline: none;
+        display: block;
+      }
+
+      amp-selector[role=tablist] [role=tab][selected]+[role=tabpanel] {
+        display: block;
+      }
+
+      input[type=text] {
+        text-align: center;
+        font-family: 'Intro';
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 400;
+      }
+
+      table {
+        border-spacing: 0px;
+      }
+
+      /* slider css */
+      .slidecontainer {
+        width: 100%;
+      }
+
+      .slider {
+        -webkit-appearance: none;
+        width: 100%;
+        height: 1px;
+        background: #D9D9D9;
+        outline: none;
+        transform: translate3d(0, 0, 0);
+      }
+
+      .slider:hover {
+        opacity: 1;
+      }
+
+      input:focus {
+        outline: none;
+      }
+
+      .pc-gmail-fix {
+        display: none;
+        display: none;
+      }
+
+      .footer-address {
+        padding: 0px 0px 0px 0px;
+        line-height: 143%;
+        letter-spacing: -0.2px;
+        font-family: Roboto, Arial, Helvetica, sans-serif;
+        font-size: 10px;
+        font-weight: 300;
+        color: #262626;
+        text-align: left;
+        text-align-last: left;
+        font-variant-ligatures: normal;
+      }
+
+      .follow-title {
+        padding: 0px 0px 0px 0px;
+        line-height: 143%;
+        letter-spacing: -0.2px;
+        font-family: Fira Sans, Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        font-weight: normal;
+        color: #262626;
+        text-align: left;
+        text-align-last: left;
+        font-variant-ligatures: normal;
+      }
+
+      .pc-grid-td-first.applink {
+        padding-top: 0px;
+        padding-right: 7.5px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+      }
+
+      .pc-grid-td-last.applink {
+        padding-top: 0px;
+        padding-right: 0px;
+        padding-bottom: 0px;
+        padding-left: 7.5px;
+      }
+
+      .social-container {
+        width: 50%;
+        padding-top: 0px;
+        padding-right: 0px;
+        padding-bottom: 0px;
+        padding-left: 20px;
+      }
+
+      .footer-content-container {
+        width: 50%;
+        padding-top: 0px;
+        padding-right: 20px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+      }
+
+      .applinkText {
+        width: 50%;
+        padding-top: 0px;
+        padding-right: 20px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+      }
+
+      .applinkImages {
+        width: 50%;
+        padding-top: 0px;
+        padding-right: 0px;
+        padding-bottom: 0px;
+        padding-left: 20px;
+      }
+
+      .ctaText {
+        width: 70%;
+        padding-top: 0px;
+        padding-right: 20px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+      }
+
+      .ctaContainer {
+        width: 30%;
+        padding-top: 0px;
+        padding-right: 0px;
+        padding-bottom: 0px;
+        padding-left: 20px;
+      }
+
+      .pc-w520-padding-30-30-30-30.footer-container,
+      .pc-w620-padding-35-35-35-35.footer-container {
+        padding: 20px 40px 20px 40px;
+        border-radius: 0px;
+        background-color: #ffffff;
+      }
+
+      @media (min-width: 621px) {
+        .pc-lg-hide {
+          display: none;
+        }
+
+        .pc-lg-bg-img-hide {
+          background-image: none;
+        }
+      }
+
+      @media (max-width: 620px) {
+        .pc-project-body {
+          min-width: 0px;
+        }
+
+        .pc-project-container {
+          width: 100%;
+        }
+
+        .pc-sm-hide {
+          display: none;
+        }
+
+        .pc-sm-bg-img-hide {
+          background-image: none;
+        }
+
+        .pc-w620-padding-20-0 {
+          padding-top: 10px;
+          padding-bottom: 10px;
+        }
+
+        .pc-w620-padding-25-35-25-35 {
+          padding: 25px 35px 25px 35px;
+        }
+
+        .pc-w620-padding-40-0 {
+          padding-top: 20px;
+          padding-bottom: 20px;
+        }
+
+        .pc-w620-padding-0-40 {
+          padding-left: 20px;
+          padding-right: 20px;
+        }
+
+        table.pc-w620-spacing-0-0-0-0 {
+          margin: 0px 0px 0px 0px;
+        }
+
+        td.pc-w620-spacing-0-0-0-0,
+        th.pc-w620-spacing-0-0-0-0 {
+          margin: 0;
+          padding: 0px 0px 0px 0px;
+        }
+
+        .pc-w620-padding-0-0-0-0 {
+          padding: 0px 0px 0px 0px;
+        }
+
+        .pc-w620-valign-top {
+          vertical-align: top;
+        }
+
+        td.pc-w620-halign-center {
+          text-align: center;
+        }
+
+        table.pc-w620-halign-center {
+          float: none;
+          margin-right: auto;
+          margin-left: auto;
+        }
+
+        img.pc-w620-halign-center {
+          margin-right: auto;
+          margin-left: auto;
+        }
+
+        div.pc-w620-align-center,
+        th.pc-w620-align-center,
+        a.pc-w620-align-center,
+        td.pc-w620-align-center {
+          text-align: center;
+          text-align-last: center;
+        }
+
+        table.pc-w620-align-center {
+          float: none;
+          margin-right: auto;
+          margin-left: auto;
+        }
+
+        img.pc-w620-align-center {
+          margin-right: auto;
+          margin-left: auto;
+        }
+
+        .pc-w620-padding-0-10 {
+          padding-left: 5px;
+          padding-right: 5px;
+        }
+
+        .pc-w620-valign-middle {
+          vertical-align: middle;
+        }
+
+        .pc-w620-padding-35-35-35-35 {
+          padding: 35px 35px 35px 35px;
+        }
+
+        .pc-w620-gridCollapsed-1>tbody,
+        .pc-w620-gridCollapsed-1>tbody>tr,
+        .pc-w620-gridCollapsed-1>tr {
+          display: inline-block;
+        }
+
+        .pc-w620-gridCollapsed-1.pc-width-fill>tbody,
+        .pc-w620-gridCollapsed-1.pc-width-fill>tbody>tr,
+        .pc-w620-gridCollapsed-1.pc-width-fill>tr {
+          width: 100%;
+        }
+
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tbody,
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tbody>tr,
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tr {
+          width: 100%;
+        }
+
+        .pc-w620-gridCollapsed-1>tbody>tr>td,
+        .pc-w620-gridCollapsed-1>tr>td {
+          display: block;
+          width: auto;
+          padding-left: 0;
+          padding-right: 0;
+        }
+
+        .pc-w620-gridCollapsed-1.pc-width-fill>tbody>tr>td,
+        .pc-w620-gridCollapsed-1.pc-width-fill>tr>td {
+          width: 100%;
+        }
+
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tbody>tr>td,
+        .pc-w620-gridCollapsed-1.pc-w620-width-fill>tr>td {
+          width: 100%;
+        }
+
+        .pc-w620-gridCollapsed-1>tbody>.pc-grid-tr-first>.pc-grid-td-first,
+        pc-w620-gridCollapsed-1>.pc-grid-tr-first>.pc-grid-td-first {
+          padding-top: 0;
+        }
+
+        .pc-w620-gridCollapsed-1>tbody>.pc-grid-tr-last>.pc-grid-td-last,
+        pc-w620-gridCollapsed-1>.pc-grid-tr-last>.pc-grid-td-last {
+          padding-bottom: 0;
+        }
+
+        .pc-w620-gridCollapsed-0>tbody>.pc-grid-tr-first>td,
+        .pc-w620-gridCollapsed-0>.pc-grid-tr-first>td {
+          padding-top: 0;
+        }
+
+        .pc-w620-gridCollapsed-0>tbody>.pc-grid-tr-last>td,
+        .pc-w620-gridCollapsed-0>.pc-grid-tr-last>td {
+          padding-bottom: 0;
+        }
+
+        .pc-w620-gridCollapsed-0>tbody>tr>.pc-grid-td-first,
+        .pc-w620-gridCollapsed-0>tr>.pc-grid-td-first {
+          padding-left: 0;
+        }
+
+        .pc-w620-gridCollapsed-0>tbody>tr>.pc-grid-td-last,
+        .pc-w620-gridCollapsed-0>tr>.pc-grid-td-last {
+          padding-right: 0;
+        }
+
+        .pc-w620-tableCollapsed-1>tbody,
+        .pc-w620-tableCollapsed-1>tbody>tr,
+        .pc-w620-tableCollapsed-1>tr {
+          display: block;
+        }
+
+        .pc-w620-tableCollapsed-1.pc-width-fill>tbody,
+        .pc-w620-tableCollapsed-1.pc-width-fill>tbody>tr,
+        .pc-w620-tableCollapsed-1.pc-width-fill>tr {
+          width: 100%;
+        }
+
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tbody,
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tbody>tr,
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tr {
+          width: 100%;
+        }
+
+        .pc-w620-tableCollapsed-1>tbody>tr>td,
+        .pc-w620-tableCollapsed-1>tr>td {
+          display: block;
+          width: auto;
+        }
+
+        .pc-w620-tableCollapsed-1.pc-width-fill>tbody>tr>td,
+        .pc-w620-tableCollapsed-1.pc-width-fill>tr>td {
+          width: 100%;
+        }
+
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tbody>tr>td,
+        .pc-w620-tableCollapsed-1.pc-w620-width-fill>tr>td {
+          width: 100%;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .pc-w520-padding-25-30-25-30 {
+          padding: 25px 30px 25px 30px;
+        }
+
+        .pc-w520-padding-30-30-30-30 {
+          padding: 30px 30px 30px 30px;
+        }
+      }
+    </style>
+    <!-- CSS Reset : END -->
+  </head>
+
+  <body style="margin: 0; background-color: #E5E5E5; padding: 0;">
+    <amp-state id="personalLoan">
+      <script type="application/json">
+{
+"amount": 800000,
+"tenure": 36,
+"rate": 12,
+"test": 0
+}
+</script>
+    </amp-state>
+    <amp-state id="homeLoan">
+      <script type="application/json">
+{
+"amount": 3000000,
+"tenure": 20,
+"rate": 5,
+"test": 0
+}
+</script>
+    </amp-state>
+    <amp-state id="carLoan">
+      <script type="application/json">
+{
+"amount": 1500000,
+"tenure": 60,
+"rate": 8,
+"test": 0
+}
+</script>
+    </amp-state>
+    <table id="main-table" cellpadding="0" cellspacing="0" class="nl-container" role="presentation" style="background-color: #E5E5E5;" width="100%">
+      <tbody>
+        <tr>
+          <td>
+            <table class="outer-table" align="center" role="presentation" cellspacing="0" cellpadding="0" width="100%" style="margin: 0px auto;">
+              <tr class="bg_grey">
+                <td>
+                  <table id="firstCard" class="inner-table bg_white corner-radius" role="presentation" cellspacing="0" cellpadding="0" width="100%">
+                    <tr>
+                      <td align="center">
+                        <table style="width: 100%; margin: 0; margin-bottom: 14px;">
+                          <tr>
+                            <td class="bg_white logo" style="padding: 0px; text-align: left">
+                              <a href="https://www.cibil.com/" target="_blank">
+                                <amp-img src="https://i.im.ge/2023/03/25/Iof3qM.image-7625.png" alt="Logo" style="margin:0; max-width: 88px;" height="40" width="88"></amp-img>
+                              </a>
+                            </td>
+                            <td class="bg_white email-section" width="50%" style="padding: 0px; text-align: right">
+                              <a href="https://www.cibil.com/" target="_blank">
+                                <p class="login-text" style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 16px;line-height: 150%;/* or 24px */text-align: right;color: #00A6CA;margin: 0px;text-decoration-line: underline;font-feature-settings: 'ss01' on;">
+                                  Login
+                                </p>
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <h2 hidden [text]="totalScore">0</h2>
+                      </td>
+                    </tr>
+                    <tr align="center">
+                      <td colspan="2" class="bg_white email-section" style="text-align:center;" align="center">
+                        <table id="q1" data-card="1" class="bg_light_blue quiz-card" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="padding: 24px 32px 32px; margin: 0px; margin-top: 14px; background-color: #F7F9FA;">
+                          <tbody>
+                            <tr>
+                              <td colspan="2">
+                                <h1 class="quizHeading" style="font-family:'Intro';font-style: normal;font-weight: 700;font-size: 24px;line-height: 217%;/* identical to box height, or 52px */text-align: center;margin-top: 0px;margin-bottom: 0px;color: #262626;font-feature-settings: 'ss01' on;"> Loan<span style="color: #00A6CA;"> EMI Calculator</span>
+                                </h1>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2">
+                                <p id="quizSubHead" class="quizHeading" style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 16px;line-height: 150%;/* or 24px */text-align: center;color: #595959;margin-top: 2px;margin-bottom: 24px;">
+                                  Calculate your EMI and choose the most suitable one
+                                </p>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td class="bg_light_grey email-section">
+                                <table style="text-align: center; border-radius: 24px;" class="bg_white outer-tabs">
+                                  <tr>
+                                    <td align="left">
+                                      <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 14px;line-height: 143%;/* or 20px */text-align: left;color: #000000;margin-top: 0px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                        How EMI is Calculated,
+                                      </p>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left">
+                                      <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color: #595959;margin-top: 4px;margin-bottom: 10px;font-feature-settings: 'ss01' on;">
+                                        The loan EMI is set based on factors such as the loan amount, tenure and the interest rate. The higher the tenure of the loan, the lower the EMI monthly interest rates.
+                                      </p>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left">
+                                      <amp-selector class="tabs-with-flex" role="tablist" keyboard-select-mode="focus">
+                                        <div id="tab1" role="tab" aria-controls="tabpanel1" option selected style="padding: 8px">
+                                          <p style="margin: 0px">
+                                            Personal Loan
+                                          </p>
+                                        </div>
+                                        <div id="tabpanel1" role="tabpanel" aria-labelledby="tab1" style="padding: 16px 0px 0px;">
+                                          <table style="width: 100%;">
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color: #595959;margin-top: 0px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Enter Loan Amount (₹)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center" style="padding: 0px;">
+                                                <input type="text" name="amountPL" id="amountPL" on="input-throttled:AMP.setState({ personalLoan: { amount: event.value} })" value="₹ 800000" [value]="personalLoan.amount" style="font-size: 14px;font-family: 'Intro';font-weight: 400;width: 100%;height: 42px;border-radius: 8px;border: 1px solid #D9D9D9;padding: 0px;color: #262626;">
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <div class="slidecontainer" style="margin-top: 2px; margin-bottom: 4px;">
+                                                  <input name="amountSliderPL" id="amountSliderPL" type="range" min="25000" max="5000000" value="800000" [value]="personalLoan.amount" on="input-throttled:AMP.setState({ personalLoan: { amount: event.value} })" class="slider" style="margin: 0px;">
+                                                </div>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 133%;/* or 16px */text-align: left;color: #595959;margin-top:4px;margin-bottom:8px;font-feature-settings: 'ss01' on;">
+                                                  25,000
+                                                </p>
+                                              </td>
+                                              <td align="right">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 133%;/* or 16px */text-align: right;color: #595959;margin-top:2px;margin-bottom:8px;font-feature-settings: 'ss01' on;">
+                                                  50,00,000
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color: #262626;margin-top: 8px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Tenure (in months)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <table style="border-collapse: collapse; border-spacing: 0px;">
+                                                  <tr>
+                                                    <td align="center" style="padding: 0px;">
+                                                      <button style="padding: 0px;border: 0px;height: 42px;width: 42px;border-radius: 8px 0px 0px 8px;margin: 0px;margin-top: 4px; margin-bottom: 8px;cursor: pointer;" on="tap:AMP.setState({ personalLoan: { tenure : personalLoan.tenure < 1 ? 0 : personalLoan.tenure - 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBoN1.Frame-1000005183.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                    <td align="center" style="padding: 0px; width: 244px;">
+                                                      <input type="text" value="36" placeholder="12 Months" [value]="personalLoan.tenure" on="input-throttled:AMP.setState({ personalLoan : { tenure : event.value } })" style="font-size: 14px;font-family: 'Intro';font-weight: 400;color: #262626;width: 100%;height: 42px;border-radius: 0px;border: 1px solid #D9D9D9;margin-top: 4px;margin-bottom: 8px;">
+                                                    </td>
+                                                    <td align="center" style="padding: 0px;">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px;
+                                                                            border-radius: 0px 8px 8px 0px; cursor: pointer; margin-top: 4px;
+                                                                                        margin-bottom: 8px;" on="tap:AMP.setState({ personalLoan: { tenure : personalLoan.tenure * 1 + 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBTSP.Frame-1000005184.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color:  #262626;margin-top: 8px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Rate of Interest (In years)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <table style="border-collapse: collapse; border-spacing: 0px; margin-top: 4px; margin-bottom: 12px;">
+                                                  <tr>
+                                                    <td align="center" style="padding: 0px;" height="42px">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px; border-radius: 8px 0px 0px 8px; margin: 0px; margin-top: 4px;
+                                                                                margin-bottom: 8px;
+                                                                                    cursor: pointer;" on="tap:AMP.setState({ personalLoan: { rate : personalLoan.rate <= 0 ? 0 : personalLoan.rate - 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBoN1.Frame-1000005183.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                    <td align="center" style="padding: 0px; width: 244px;">
+                                                      <input type="text" placeholder="12.75 %" value="12" [value]="personalLoan.rate" on="input-throttled:AMP.setState({ personalLoan: { rate: event.value} })" style="font-size: 14px;font-family: 'Intro';font-weight: 400;color: #262626;width: 100%;height: 42px;border-radius: 0px;border: 1px solid #D9D9D9;text-align: center;margin-top: 4px;margin-bottom: 8px;">
+                                                    </td>
+                                                    <td align="center" style="padding: 0px;" height="42px">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px;
+                                                                            border-radius: 0px 8px 8px 0px; cursor: pointer; margin-top: 4px;
+                                                                                        margin-bottom: 8px;" on="tap:AMP.setState({ personalLoan: { rate : personalLoan.rate * 1 + 1} })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBTSP.Frame-1000005184.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="center" colspan="2">
+                                                <button class="btn-width" [disabled]="btnDisabled" on="tap:resultPL.show, AMP.setState({  })" style="margin: 0px; margin-top: 12px; padding: 0px; border: 0px; height: 44px; border-radius: 40px; cursor: pointer; background-color: #FCD800;">
+                                                  <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 14px;line-height: 20px;text-align: center;margin: 0px;color: #000000;">
+                                                    Calculate
+                                                  </p>
+                                                </button>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td>
+                                                <div hidden style="padding: 1em; color: #595959">
+                                                  <amp-bind-macro id="calculateEMIPersonal" arguments="amount, tenure, rate" expression="round((amount * ((rate/100)/12) * (pow((1 + ((rate/100)/12)), tenure))) / (pow((1 + ((rate/100)/12)), tenure) - 1))">
+                                                  </amp-bind-macro>
+                                                  <div>
+                                                    <h4>
+                                                      EMI
+                                                      <span [text]="'₹' + sliderValuePL">0</span>.
+                                                    </h4>
+                                                  </div>
+                                                </div>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="center" colspan="2">
+                                                <table hidden id="resultPL" style="padding: 0px; margin: 0px; border-spacing: 0px;">
+                                                  <tr>
+                                                    <td colspan="2" align="center">
+                                                      <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 16px;line-height: 125%;/* or 20px */text-align: center;color: #595959;margin-top: 20px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                        Your Monthly EMI will be
+                                                      </p>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td colspan="2" align="center">
+                                                      <p style="font-family: 'Intro';font-style: normal;font-weight: 700;font-size: 24px;line-height: 117%;/* or 28px */text-align: center;color: #00A6CA;margin-top: 4px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]="personalLoan.tenure == 0 ? '₹' + 0 : personalLoan.rate == 0 ? '₹' + 0 : '₹' + calculateEMIPersonal(personalLoan.amount, personalLoan.tenure, personalLoan.rate)">
+                                                        ₹<span>0</span>
+                                                      </p>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td colspan="2">
+                                                      <table style="width: 100%; margin: auto;">
+                                                        <tr>
+                                                          <td align="left">
+                                                            <table>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 14px;line-height: 143%;/* or 20px */text-align: left;color: #595959;margin-top: 12px;margin-bottom: 2px;font-feature-settings: 'ss01' on;">
+                                                                    Total Payment
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 16px;line-height: 150%;/* or 24px */text-align: left;color:  #262626;margin-top: 2px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]="personalLoan.tenure == 0 ? '₹' + 0 : personalLoan.rate == 0 ? '₹' + 0 : '₹' + (calculateEMIPersonal(personalLoan.amount, personalLoan.tenure, personalLoan.rate) * personalLoan.tenure)">
+                                                                    ₹0
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                          <td align="center">
+                                                            <span style="height: 50px; width: 1px; background-color: #E6E6E6; display: block;"></span>
+                                                          </td>
+                                                          <td align="right">
+                                                            <table>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 14px;line-height: 143%;/* or 20px */text-align: left;color: #595959;margin-top: 12px;margin-bottom: 2px;font-feature-settings: 'ss01' on;">
+                                                                    Interest Payable
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p id style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 16px;line-height: 150%;/* or 24px */text-align: left;color: #262626;margin-top: 2px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]="personalLoan.tenure == 0 ? '₹' + 0 : personalLoan.rate == 0 ? '₹' + 0 : '₹' + ((calculateEMIPersonal(personalLoan.amount, personalLoan.tenure, personalLoan.rate) * personalLoan.tenure) - personalLoan.amount)">
+                                                                    ₹0
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="center" colspan="2">
+                                                      <a href="https://myscore.cibil.com/personalloans?utm_source=Webengage&utm_medium=email&utm_campaign=AMP_PLEMI" target="_blank">
+                                                        <button class="btn-width" style="margin: 0px; margin-top: 12px; padding: 0px; border: 0px; height: 44px; border-radius: 40px; cursor: pointer; background-color: #FCD800;">
+                                                          <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 14px;line-height: 20px;text-align: center;margin: 0px;color: #000000;">
+                                                            View Personal Loan offers!
+                                                          </p>
+                                                        </button>
+                                                      </a>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </table>
+                                        </div>
+                                        <div id="tab2" role="tab" aria-controls="tabpanel2" option>
+                                          <p style="margin: 0px">
+                                            Home Loan
+                                          </p>
+                                        </div>
+                                        <div id="tabpanel2" role="tabpanel" aria-labelledby="tab2" style="padding: 16px 0px 0px;">
+                                          <table style="width: 100%;">
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color: #595959;margin-top: 0px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Enter Loan Amount (₹)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center" style="padding: 0px;">
+                                                <input type="text" name="amountHL" id="amountHL" on="input-throttled:AMP.setState({ homeLoan : { amount : event.value } })" value="₹ 3000000" [value]="homeLoan.amount" style="font-size: 14px;font-family: 'Intro';font-weight: 400;width: 100%;height: 42px;border-radius: 8px;border: 1px solid #D9D9D9;padding: 0px;color: #262626;">
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <div class="slidecontainer" style="margin-top: 2px; margin-bottom: 4px;">
+                                                  <input name="amountSliderHL" id="amountSliderHL" type="range" min="100000" max="100000000" value="3000000" [value]="homeLoan.amount" on="input-throttled:AMP.setState({ homeLoan: { amount: event.value} })" class="slider" style="margin: 0px;">
+                                                </div>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 133%;/* or 16px */text-align: left;color: #595959;margin-top:4px;margin-bottom:8px;font-feature-settings: 'ss01' on;">
+                                                  1,00,000
+                                                </p>
+                                              </td>
+                                              <td align="right">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 133%;/* or 16px */text-align: right;color: #595959;margin-top:2px;margin-bottom:8px;font-feature-settings: 'ss01' on;">
+                                                  10,00,00,000
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color: #262626;margin-top: 8px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Tenure (in months)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <table style="border-collapse: collapse; border-spacing: 0px;">
+                                                  <tr>
+                                                    <td align="center" style="padding: 0px;">
+                                                      <button style="padding: 0px;border: 0px;height: 42px;width: 42px;border-radius: 8px 0px 0px 8px;margin: 0px;margin-top: 4px; margin-bottom: 8px;cursor: pointer;" on="tap:AMP.setState({ homeLoan: { tenure : homeLoan.tenure < 1 ? 0 : homeLoan.tenure - 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBoN1.Frame-1000005183.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                    <td align="center" style="padding: 0px; width: 244px;">
+                                                      <input type="text" value="20" placeholder="12 Months" [value]="homeLoan.tenure" on="input-throttled:AMP.setState({ homeLoan : { tenure : event.value } })" style="font-size: 14px;font-family: 'Intro';font-weight: 400;color: #262626;width: 100%;height: 42px;border-radius: 0px;border: 1px solid #D9D9D9;margin-top: 4px;margin-bottom: 8px;">
+                                                    </td>
+                                                    <td align="center" style="padding: 0px;">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px;
+                                                                            border-radius: 0px 8px 8px 0px; cursor: pointer; margin-top: 4px;
+                                                                                        margin-bottom: 8px;" on="tap:AMP.setState({ homeLoan: { tenure : homeLoan.tenure * 1 + 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBTSP.Frame-1000005184.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color:  #262626;margin-top: 8px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Rate of Interest (In years)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <table style="border-collapse: collapse; border-spacing: 0px; margin-top: 4px; margin-bottom: 12px;">
+                                                  <tr>
+                                                    <td align="center" style="padding: 0px;" height="42px">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px; border-radius: 8px 0px 0px 8px; margin: 0px; margin-top: 4px;
+                                                                                margin-bottom: 8px;
+                                                                                    cursor: pointer;" on="tap:AMP.setState({ homeLoan: { rate : homeLoan.rate <= 0 ? 0 : homeLoan.rate - 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBoN1.Frame-1000005183.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                    <td align="center" style="padding: 0px; width: 244px;">
+                                                      <input type="text" placeholder="12 %" value="5" [value]="homeLoan.rate" on="input-throttled:AMP.setState({ homeLoan: { rate: event.value} })" style="font-size: 14px;font-family: 'Intro';font-weight: 400;color: #262626;width: 100%;height: 42px;border-radius: 0px;border: 1px solid #D9D9D9;text-align: center;margin-top: 4px;margin-bottom: 8px;">
+                                                    </td>
+                                                    <td align="center" style="padding: 0px;" height="42px">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px;
+                                                                            border-radius: 0px 8px 8px 0px; cursor: pointer; margin-top: 4px;
+                                                                                        margin-bottom: 8px;" on="tap:AMP.setState({ homeLoan: { rate : homeLoan.rate * 1 + 1} })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBTSP.Frame-1000005184.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="center" colspan="2">
+                                                <button class="btn-width" [disabled]="btnDisabled" on="tap:resultHL.show, AMP.setState({  })" style="margin: 0px; margin-top: 12px; padding: 0px; border: 0px; height: 44px; border-radius: 40px; cursor: pointer; background-color: #FCD800;">
+                                                  <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 14px;line-height: 20px;text-align: center;margin: 0px;color: #000000;">
+                                                    Calculate
+                                                  </p>
+                                                </button>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td>
+                                                <div hidden style="padding: 1em; color: #595959">
+                                                  <amp-bind-macro id="calculateEMIHome" arguments="amount, tenure, rate" expression="round((amount * ((rate/100)/12) * (pow((1 + ((rate/100)/12)), tenure))) / (pow((1 + ((rate/100)/12)), tenure) - 1))">
+                                                  </amp-bind-macro>
+                                                  <div>
+                                                    <h4>
+                                                      EMI
+                                                      <span [text]="'₹' + sliderValueHL">0</span>.
+                                                    </h4>
+                                                  </div>
+                                                </div>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="center" colspan="2">
+                                                <table hidden id="resultHL" style="padding: 0px; margin: 0px; border-spacing: 0px;">
+                                                  <tr>
+                                                    <td colspan="2" align="center">
+                                                      <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 16px;line-height: 125%;/* or 20px */text-align: center;color: #595959;margin-top: 20px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                        Your Monthly EMI will be
+                                                      </p>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td colspan="2" align="center">
+                                                      <p style="font-family: 'Intro';font-style: normal;font-weight: 700;font-size: 24px;line-height: 117%;/* or 28px */text-align: center;color: #00A6CA;margin-top: 4px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]=" homeLoan.tenure == 0 ? '₹' + 0 : homeLoan.rate == 0 ? '₹' + 0 : '₹' + calculateEMIHome(homeLoan.amount, homeLoan.tenure, homeLoan.rate)">
+                                                        ₹<span>0</span>
+                                                      </p>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td colspan="2">
+                                                      <table style="width: 100%; margin: auto;">
+                                                        <tr>
+                                                          <td align="left">
+                                                            <table>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 14px;line-height: 143%;/* or 20px */text-align: left;color: #595959;margin-top: 12px;margin-bottom: 2px;font-feature-settings: 'ss01' on;">
+                                                                    Total Payment
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 16px;line-height: 150%;/* or 24px */text-align: left;color:  #262626;margin-top: 2px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]="homeLoan.tenure == 0 ? '₹' + 0 : homeLoan.rate == 0 ? '₹' + 0 : '₹' + (calculateEMIHome(homeLoan.amount, homeLoan.tenure, homeLoan.rate) * homeLoan.tenure)">
+                                                                    ₹0
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                          <td align="center">
+                                                            <span style="height: 50px; width: 1px; background-color: #E6E6E6; display: block;"></span>
+                                                          </td>
+                                                          <td align="right">
+                                                            <table>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 14px;line-height: 143%;/* or 20px */text-align: left;color: #595959;margin-top: 12px;margin-bottom: 2px;font-feature-settings: 'ss01' on;">
+                                                                    Interest Payable
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p id style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 16px;line-height: 150%;/* or 24px */text-align: left;color: #262626;margin-top: 2px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]=" homeLoan.tenure == 0 ? '₹' + 0 : homeLoan.rate == 0 ? '₹' + 0 : '₹' + ((calculateEMIHome(homeLoan.amount, homeLoan.tenure, homeLoan.rate) * homeLoan.tenure) - homeLoan.amount)">
+                                                                    ₹0
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="center" colspan="2">
+                                                      <a href="https://myscore.cibil.com/homeloans?utm_source=Webengage&utm_medium=email&utm_campaign=AMP_HLEMI" target="_blank">
+                                                        <button class="btn-width" style="margin: 0px; margin-top: 12px; padding: 0px; border: 0px; height: 44px; border-radius: 40px; cursor: pointer; background-color: #FCD800;">
+                                                          <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 14px;line-height: 20px;text-align: center;margin: 0px;color: #000000;">
+                                                            View Home Loan offers!
+                                                          </p>
+                                                        </button>
+                                                      </a>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </table>
+                                        </div>
+                                        <div id="tab3" role="tab" aria-controls="tabpanel3" option>
+                                          <p style="margin: 0px">
+                                            Car Loan
+                                          </p>
+                                        </div>
+                                        <div id="tabpanel3" role="tabpanel" aria-labelledby="tab3" style="padding: 16px 0px 0px;">
+                                          <table style="width: 100%;">
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color: #595959;margin-top: 0px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Enter Loan Amount (₹)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center" style="padding: 0px;">
+                                                <input type="text" name="amountCL" id="amountCL" on="input-throttled:AMP.setState({ carLoan : { amount : event.value } })" value="₹ 1500000" [value]="carLoan.amount" style="font-size: 14px;font-family: 'Intro';font-weight: 400;width: 100%;height: 42px;border-radius: 8px;border: 1px solid #D9D9D9;padding: 0px;color: #262626;
+                                                                            ">
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <div class="slidecontainer" style="margin-top: 2px; margin-bottom: 4px;">
+                                                  <input name="amountSliderCL" id="amountSliderCL" type="range" min="100000" max="10000000" value="1500000" [value]="carLoan.amount" on="input-throttled:AMP.setState({ carLoan: { amount: event.value} })" class="slider" style="margin: 0px;">
+                                                </div>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 133%;/* or 16px */text-align: left;color: #595959;margin-top:4px;margin-bottom:8px;font-feature-settings: 'ss01' on;">
+                                                  1,00,000
+                                                </p>
+                                              </td>
+                                              <td align="right">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 133%;/* or 16px */text-align: right;color: #595959;margin-top:2px;margin-bottom:8px;font-feature-settings: 'ss01' on;">
+                                                  1,00,00,000
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color: #262626;margin-top: 8px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Tenure (in months)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <table style="border-collapse: collapse; border-spacing: 0px;">
+                                                  <tr>
+                                                    <td align="center" style="padding: 0px;">
+                                                      <button style="padding: 0px;border: 0px;height: 42px;width: 42px;border-radius: 8px 0px 0px 8px;margin: 0px;margin-top: 4px; margin-bottom: 8px;cursor: pointer;" on="tap:AMP.setState({ carLoan: { tenure : carLoan.tenure < 1 ? 0 : carLoan.tenure - 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBoN1.Frame-1000005183.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                    <td align="center" style="padding: 0px; width: 244px;">
+                                                      <input type="text" value="60" placeholder="12 Months" [value]="carLoan.tenure" on="input-throttled:AMP.setState({ carLoan : { tenure : event.value } })" style="font-size: 14px;font-family: 'Intro';font-weight: 400;color: #262626;width: 100%;height: 42px;border-radius: 0px;border: 1px solid #D9D9D9;margin-top: 4px;margin-bottom: 8px;">
+                                                    </td>
+                                                    <td align="center" style="padding: 0px;">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px;
+                                                                            border-radius: 0px 8px 8px 0px; cursor: pointer; margin-top: 4px;
+                                                                                        margin-bottom: 8px;" on="tap:AMP.setState({ carLoan: { tenure : carLoan.tenure * 1 + 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBTSP.Frame-1000005184.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="left">
+                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 12px;line-height: 167%;/* or 20px */text-align: left;color:  #262626;margin-top: 8px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                  Rate of Interest (In years)
+                                                </p>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td colspan="2" align="center">
+                                                <table style="border-collapse: collapse; border-spacing: 0px; margin-top: 4px; margin-bottom: 12px;">
+                                                  <tr>
+                                                    <td align="center" style="padding: 0px;" height="42px">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px; border-radius: 8px 0px 0px 8px; margin: 0px; margin-top: 4px;
+                                                                                margin-bottom: 8px;
+                                                                                    cursor: pointer;" on="tap:AMP.setState({ carLoan: { rate : carLoan.rate <= 0 ? 0 : carLoan.rate - 1 } })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBoN1.Frame-1000005183.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                    <td align="center" style="padding: 0px; width: 244px;">
+                                                      <input type="text" placeholder="12 %" value="8" [value]="carLoan.rate" on="input-throttled:AMP.setState({ carLoan: { rate: event.value} })" style="font-size: 14px;font-family: 'Intro';font-weight: 400;color: #262626;width: 100%;height: 42px;border-radius: 0px;border: 1px solid #D9D9D9;text-align: center;margin-top: 4px;margin-bottom: 8px;">
+                                                    </td>
+                                                    <td align="center" style="padding: 0px;" height="42px">
+                                                      <button style="padding: 0px; border: 0px; height: 42px; width: 42px;
+                                                                            border-radius: 0px 8px 8px 0px; cursor: pointer; margin-top: 4px;
+                                                                                        margin-bottom: 8px;" on="tap:AMP.setState({ carLoan: { rate : carLoan.rate * 1 + 1} })">
+                                                        <amp-img src="https://i.im.ge/2023/03/30/IaBTSP.Frame-1000005184.png" alt="Logo" style="margin: 0px;" height="42px" width="42px"></amp-img>
+                                                      </button>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="center" colspan="2">
+                                                <button class="btn-width" [disabled]="btnDisabled" on="tap:resultCL.show, AMP.setState({  })" style="margin: 0px; margin-top: 12px; padding: 0px; border: 0px; height: 44px; border-radius: 40px; cursor: pointer; background-color: #FCD800;">
+                                                  <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 14px;line-height: 20px;text-align: center;margin: 0px;color: #000000;">
+                                                    Calculate
+                                                  </p>
+                                                </button>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td>
+                                                <div hidden style="padding: 1em; color: #595959">
+                                                  <amp-bind-macro id="calculateEMICar" arguments="amount, tenure, rate" expression="round((amount * ((rate/100)/12) * (pow((1 + ((rate/100)/12)), tenure))) / (pow((1 + ((rate/100)/12)), tenure) - 1))">
+                                                  </amp-bind-macro>
+                                                  <div>
+                                                    <h4>
+                                                      EMI
+                                                      <span [text]="'₹' + sliderValueCL">0</span>.
+                                                    </h4>
+                                                  </div>
+                                                </div>
+                                              </td>
+                                            </tr>
+                                            <tr>
+                                              <td align="center" colspan="2">
+                                                <table hidden id="resultCL" style="padding: 0px; margin: 0px; border-spacing: 0px;">
+                                                  <tr>
+                                                    <td colspan="2" align="center">
+                                                      <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 16px;line-height: 125%;/* or 20px */text-align: center;color: #595959;margin-top: 20px;margin-bottom: 4px;font-feature-settings: 'ss01' on;">
+                                                        Your Monthly EMI will be
+                                                      </p>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td colspan="2" align="center">
+                                                      <p style="font-family: 'Intro';font-style: normal;font-weight: 700;font-size: 24px;line-height: 117%;/* or 28px */text-align: center;color: #00A6CA;margin-top: 4px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]="carLoan.tenure == 0 ? '₹' + 0 : carLoan.rate == 0 ? '₹' + 0 :  '₹' + calculateEMICar(carLoan.amount, carLoan.tenure, carLoan.rate)">
+                                                        ₹<span>0</span>
+                                                      </p>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td colspan="2">
+                                                      <table style="width: 100%; margin: auto;">
+                                                        <tr>
+                                                          <td align="left">
+                                                            <table>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 14px;line-height: 143%;/* or 20px */text-align: left;color: #595959;margin-top: 12px;margin-bottom: 2px;font-feature-settings: 'ss01' on;">
+                                                                    Total Payment
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 16px;line-height: 150%;/* or 24px */text-align: left;color:  #262626;margin-top: 2px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]="carLoan.tenure == 0 ? '₹' + 0 : carLoan.rate == 0 ? '₹' + 0 :  '₹' + (calculateEMICar(carLoan.amount, carLoan.tenure, carLoan.rate) * carLoan.tenure)">
+                                                                    ₹0
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                          <td align="center">
+                                                            <span style="height: 50px; width: 1px; background-color: #E6E6E6; display: block;"></span>
+                                                          </td>
+                                                          <td align="right">
+                                                            <table>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 14px;line-height: 143%;text-align: left;color: #595959;margin-top: 12px;margin-bottom: 2px;font-feature-settings: 'ss01' on;">Interest Payable</p>
+                                                                </td>
+                                                              </tr>
+                                                              <tr>
+                                                                <td align="center">
+                                                                  <p id style="font-family: 'Intro';font-style: normal;font-weight:400;font-size: 16px;line-height: 150%;text-align: left;color: #262626;margin-top: 2px;margin-bottom: 12px;font-feature-settings: 'ss01' on;" [text]="carLoan.tenure == 0 ? '₹' + 0 : carLoan.rate == 0 ? '₹' + 0 : '₹' + ((calculateEMICar(carLoan.amount, carLoan.tenure, carLoan.rate) * carLoan.tenure)- carLoan.amount)">
+                                                                    ₹0
+                                                                  </p>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td align="center" colspan="2">
+                                                      <a href="https://myscore.cibil.com/autoloans?utm_source=Webengage&utm_medium=email&utm_campaign=AMP_ALEMI" target="_blank">
+                                                        <button class="btn-width" style="margin: 0px; margin-top: 12px; padding: 0px; border: 0px; height: 44px; border-radius: 40px; cursor: pointer; background-color: #FCD800;">
+                                                          <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 14px;line-height: 20px;text-align: center;margin: 0px;color: #000000;">
+                                                            View Car Loan
+                                                            offers!
+                                                          </p>
+                                                        </button>
+                                                      </a>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </table>
+                                        </div>
+                                      </amp-selector>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+              <!-- Footer Start -->
+              <tr>
+                <td colspan="2">
+                  <table class="pc-project-body" style="table-layout: fixed;background-color:#e8ecf0;" bgcolor="#e8ecf0" width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                    <tr>
+                      <td align="center" valign="top">
+                        <table class="pc-project-container" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                          <tr>
+                            <td style="padding: 0px 0px 0px 0px;" align="left" valign="top">
+                              <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%;">
+                                <tr>
+                                  <td valign="top">
+                                    <!-- BEGIN MODULE: Two Columns -->
+                                    <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                                      <tr>
+                                        <td style="padding: 0px 0px 0px 0px;">
+                                          <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                                            <tr>
+                                              <td valign="top" class="pc-w520-padding-25-30-25-30 pc-w620-padding-25-35-25-35" style="padding: 20px 40px 20px 40px;border-radius: 0px;background-color: #e6f6fa;" bgcolor="#e6f6fa">
+                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                  <tr>
+                                                    <td>
+                                                      <table class="pc-width-fill pc-w620-gridCollapsed-1" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                        <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                                          <td class="pc-grid-td-first pc-w620-padding-20-0 ctaText" align="left" valign="middle">
+                                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                              <tr>
+                                                                <td align="left" valign="middle">
+                                                                  <table align="left" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                                    <tr>
+                                                                      <td align="left" valign="top">
+                                                                        <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td valign="top" style="padding: 0px 0px 4px 0px;">
+                                                                              <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td valign="top" class="pc-font-alt" align="left" style="padding: 0px 0px 0px 0px;line-height: 150%;letter-spacing: -0.2px;font-family: Fira Sans, Arial, Helvetica, sans-serif;font-size: 16px;font-weight: bold;color: #262626;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                                    <div><span>Access a wide range of useful features </span><span style="color: #00a6ca;">from CIBIL</span>
+                                                                                    </div>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                      <td align="left" valign="top">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                                          <tr>
+                                                                            <td valign="top" class="pc-font-alt" align="left" style="line-height: 150%;letter-spacing: -0.2px;font-family: Roboto, Arial, Helvetica, sans-serif;font-size: 10px;font-weight: 300;color: #262626;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                              <div><span style="font-weight: 300;font-style: normal;">Score simulator, personalised offers, alerts, and more with plans starting ₹550</span>
+                                                                              </div>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                          <td class="pc-grid-td-last pc-w620-padding-20-0 ctaContainer" align="left" valign="middle">
+                                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                              <tr>
+                                                                <td align="left" valign="middle">
+                                                                  <table align="left" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                                    <tr>
+                                                                      <td align="left" valign="top">
+                                                                        <table width="100%" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <th valign="top" align="left" style="font-weight: normal;line-height: 1;">
+                                                                              <a href="https://www.cibil.com/" target="_blank" class="btn-width" style="display: flex; align-items: center; justify-content: center; text-align: center; margin: 0px; margin-top: 12px; padding: 0px; border: 0px; height: 44px; border-radius: 40px; cursor: pointer; background-color: #FCD800;">
+                                                                                <p style="font-family: 'Intro';font-style: normal;font-weight: 400;font-size: 14px;line-height: 20px;text-align: center;margin: 0px;color: #000000;">Upgrade Now</p>
+                                                                                <!-- <amp-img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/upgrade-cta_nbkNAaa93.png?updatedAt=1707294301537" alt="Upgrade Now" style="height: 40px;" height="40"></amp-img> -->
+                                                                              </a>
+                                                                            </th>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                    <!-- END MODULE: Two Columns -->
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td valign="top">
+                                    <!-- BEGIN MODULE: Two Columns -->
+                                    <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                                      <tr>
+                                        <td style="padding: 0px 0px 0px 0px;">
+                                          <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                                            <tr>
+                                              <td valign="top" class="pc-w520-padding-25-30-25-30 pc-w620-padding-25-35-25-35" style="padding: 20px 40px 20px 40px;border-radius: 0px;background-color: #004364;" bgcolor="#004364">
+                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                  <tr>
+                                                    <td>
+                                                      <table class="pc-width-fill pc-w620-gridCollapsed-1" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                        <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                                          <td class="pc-grid-td-first pc-w620-padding-20-0 applinkText" align="left" valign="middle">
+                                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                              <tr>
+                                                                <td align="left" valign="middle">
+                                                                  <table align="left" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                                    <tr>
+                                                                      <td align="left" valign="top">
+                                                                        <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td valign="top" style="padding: 0px 0px 6px 0px;">
+                                                                              <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td valign="top" class="pc-font-alt" align="left" style="padding: 0px 0px 0px 0px;line-height: 150%;letter-spacing: -0.2px;font-family: Fira Sans, Arial, Helvetica, sans-serif;font-size: 16px;font-weight: bold;color: #434343;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                                    <div><span style="color: #e6f6fa;">Get the CIBIL App!</span>
+                                                                                    </div>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                      <td align="left" valign="top">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                                          <tr>
+                                                                            <td valign="top" class="pc-font-alt" align="left" style="line-height: 150%;letter-spacing: -0.2px;font-family: Roboto, Arial, Helvetica, sans-serif;font-size: 10px;font-weight: 300;color: #e6f6fa;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                              <div><span>Access your CIBIL Score & Report anytime, anywhere</span>
+                                                                              </div>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                          <td class="pc-grid-td-last pc-w620-padding-20-0 applinkImages" align="left" valign="middle">
+                                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                              <tr>
+                                                                <td align="left" valign="middle">
+                                                                  <table align="left" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                                    <tr>
+                                                                      <td align="left" valign="top">
+                                                                        <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td align="left">
+                                                                              <table class="pc-width-hug pc-w620-gridCollapsed-0" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                                                                  <td class="pc-grid-td-first applink" valign="middle">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td align="left" valign="middle">
+                                                                                          <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                            <tr>
+                                                                                              <td align="left" valign="top">
+                                                                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                  <tr>
+                                                                                                    <td align="left" valign="top">
+                                                                                                      <a href="https://play.google.com/store/apps/details?id=com.tuci.cibilindia" target="_blank">
+                                                                                                        <amp-img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/google-play_k99G8MIxq.png?updatedAt=1703061692795" class="" width="127" height="36" alt="" style="display: block;border: 0;outline: 0;line-height: 100%;width:127px;height: auto;max-width: 100%;"></amp-img>
+                                                                                                      </a>
+                                                                                                    </td>
+                                                                                                  </tr>
+                                                                                                </table>
+                                                                                              </td>
+                                                                                            </tr>
+                                                                                          </table>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                  <td class="pc-grid-td-last applink" valign="middle">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td align="left" valign="middle">
+                                                                                          <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                            <tr>
+                                                                                              <td align="left" valign="top">
+                                                                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                  <tr>
+                                                                                                    <td align="left" valign="top">
+                                                                                                      <a href="https://apps.apple.com/in/app/cibil-score-report/id1501683967" target="_blank">
+                                                                                                        <amp-img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/app-store_l-PGNWPB6.png?updatedAt=1703061692955" class="" width="127" height="36" alt="" style="display: block;border: 0;outline: 0;line-height: 100%;width:127px;height: auto;max-width: 100%;"></amp-img>
+                                                                                                      </a>
+                                                                                                    </td>
+                                                                                                  </tr>
+                                                                                                </table>
+                                                                                              </td>
+                                                                                            </tr>
+                                                                                          </table>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                    <!-- END MODULE: Two Columns -->
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td valign="top">
+                                    <!-- BEGIN MODULE: Footer 3 -->
+                                    <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                                      <tr>
+                                        <td style="padding: 0px 0px 0px 0px;">
+                                          <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                                            <tr>
+                                              <td valign="top" class="pc-w520-padding-30-30-30-30 pc-w620-padding-35-35-35-35 footer-container" bgcolor="#ffffff">
+                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                  <tr>
+                                                    <td class="pc-w620-spacing-0-0-0-0" style="padding: 0px 0px 0px 0px;">
+                                                      <table class="pc-width-fill pc-w620-gridCollapsed-1" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                        <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                                          <td class="pc-grid-td-first pc-w620-padding-40-0 pc-w620-padding-0-40 footer-content-container" align="left" valign="middle">
+                                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                              <tr>
+                                                                <td class="pc-w620-halign-center pc-w620-valign-top" align="left" valign="middle">
+                                                                  <table class="pc-w620-halign-center" align="left" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                                    <tr>
+                                                                      <td class="pc-w620-halign-center" align="left" valign="top">
+                                                                        <table class="pc-w620-halign-center" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td valign="top" style="padding: 0px 0px 4px 0px;">
+                                                                              <table class="pc-w620-align-center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td valign="top" class="pc-font-alt pc-w620-align-center" align="left" style="padding: 0px 0px 0px 0px;line-height: 143%;letter-spacing: -0.2px;font-family: Fira Sans, Arial, Helvetica, sans-serif;font-size: 12px;font-weight: normal;color: #262626;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                                    <div><span>TransUnion CIBIL Limited</span>
+                                                                                    </div>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                      <td class="pc-w620-halign-center" align="left" valign="top">
+                                                                        <table class="pc-w620-halign-center" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td valign="top" style="padding: 0px 0px 4px 0px;">
+                                                                              <table class="pc-w620-align-center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td valign="top" class="footer-address pc-font-alt pc-w620-align-center" align="left">
+                                                                                    <div><span>One World Centre, Tower 2, 19th Floor, Senapati Bapat Marg, Elphinstone Road, Mumbai – 400013</span>
+                                                                                    </div>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                          <td class="pc-grid-td-last pc-w620-padding-40-0 pc-w620-padding-0-40 social-container" align="left" valign="middle">
+                                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                              <tr>
+                                                                <td class="pc-w620-halign-center pc-w620-valign-top" align="right" valign="middle">
+                                                                  <table class="pc-w620-halign-center" align="right" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                                    <tr>
+                                                                      <td class="pc-w620-halign-center" align="right" valign="top">
+                                                                        <table class="pc-w620-halign-center" align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td valign="top" style="padding: 0px 0px 8px 0px;">
+                                                                              <table class="pc-w620-align-center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td valign="top" class="follow-title pc-font-alt pc-w620-align-center" align="left">
+                                                                                    <div><span>Follow us on</span>
+                                                                                    </div>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                      <td class="pc-w620-halign-center" align="right" valign="top">
+                                                                        <table class="pc-w620-halign-center" align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td class="pc-w620-valign-middle pc-w620-halign-center" align="right">
+                                                                              <table class="pc-width-hug pc-w620-gridCollapsed-0 pc-w620-halign-center" align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                                                                  <td class="pc-grid-td-first pc-w620-padding-0-10" valign="middle" style="padding-top: 0px; padding-right: 2px; padding-bottom: 0px; padding-left: 0px;">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td align="right" valign="middle">
+                                                                                          <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                            <tr>
+                                                                                              <td align="right" valign="top">
+                                                                                                <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                  <tr>
+                                                                                                    <td valign="top">
+                                                                                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                                                                        <tr>
+                                                                                                          <td valign="top" align="left">
+                                                                                                            <div class="pc-font-alt" style="font-variant-ligatures: normal;text-align: left;text-align-last: left;">
+                                                                                                              <a href="https://www.cibil.com/" target="_blank">
+                                                                                                                <amp-img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/linked_BIyCbhj3d.png?updatedAt=1705657530193" class="" width="36" height="36" style="display: block;border: 0;outline: 0;line-height: 100%;width:36px;height: 36px;max-width: 100%;" alt=""></amp-img>
+                                                                                                              </a>
+                                                                                                            </div>
+                                                                                                          </td>
+                                                                                                        </tr>
+                                                                                                      </table>
+                                                                                                    </td>
+                                                                                                  </tr>
+                                                                                                </table>
+                                                                                              </td>
+                                                                                            </tr>
+                                                                                          </table>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                  <td class="pc-w620-padding-0-10" valign="middle" style="padding-top: 0px; padding-right: 2px; padding-bottom: 0px; padding-left: 2px;">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td align="right" valign="middle">
+                                                                                          <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                            <tr>
+                                                                                              <td align="right" valign="top">
+                                                                                                <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                  <tr>
+                                                                                                    <td valign="top">
+                                                                                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                                                                        <tr>
+                                                                                                          <td valign="top" align="left">
+                                                                                                            <div class="pc-font-alt" style="font-variant-ligatures: normal;text-align: left;text-align-last: left;">
+                                                                                                              <a href="https://www.cibil.com/" target="_blank">
+                                                                                                                <amp-img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/facebook_FRBPjVpGf.png?updatedAt=1705657530141" class="" width="36" height="36" style="display: block;border: 0;outline: 0;line-height: 100%;width:36px;height: 36px;max-width: 100%;" alt=""></amp-img>
+                                                                                                              </a>
+                                                                                                            </div>
+                                                                                                          </td>
+                                                                                                        </tr>
+                                                                                                      </table>
+                                                                                                    </td>
+                                                                                                  </tr>
+                                                                                                </table>
+                                                                                              </td>
+                                                                                            </tr>
+                                                                                          </table>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                  <td class="pc-grid-td-last pc-w620-padding-0-10" valign="middle" style="padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 2px;">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td align="right" valign="middle">
+                                                                                          <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                            <tr>
+                                                                                              <td align="right" valign="top">
+                                                                                                <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                                  <tr>
+                                                                                                    <td valign="top">
+                                                                                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                                                                        <tr>
+                                                                                                          <td valign="top" align="left">
+                                                                                                            <div class="pc-font-alt" style="font-variant-ligatures: normal;text-align: left;text-align-last: left;">
+                                                                                                              <a href="https://www.cibil.com/" target="_blank">
+                                                                                                                <amp-img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/youtube_PjM7u6Rx0.png?updatedAt=1705657530194" class="" width="36" height="36" style="display: block;border: 0;outline: 0;line-height: 100%;width:36px;height: 36px;max-width: 100%;" alt=""></amp-img>
+                                                                                                              </a>
+                                                                                                            </div>
+                                                                                                          </td>
+                                                                                                        </tr>
+                                                                                                      </table>
+                                                                                                    </td>
+                                                                                                  </tr>
+                                                                                                </table>
+                                                                                              </td>
+                                                                                            </tr>
+                                                                                          </table>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                    <!-- END MODULE: Footer 3 -->
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                  <!-- Fix for Gmail on iOS -->
+                  <div class="pc-gmail-fix" style="white-space: nowrap; font: 15px courier; line-height: 0;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                  </div>
+                </td>
+              </tr>
+      </tbody>
+    </table>
+    <!-- End -->
+  </body>
+
+</html>

@@ -1,0 +1,48 @@
+{
+    "name": "CIBIL",
+    "version": "1.0.0",
+    "description": "CIBIL",
+    "main": "gulpfile.js",
+    "scripts": {
+        "start": "gulp",
+        "watch": "cross-env NODE_ENV=development gulp watch",
+        "build": "cross-env NODE_ENV=production gulp build"
+    },
+    "author": "CIBIL",
+    "license": "MIT",
+    "homepage": "",
+    "devDependencies": {
+        "browser-sync": "^2.24.4",
+        "cross-env": "^5.2.0",
+        "gulp-autoprefixer": "^3.1.1",
+        "gulp-clean-css": "^2.4.0",
+        "gulp-concat": "^2.6.1",
+        "gulp-file-include": "^2.1.0",
+        "gulp-htmlmin": "^5.0.1",
+        "gulp-imagemin": "^6.1.0",
+        "gulp-plumber": "^1.2.1",
+        "gulp-rename": "^1.2.3",
+        "gulp-sass": "^5.1.0",
+        "gulp-uglify": "^2.1.2",
+        "gulp-wp-pot": "^2.3.5",
+        "prettier": "1.19.1"
+    },
+    "dependencies": {
+        "@babel/core": "^7.10.1",
+        "@babel/preset-env": "^7.10.1",
+        "@fortawesome/fontawesome-free": "^5.15.1",
+        "animate.css": "^4.1.1",
+        "bootstrap": "^4.5.3",
+        "bootstrap-select": "^1.13.18",
+        "font-awesome": "^4.7.0",
+        "gulp": "^4.0.2",
+        "gulp-babel": "^8.0.0",
+        "gulp-install": "^1.1.0",
+        "gulp-sourcemaps": "^2.6.5",
+        "normalize.css": "^8.0.1",
+        "reset-css": "^5.0.1",
+        "sass": "^1.53.0",
+        "selectric": "^1.13.0",
+        "swiper": "^6.4.5"
+    }
+}

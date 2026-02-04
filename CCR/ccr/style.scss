@@ -1,0 +1,149 @@
+/* CCR CSS */
+.ccr {
+  .banner-text {
+    color: #262626;
+    margin-bottom: 24px;
+
+    @media(max-width: 575px) {
+      margin-top: 20px;
+      padding-top: 20px;
+      position: relative;
+
+      &:before {
+        position: absolute;
+        content: '';
+        top: 0;
+        left: 0;
+        background-color: #D9D9D9;
+        width: 87px;
+        height: 1px;
+      }
+    }
+  }
+
+  &-body {
+    height: calc(100vh - 150px);
+
+    @media(max-width: 992px) {
+      height: inherit;
+      padding: 20px 0;
+    }
+  }
+
+  &-feature {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+
+    li {
+      gap: 12px;
+
+      &+li {
+        margin-top: 16px;
+      }
+    }
+  }
+
+  &-card {
+    background-color: #00A6CA;
+    padding: 40px;
+    border-radius: 8px;
+
+    @media(max-width: 575px) {
+      padding: 24px 20px;
+    }
+
+    &-title {
+      margin-bottom: 16px;
+    }
+
+    &-note {
+      margin-bottom: 32px;
+
+      a {
+        text-decoration: underline;
+      }
+    }
+
+    &-button {
+      background: #FF871F;
+      color: #262626;
+      padding: 16px 32px;
+      border-radius: 4px;
+    }
+
+    &-input {
+      padding: 12px 16px;
+      border: 1px solid #D9D9D9;
+      border-radius: 4px;
+      height: inherit;
+
+      &:focus {
+        border-bottom-color: #D9D9D9;
+      }
+
+      &::placeholder {
+        color: #595959;
+      }
+    }
+  }
+
+  &-extra {
+    color: #262626;
+    margin-top: 36px;
+
+    @media(max-width: 575px) {
+      margin-top: 16px;
+    }
+
+    a {
+      text-decoration: underline;
+    }
+  }
+
+  &-header {
+    border-bottom: 5px solid #FCD833;
+
+    &-logo {
+      width: 92px;
+
+      @media(max-width: 575px) {
+        width: 72px;
+      }
+
+      img {
+        width: 100%;
+      }
+    }
+  }
+
+  .header-btn {
+    padding: 12px 36px;
+    background-color: #fff;
+    border-radius: 25px;
+    border: 1px solid #F16E00;
+    text-decoration: none;
+    color: #2c2c2c;
+    text-transform: uppercase;
+
+    @media(max-width: 575px) {
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+
+    &:hover {
+      color: #2c2c2c;
+      text-decoration: none;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .header .navbar-light {
+      padding: 15px 0 10px;
+    }
+  }
+}
+
+.bg-footer {
+  background-color: #E6F6FA;
+}

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <title>CIBIL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/bootstrap.css" />
+    <!-- <link rel="stylesheet" href="./css/style.css" /> -->
+
+    <style>
+      @font-face {
+        font-family: "Intro";
+        src: url("../fonts/2CA963-0-0.woff") format("woff");
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Intro";
+        src: url("../fonts/2CA963-6-0.woff") format("woff");
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Intro";
+        src: url("../fonts/2CA963-3-0.woff") format("woff");
+        font-weight: 300;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Intro";
+        src: url("../fonts/2CA963-9-0.woff") format("woff");
+        font-weight: 600;
+        font-style: normal;
+      }
+
+      html,
+      body {
+        padding: 0;
+        margin: 0;
+        font-family: "Intro";
+        font-size: 16px;
+        font-weight: 400;
+      }
+
+      body {
+        overflow-x: hidden;
+        line-height: 1.2;
+      }
+
+      .section-title {
+        font-size: 46px;
+        font-weight: 500;
+        color: #262626;
+        margin-bottom: 0;
+      }
+
+      @media (max-width: 768px) {
+        .section-title {
+          font-size: 24px;
+          line-height: 32px;
+          font-weight: 700;
+        }
+      }
+
+      .section-title+.section-description {
+        margin-top: 8px;
+      }
+
+      .section-description {
+        font-size: 20px;
+        line-height: 30px;
+        font-weight: 400;
+        color: #595959;
+      }
+
+      @media (max-width: 768px) {
+        .section-description {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+
+      .yellow-btn {
+        display: inline-block;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 600;
+        text-align: center;
+        text-transform: uppercase;
+        text-decoration: none;
+        background-color: #FCD800;
+        color: #000;
+        padding: 12px 24px;
+        border-radius: 50px;
+      }
+
+      .yellow-btn:hover {
+        text-decoration: none;
+        color: #000;
+      }
+
+      .learn {
+        background-color: #F7F9FA;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .learn::before {
+        position: absolute;
+        content: "";
+        width: 860px;
+        height: 860px;
+        border-radius: 100%;
+        background-color: #E6EDF1;
+        top: -50%;
+        left: -10%;
+      }
+
+      @media (max-width: 1024px) {
+        .learn::before {
+          width: 600px;
+          height: 600px;
+          top: -30%;
+        }
+      }
+
+      @media (max-width: 991px) {
+        .learn::before {
+          top: inherit;
+          left: inherit;
+          bottom: -24%;
+          right: -10%;
+          width: 800px;
+          height: 800px;
+        }
+      }
+
+      @media (max-width: 575px) {
+        .learn::before {
+          width: 544px;
+          height: 544px;
+          bottom: -12%;
+          right: -58%;
+        }
+      }
+
+      .learn-right {
+        padding-top: 160px;
+        padding-bottom: 60px;
+      }
+
+      @media (max-width: 768px) {
+        .learn-right {
+          padding-bottom: 16px;
+          padding-top: 48px;
+        }
+      }
+
+      .learn-list {
+        margin-top: 28px;
+        margin-bottom: 28px;
+        padding: 0;
+      }
+
+      @media (max-width: 768px) {
+        .learn-list {
+          margin-top: 16px;
+          margin-bottom: 16px;
+        }
+      }
+
+      .learn-list li {
+        display: flex;
+        align-items: center;
+      }
+
+      .learn-list li:not(:last-child) {
+        margin-bottom: 16px;
+      }
+
+      @media (max-width: 768px) {
+        .learn-list li:not(:last-child) {
+          margin-bottom: 12px;
+        }
+      }
+
+      .learn-list li .circle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: #CCDBE3;
+      }
+
+      @media (max-width: 768px) {
+        .learn-list li .circle {
+          min-width: 24px;
+          height: 24px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .learn-list li .circle svg {
+          width: 16px;
+          height: 16px;
+        }
+      }
+
+      .learn-list li p {
+        margin-bottom: 0;
+        padding-left: 8px;
+        font-size: 16px;
+        font-weight: 400;
+        color: #595959;
+      }
+
+      @media (max-width: 768px) {
+        .learn-list li p {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+
+      .learn-info {
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 600;
+        color: #000;
+        margin-bottom: 32px;
+      }
+
+      @media (max-width: 768px) {
+        .learn-info {
+          font-size: 14px;
+          line-height: 20px;
+          margin-bottom: 24px;
+        }
+      }
+
+      .learn-info span {
+        position: relative;
+        z-index: 11;
+      }
+
+      .learn-info span::before {
+        position: absolute;
+        content: "";
+        height: 4px;
+        left: 0;
+        right: 0;
+        bottom: 2px;
+        z-index: -1;
+        background-color: #FCD800;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <section class="learn">
+      <div class="container">
+        <div class="row align-items-end">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="learn-image">
+              <img class="img-fluid" src="./images/learn-banner.gif" alt="learn">
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 learn-right">
+            <h2 class="section-title">Learn. Plan. Protect.<br /> All in one go</h2>
+            <ul class="learn-list">
+              <li>
+                <div class="circle">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <mask id="mask0_4936_18564" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+                      <rect width="20" height="20" fill="#D9D9D9" />
+                    </mask>
+                    <g mask="url(#mask0_4936_18564)">
+                      <path d="M3.54199 15.7211V14.4712H5.20866V8.4295C5.20866 7.29809 5.55855 6.29782 6.25833 5.42871C6.95812 4.55959 7.85823 4.00216 8.95866 3.75644V3.17311C8.95866 2.8793 9.05882 2.63224 9.25914 2.43192C9.45944 2.2316 9.7065 2.13144 10.0003 2.13144C10.2941 2.13144 10.5412 2.2316 10.7415 2.43192C10.9418 2.63224 11.042 2.8793 11.042 3.17311V3.75644C12.1424 4.00216 13.0425 4.55959 13.7423 5.42871C14.4421 6.29782 14.792 7.29809 14.792 8.4295V14.4712H16.4586V15.7211H3.54199ZM10.0003 18.1731C9.59005 18.1731 9.23642 18.0272 8.93941 17.7356C8.64241 17.4439 8.49391 17.0876 8.49391 16.6667H11.5067C11.5067 17.0876 11.3609 17.4439 11.0692 17.7356C10.7775 18.0272 10.4212 18.1731 10.0003 18.1731ZM6.45862 14.4712H13.542V8.4295C13.542 7.44872 13.1969 6.61325 12.5067 5.92306C11.8166 5.2329 10.9811 4.88781 10.0003 4.88781C9.01953 4.88781 8.18405 5.2329 7.49389 5.92306C6.80371 6.61325 6.45862 7.44872 6.45862 8.4295V14.4712Z" fill="#004364" />
+                    </g>
+                  </svg>
+                </div>
+                <p>Safeguard against identity theft with CIBIL Alerts.</p>
+              </li>
+              <li>
+                <div class="circle">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <mask id="mask0_4936_18556" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+                      <rect width="20" height="20" fill="#D9D9D9" />
+                    </mask>
+                    <g mask="url(#mask0_4936_18556)">
+                      <path d="M6.875 9.79165V8.54169H13.125V9.79165H6.875ZM6.875 6.45832V5.20836H13.125V6.45832H6.875ZM4.99998 11.875H11.25C11.6207 11.875 11.9636 11.9552 12.2788 12.1154C12.594 12.2757 12.8616 12.5022 13.0817 12.7949L15 15.2949V3.58978C15 3.51498 14.9759 3.45355 14.9279 3.40546C14.8798 3.35738 14.8183 3.33334 14.7435 3.33334H5.25642C5.18163 3.33334 5.12019 3.35738 5.0721 3.40546C5.02402 3.45355 4.99998 3.51498 4.99998 3.58978V11.875ZM5.25642 16.6667H14.4728L12.0977 13.5593C11.993 13.4215 11.8683 13.3146 11.7235 13.2388C11.5788 13.1629 11.4209 13.125 11.25 13.125H4.99998V16.4102C4.99998 16.485 5.02402 16.5465 5.0721 16.5945C5.12019 16.6426 5.18163 16.6667 5.25642 16.6667ZM14.7435 17.9167H5.25642C4.83547 17.9167 4.47917 17.7708 4.1875 17.4792C3.89583 17.1875 3.75 16.8312 3.75 16.4102V3.58978C3.75 3.16883 3.89583 2.81253 4.1875 2.52086C4.47917 2.22919 4.83547 2.08336 5.25642 2.08336H14.7435C15.1645 2.08336 15.5208 2.22919 15.8125 2.52086C16.1041 2.81253 16.25 3.16883 16.25 3.58978V16.4102C16.25 16.8312 16.1041 17.1875 15.8125 17.4792C15.5208 17.7708 15.1645 17.9167 14.7435 17.9167Z" fill="#004364" />
+                    </g>
+                  </svg>
+                </div>
+                <p>Unlimited access to your CIBIL dashboard</p>
+              </li>
+              <li>
+                <div class="circle">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <mask id="mask0_4936_18560" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+                      <rect width="20" height="20" fill="#D9D9D9" />
+                    </mask>
+                    <g mask="url(#mask0_4936_18560)">
+                      <path d="M8.8362 12.7884C9.13214 13.0844 9.51328 13.2249 9.97961 13.2099C10.446 13.1949 10.7881 13.0267 11.0061 12.7051L15.5285 6.15385L8.9612 10.6603C8.63428 10.8782 8.45773 11.2134 8.43155 11.6659C8.40538 12.1183 8.54027 12.4925 8.8362 12.7884ZM9.99965 3.75C10.7924 3.75 11.5352 3.8539 12.228 4.06171C12.9208 4.2695 13.5899 4.58387 14.2352 5.00481L13.0606 5.76442C12.5862 5.51228 12.0945 5.32183 11.5854 5.19308C11.0763 5.06435 10.5477 4.99998 9.99965 4.99998C8.15243 4.99998 6.57951 5.64928 5.2809 6.9479C3.98229 8.24651 3.33299 9.81942 3.33299 11.6666C3.33299 12.25 3.41285 12.8264 3.57257 13.3958C3.73229 13.9653 3.95799 14.5 4.24965 15H15.7497C16.0691 14.4722 16.3017 13.9236 16.4476 13.3541C16.5934 12.7847 16.6663 12.1944 16.6663 11.5833C16.6663 11.0833 16.6046 10.5772 16.4812 10.0649C16.3578 9.55258 16.1674 9.0662 15.9099 8.60573L16.6695 7.43108C17.0808 8.10524 17.3893 8.77965 17.595 9.45431C17.8006 10.129 17.9077 10.8301 17.9163 11.5577C17.9248 12.3119 17.8399 13.0248 17.6615 13.6963C17.4831 14.3678 17.2144 15.0245 16.8554 15.6666C16.7454 15.8472 16.5905 15.9895 16.3907 16.0937C16.1909 16.1979 15.9772 16.25 15.7497 16.25H4.24965C4.02743 16.25 3.81776 16.1965 3.62065 16.0897C3.42354 15.9829 3.26463 15.8312 3.1439 15.6346C2.82553 15.079 2.56912 14.4733 2.37467 13.8173C2.18023 13.1613 2.08301 12.4444 2.08301 11.6666C2.08301 10.578 2.28953 9.55457 2.70257 8.59642C3.11561 7.63826 3.67945 6.79906 4.39407 6.07879C5.1087 5.35853 5.94892 4.79033 6.91474 4.37421C7.88054 3.95807 8.90885 3.75 9.99965 3.75Z" fill="#004364" />
+                    </g>
+                  </svg>
+                </div>
+                <p>Make the right credit decisions with Score Simulator.</p>
+              </li>
+              <li>
+                <div class="circle">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <mask id="mask0_5505_5543" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+                      <rect width="20" height="20" fill="#D9D9D9" />
+                    </mask>
+                    <g mask="url(#mask0_5505_5543)">
+                      <path d="M11.5862 17.5449C11.3464 17.7842 11.0493 17.9038 10.6948 17.9038C10.3404 17.9038 10.0435 17.7842 9.80415 17.5449L2.47082 10.2115C2.3501 10.0908 2.25529 9.95185 2.18638 9.79465C2.11747 9.63747 2.08301 9.46981 2.08301 9.29167V3.33334C2.08301 2.99253 2.20614 2.699 2.4524 2.45275C2.69865 2.20649 2.99218 2.08336 3.33299 2.08336H9.29132C9.46332 2.08336 9.62808 2.11693 9.78559 2.18407C9.94312 2.25119 10.0796 2.34155 10.1952 2.45515L17.5285 9.80132C17.7731 10.046 17.8968 10.3448 17.8995 10.6979C17.9021 11.051 17.7838 11.3472 17.5445 11.5865L11.5862 17.5449ZM10.6916 16.6667L16.6535 10.7083L9.2949 3.33334H3.33299V9.29167L10.6916 16.6667ZM5.41538 6.45832C5.70447 6.45832 5.9505 6.35714 6.15349 6.15478C6.35647 5.95241 6.45797 5.70669 6.45797 5.41761C6.45797 5.12853 6.35679 4.88249 6.15442 4.6795C5.95206 4.47652 5.70634 4.37503 5.41726 4.37503C5.12818 4.37503 4.88214 4.47621 4.67915 4.67857C4.47617 4.88093 4.37468 5.12665 4.37468 5.41573C4.37468 5.70482 4.47586 5.95085 4.67822 6.15384C4.88058 6.35682 5.1263 6.45832 5.41538 6.45832Z" fill="#004364" />
+                    </g>
+                  </svg>
+                </div>
+                <p>Tailored loan offers based on your latest CIBIL Score.</p>
+              </li>
+            </ul>
+            <p class="learn-info">Everything you need to <span>stay loan-ready</span> always.</p>
+            <a href="#" class="yellow-btn">Subscribe Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+
+</html>

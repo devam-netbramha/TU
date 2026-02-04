@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <!-- utf-8 works for most cases -->
+    <meta name="viewport" content="width=device-width">
+    <!-- Forcing initial-scale shouldn't be necessary -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Use the latest (edge) version of IE rendering engine -->
+    <meta name="x-apple-disable-message-reformatting">
+    <!-- Disable auto-scale in iOS 10 Mail entirely -->
+    <title></title>
+    <!--[if mso]>
+        <style>
+            * { font-family: 'Roboto', sans-serif; !important; }
+        </style>
+    <![endif]-->
+    <!--[if !mso]><!-->
+    <!-- Insert font reference, e.g. <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet"> -->
+    <!--<![endif]-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *,
+        *:after,
+        *:before {
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        html,
+        body,
+        .document {
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        div[style*="margin: 16px 0"] {
+            margin: 0 !important;
+        }
+
+        table,
+        td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        table {
+            border-spacing: 0;
+            border-collapse: collapse;
+            table-layout: fixed;
+            margin: 0 auto;
+        }
+
+        table table{
+            border-collapse: separate;
+            width: 100%;
+            text-align: center;
+        }
+
+        img {
+            -ms-interpolation-mode: bicubic;
+            max-width: 100%;
+            border: 0;
+        }
+
+        *[x-apple-data-detectors] {
+            color: inherit !important;
+            text-decoration: none !important;
+        }
+
+        .x-gmail-data-detectors,
+        .x-gmail-data-detectors *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+        }
+        .link{
+            color: #00A6CA !important;
+            text-decoration: underline;
+        }
+        .btn {
+            background: #FCD800;
+            border-radius: 25px;
+            padding: 19px 40px 15px;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 16px;
+            font-weight: 700;
+            text-align: center;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+            color: #2C2C2C !important;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn.outline {
+            background: #FFFFFF;
+            border: 1px solid #FCD800;
+        }
+        @media(min-width:769px){
+            .hide-desk{
+                display: none;
+            }
+        }
+        @media(max-width:768px){
+            .hide-mob{
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" width="600"
+        class="document" style="max-width: 600px;min-width: 600px;width: 100%;margin: 0 auto;background: #ffffff;font-family: 'Roboto', sans-serif; border:1px solid #F6F7FC;border-radius: 4px;">
+        <tr>
+            <td valign="top">
+                <table id="blue-section" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center"
+                    style="background-color: #E6F6FA;background-image: url(https://ik.imagekit.io/nbnewsletter/cibil_emailer/FACR/welcome-banner_SwF8hlPry.png);background-repeat: no-repeat;background-size: contain;background-position: top center;">
+                    <tr>
+                        <td>
+                            <table id="header" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="padding:30px 30px 0px; ">
+                                <tr>
+                                    <td style="text-align: left;">
+                                        <a href="https://www.cibil.com/"><img src="https://www.cibil.com/content/dam/cibil/emailers/logo.png" alt="CIBIL logo" width="90"></a>
+                                    </td>
+                                    <td style="text-align: right;">
+                                        <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL&utm_source=Webengage&utm_medium=email&utm_campaign=C12_Stage1" class="link">Log in</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="padding: 0px 42px 30px;margin-top: 340px;">
+                                <tr>
+                                    <td style=" color: #262626;">
+                                        <h1 style="font-weight: 600;font-size: 32px;line-height: 38px;margin-top: 0px;margin-bottom: 20px;">Welcome to CIBIL</h1>
+                                        <p style="font-size: 18px;line-height: 24px;letter-spacing: 0.02em;color:#595959;margin-top: 0px;margin-bottom:30px;"><b style="color: #262626;">Hi {{user['system']['first_name']}} We’re glad that you are here.</b> <br><br>By signing up, you've taken your first step towards becoming credit ready. Your CIBIL Score & Report will help you better understand your financial position in the eyes of money lenders when you apply for a loan or a credit card.</p>
+                                        <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL&utm_source=Webengage&utm_medium=email&utm_campaign=C12_Stage1" class="btn">EXPLORE YOUR CIBIL DASHBOARD</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <table id="body-content" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="padding: 40px 0px;">
+                    <tr>
+                        <td>
+                            <table class="" role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="margin-bottom: 10px;padding-left: 50px;padding-right: 49px;">
+                                <tr>
+                                    <td style=" width: 96.5px;">
+                                        <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="border-top: 1px solid #DDDDDD;"><tr><td></td></tr></table>
+                                    </td>
+                                    <td>
+                                        <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center"><tr><td style="font-weight: 500;font-size: 20px;line-height: 23px;color: #262626;">Two quick ways to get started</td></tr></table>
+                                    </td>
+                                    <td style=" width: 96.5px;">
+                                        <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="border-top: 1px solid #DDDDDD;"><tr><td></td></tr></table>
+                                    </td>
+                                </tr>
+                            </table>
+                            <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="border-spacing: 20px;padding-left: 30px;padding-right: 30px;">
+                                <tr>
+                                    <td style="font-weight: 400;font-size: 14px;line-height: 20px;letter-spacing: 0.02em;color: #595959;vertical-align: top;border: 1px solid #e6e6e6;border-radius: 4px;text-align: left;padding: 20px 28px 20px 15px;">
+                                        <img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/FACR/score-report_mIsaKXETG.png" width="63">
+                                        <h3 style="margin-top: 15.82px;margin-bottom:10px;font-weight: 600;font-size: 16px;line-height: 24px;color: #262626;max-width: 165px;">Access your CIBIL Score & Report</h3>
+                                        <p style="margin: 0;">Start evaluating your financial position by analysing your CIBIL Score & Report.</p>
+                                    </td>
+                                    <td style="font-weight: 400;font-size: 14px;line-height: 20px;letter-spacing: 0.02em;color: #595959;vertical-align: top;border: 1px solid #e6e6e6;border-radius: 4px;text-align: left;padding: 20px 11px 20px 15px;">
+                                        <img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/FACR/education-section_xkHXh_xS_.png" width="59">
+                                        <h3 style="margin-top: 29.27px;margin-bottom:10px;font-weight: 600;font-size: 16px;line-height: 24px;color: #262626;max-width: 162px;">Learn more through CIBIL Blogs</h3>
+                                        <p style="margin: 0;">Get financial advice and how to take decisions that can help you maintain a healthy credit profile.</p>
+                                    </td>
+                                </tr>
+                                <tr id="seperator">
+                                    <td colspan="2" style="padding-top: 10px;">
+                                        <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL&utm_source=Webengage&utm_medium=email&utm_campaign=C12_Stage1" class="btn">EXPLORE YOUR CIBIL DASHBOARD</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="border-top: 1px solid #e6e6e6;margin:20px auto 30px;max-width: 500px;">
+                                <tr><td></td></tr>
+                            </table>
+                            <table role="presentation" aria-hidden="true" cellspacing="0" cellpadding="0" border="0" align="center" style="padding-left: 50px; padding-right: 51px;">
+                                <tr>
+                                    <td style="width: 138px;background-image: url(https://www.cibil.com/content/dam/cibil/emailers/thumbnail.png);background-repeat: no-repeat;background-position: center;background-size: cover;border-radius: 3.29825px;height: 94px;">
+                                        <a href="https://www.youtube.com/watch?v=qVfOUZ1Ymok"><img src="https://www.cibil.com/content/dam/cibil/emailers/play.png" width="37" height="37" style="display: block;margin:auto;"></a>
+                                    </td>
+                                    <td style="padding-left: 20px; text-align: left;">
+                                        <h3 style="font-weight: 600;font-size: 16px;line-height: 24px;letter-spacing: 0.02em;color: #262626;margin-top: 0px;margin-bottom: 10px;">Understanding your CIBIL dashboard</h3>
+                                        <p style="font-weight:400;font-size:14px;line-height:20px;letter-spacing:.02em;color:#595959;margin:0;">Learn how to use your CIBIL dashboard in 2 minutes with this quick introduction video.</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                
+            </td>
+        </tr>
+        <tr>
+          <td align="center" valign="top">
+            <table class="pc-project-container" style="width: 600px; max-width: 600px;" width="600" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+              <tr>
+                <td style="padding: 0px 0px 0px 0px;" align="left" valign="top">
+                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width: 100%;">
+                    <tr>
+                      <td valign="top">
+                        <!-- BEGIN MODULE: Two Columns -->
+                        <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                          <tr>
+                            <td style="padding: 0px 0px 0px 0px;">
+                              <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                                <tr>
+                                  <td valign="top" class="pc-w520-padding-25-30-25-30 pc-w620-padding-25-35-25-35" style="padding: 20px 40px 20px 40px;border-radius: 0px;background-color: #CCEDFA;" bgcolor="#CCEDFA">
+                                    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                      <tr>
+                                        <td>
+                                          <table class="pc-width-fill pc-w620-gridCollapsed-1" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                            <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                              <td class="pc-grid-td-first pc-w620-padding-20-0" align="left" valign="middle" style="width: 50%; padding-top: 0px; padding-right: 20px; padding-bottom: 0px; padding-left: 0px;">
+                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                  <tr>
+                                                    <td align="left" valign="middle">
+                                                      <table align="left" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                        <tr>
+                                                          <td align="left" valign="top">
+                                                            <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                              <tr>
+                                                                <td valign="top" style="padding: 0px 0px 6px 0px;">
+                                                                  <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                    <tr>
+                                                                      <td valign="top" class="pc-font-alt" align="left" style="padding: 0px 0px 0px 0px;mso-line-height: exactly;line-height: 150%;letter-spacing: -0.2px;font-family: Fira Sans, Arial, Helvetica, sans-serif;font-size: 16px;font-weight: bold;color: #434343;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                        <div><span style="color: #262626;">Get the CIBIL App!</span>
+                                                                        </div>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td align="left" valign="top">
+                                                            <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                              <tr>
+                                                                <td valign="top" class="pc-font-alt" align="left" style="mso-line-height: exactly;line-height: 150%;letter-spacing: -0.2px;font-family: Roboto, Arial, Helvetica, sans-serif;font-size: 10px;font-weight: 300;color: #262626;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                  <div><span>Access your CIBIL Score & Report anytime, anywhere</span>
+                                                                  </div>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                              <td class="pc-grid-td-last pc-w620-padding-20-0" align="left" valign="middle" style="width: 50%; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 20px;">
+                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                  <tr>
+                                                    <td align="left" valign="middle">
+                                                      <table align="left" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                        <tr>
+                                                          <td align="left" valign="top">
+                                                            <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                              <tr>
+                                                                <td align="left">
+                                                                  <table class="pc-width-hug pc-w620-gridCollapsed-0" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                    <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                                                      <td class="pc-grid-td-first" valign="middle" style="padding-top: 0px; padding-right: 7.5px; padding-bottom: 0px; padding-left: 0px;">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td align="left" valign="middle">
+                                                                              <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td align="left" valign="top">
+                                                                                    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td align="left" valign="top">
+                                                                                          <a href="https://play.google.com/store/apps/details?id=com.tuci.cibilindia" target="_blank">
+                                                                                            <img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/google-play-black_v26Y8cjZe.png?updatedAt=1703068178112" class="" width="127" height="36" alt="" style="display: block;border: 0;outline: 0;line-height: 100%;-ms-interpolation-mode: bicubic;width:127px;height: auto;max-width: 100%;" />
+                                                                                          </a>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                      <td class="pc-grid-td-last" valign="middle" style="padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 7.5px;">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td align="left" valign="middle">
+                                                                              <table align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td align="left" valign="top">
+                                                                                    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td align="left" valign="top">
+                                                                                          <a href="https://apps.apple.com/in/app/cibil-score-report/id1501683967" target="_blank">
+                                                                                            <img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/app-store-black_54I-0Yh_b.png?updatedAt=1703068178134" class="" width="127" height="36" alt="" style="display: block;border: 0;outline: 0;line-height: 100%;-ms-interpolation-mode: bicubic;width:127px;height: auto;max-width: 100%;" />
+                                                                                          </a>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                        <!-- END MODULE: Two Columns -->
+                      </td>
+                    </tr>
+                    <tr>
+                      <td valign="top">
+                        <!-- BEGIN MODULE: Footer 3 -->
+                        <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                          <tr>
+                            <td style="padding: 0px 0px 0px 0px;">
+                              <table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation">
+                                <tr>
+                                  <td valign="top" class="pc-w520-padding-30-30-30-30 pc-w620-padding-35-35-35-35" style="padding: 20px 40px 20px 40px;border-radius: 0px;background-color: #004364;" bgcolor="#004364">
+                                    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                      <tr>
+                                        <td class="pc-w620-spacing-0-0-0-0" style="padding: 0px 0px 0px 0px;">
+                                          <table class="pc-width-fill pc-w620-gridCollapsed-1" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                            <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                              <td class="pc-grid-td-first pc-w620-padding-40-0 pc-w620-padding-0-40" align="left" valign="middle" style="width: 50%; padding-top: 0px; padding-right: 20px; padding-bottom: 0px; padding-left: 0px;">
+                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                  <tr>
+                                                    <td class="pc-w620-halign-center pc-w620-valign-top" align="left" valign="middle">
+                                                      <table class="pc-w620-halign-center" align="left" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                        <tr>
+                                                          <td class="pc-w620-halign-center" align="left" valign="top">
+                                                            <table class="pc-w620-halign-center" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                              <tr>
+                                                                <td valign="top" style="padding: 0px 0px 4px 0px;">
+                                                                  <table class="pc-w620-align-center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                    <tr>
+                                                                      <td valign="top" class="pc-font-alt pc-w620-align-center" align="left" style="padding: 0px 0px 0px 0px;mso-line-height: exactly;line-height: 143%;letter-spacing: -0.2px;font-family: Fira Sans, Arial, Helvetica, sans-serif;font-size: 12px;font-weight: normal;color: #ffffff;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                        <div><span>TransUnion CIBIL Limited</span>
+                                                                        </div>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class="pc-w620-halign-center" align="left" valign="top">
+                                                            <table class="pc-w620-halign-center" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                              <tr>
+                                                                <td valign="top" style="padding: 0px 0px 4px 0px;">
+                                                                  <table class="pc-w620-align-center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                    <tr>
+                                                                      <td valign="top" class="pc-font-alt pc-w620-align-center" align="left" style="padding: 0px 0px 0px 0px;mso-line-height: exactly;line-height: 143%;letter-spacing: -0.2px;font-family: Roboto, Arial, Helvetica, sans-serif;font-size: 10px;font-weight: 300;color: #ffffff;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                        <div><span>One World Centre, Tower 2, 19th Floor, Senapati Bapat Marg, Elphinstone Road, Mumbai – 400013</span>
+                                                                        </div>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                              <td class="pc-grid-td-last pc-w620-padding-40-0 pc-w620-padding-0-40" align="left" valign="middle" style="width: 50%; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 20px;">
+                                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                  <tr>
+                                                    <td class="pc-w620-halign-center pc-w620-valign-top" align="right" valign="middle">
+                                                      <table class="pc-w620-halign-center" align="right" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;">
+                                                        <tr>
+                                                          <td class="pc-w620-halign-center" align="right" valign="top">
+                                                            <table class="pc-w620-halign-center" align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                              <tr>
+                                                                <td valign="top" style="padding: 0px 0px 8px 0px;">
+                                                                  <table class="pc-w620-align-center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                    <tr>
+                                                                      <td valign="top" class="pc-font-alt pc-w620-align-center" align="left" style="padding: 0px 0px 0px 0px;mso-line-height: exactly;line-height: 143%;letter-spacing: -0.2px;font-family: Fira Sans, Arial, Helvetica, sans-serif;font-size: 12px;font-weight: normal;color: #ffffff;text-align: left;text-align-last: left;font-variant-ligatures: normal;">
+                                                                        <div><span>Follow us on</span>
+                                                                        </div>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class="pc-w620-halign-center" align="right" valign="top">
+                                                            <table class="pc-w620-halign-center" align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                              <tr>
+                                                                <td class="pc-w620-valign-middle pc-w620-halign-center" align="right">
+                                                                  <table class="pc-width-hug pc-w620-gridCollapsed-0 pc-w620-halign-center" align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                    <tr class="pc-grid-tr-first pc-grid-tr-last">
+                                                                      <td class="pc-grid-td-first pc-w620-padding-0-10" valign="middle" style="padding-top: 0px; padding-right: 2px; padding-bottom: 0px; padding-left: 0px;">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td align="right" valign="middle">
+                                                                              <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td align="right" valign="top">
+                                                                                    <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td valign="top">
+                                                                                          <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                                                            <tr>
+                                                                                              <td valign="top" align="left">
+                                                                                                <div class="pc-font-alt" style="font-variant-ligatures: normal;text-align: left;text-align-last: left;">
+                                                                                                  <a href="#" target="_blank">
+                                                                                                    <img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/linked_BIyCbhj3d.png?updatedAt=1705657530193" class="" width="36" height="36" style="display: block;border: 0;outline: 0;line-height: 100%;-ms-interpolation-mode: bicubic;width:36px;height: auto;max-width: 100%;" alt="" />
+                                                                                                  </a>
+                                                                                                </div>
+                                                                                              </td>
+                                                                                            </tr>
+                                                                                          </table>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                      <td class="pc-w620-padding-0-10" valign="middle" style="padding-top: 0px; padding-right: 2px; padding-bottom: 0px; padding-left: 2px;">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td align="right" valign="middle">
+                                                                              <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td align="right" valign="top">
+                                                                                    <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td valign="top">
+                                                                                          <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                                                            <tr>
+                                                                                              <td valign="top" align="left">
+                                                                                                <div class="pc-font-alt" style="font-variant-ligatures: normal;text-align: left;text-align-last: left;">
+                                                                                                  <a href="#" target="_blank">
+                                                                                                    <img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/facebook_FRBPjVpGf.png?updatedAt=1705657530141" class="" width="36" height="36" style="display: block;border: 0;outline: 0;line-height: 100%;-ms-interpolation-mode: bicubic;width:36px;height: auto;max-width: 100%;" alt="" />
+                                                                                                  </a>
+                                                                                                </div>
+                                                                                              </td>
+                                                                                            </tr>
+                                                                                          </table>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                      <td class="pc-grid-td-last pc-w620-padding-0-10" valign="middle" style="padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 2px;">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                          <tr>
+                                                                            <td align="right" valign="middle">
+                                                                              <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                <tr>
+                                                                                  <td align="right" valign="top">
+                                                                                    <table align="right" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                                                      <tr>
+                                                                                        <td valign="top">
+                                                                                          <table border="0" cellpadding="0" cellspacing="0" role="presentation" align="left">
+                                                                                            <tr>
+                                                                                              <td valign="top" align="left">
+                                                                                                <div class="pc-font-alt" style="font-variant-ligatures: normal;text-align: left;text-align-last: left;">
+                                                                                                  <a href="#" target="_blank">
+                                                                                                    <img src="https://ik.imagekit.io/nbnewsletter/cibil_emailer/youtube_PjM7u6Rx0.png?updatedAt=1705657530194" class="" width="36" height="36" style="display: block;border: 0;outline: 0;line-height: 100%;-ms-interpolation-mode: bicubic;width:36px;height: auto;max-width: 100%;" alt="" />
+                                                                                                  </a>
+                                                                                                </div>
+                                                                                              </td>
+                                                                                            </tr>
+                                                                                          </table>
+                                                                                        </td>
+                                                                                      </tr>
+                                                                                    </table>
+                                                                                  </td>
+                                                                                </tr>
+                                                                              </table>
+                                                                            </td>
+                                                                          </tr>
+                                                                        </table>
+                                                                      </td>
+                                                                    </tr>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </table>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>
+                                            </tr>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                        <!-- END MODULE: Footer 3 -->
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+    </table>
+</body>
+
+</html>

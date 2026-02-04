@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Regulatory Disclosure VD</title>
+		<link rel="stylesheet" href="https://www.cibil.com/content/dam/cibil/consumer/home/bootstrap.css">
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+		<script src="../js/bootstrap.bundle.min.js"></script>
+		<style>
+			@font-face {
+				font-family: Intro Bold;
+				src: url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Bold.eot");
+				src: local("☺"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Bold.eot") format("woff"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Bold.ttf") format("truetype"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Bold.svg") format("svg");
+				font-weight: bold;
+				font-style: normal;
+			}
+
+			@font-face {
+				font-family: Intro Book;
+				src: url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Book.eot");
+				src: local("☺"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Book.woff") format("woff"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Book.ttf") format("truetype"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Book.svg") format("svg");
+				font-weight: normal;
+				font-style: normal;
+			}
+
+			@font-face {
+				font-family: "Intro-Light";
+				src: url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Light.eot");
+				src: local("☺"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Light.woff") format("woff"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Light.ttf") format("truetype"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Light.svg") format("svg");
+				font-weight: normal;
+				font-style: normal;
+			}
+
+			@font-face {
+				font-family: Intro Regular;
+				src: url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Regular.eot");
+				src: local("☺"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Regular.woff") format("woff"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Regular.ttf") format("truetype"), url("https://www.cibil.com/content/dam/cibil/fonts/Intro-Regular.svg") format("svg");
+				font-weight: normal;
+				font-style: normal;
+			}
+
+			* {
+				padding: 0;
+				margin: 0;
+				box-sizing: border-box;
+				font-family: Intro Book, sans-serif;
+				/* list-style: none; */
+
+			}
+
+			body {
+				width: 100%;
+				height: 100vh;
+			}
+
+			/* header */
+			header {
+				padding-left: 120px;
+				padding-right: 120px;
+			}
+
+			/* form style */
+			.form-select {
+				display: block;
+				width: 100%;
+				padding: 0.375rem 2.25rem 0.375rem 0.75rem;
+				-moz-padding-start: calc(0.75rem - 3px);
+				font-size: 1rem;
+				font-weight: 400;
+				line-height: 1.5;
+				color: #212529;
+				background-color: #fff;
+				background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+				background-repeat: no-repeat;
+				background-position: right 0.75rem center;
+				background-size: 16px 12px;
+				border: 1px solid #ced4da;
+				border-radius: 0.25rem;
+				transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+				-webkit-appearance: none;
+				-moz-appearance: none;
+				appearance: none;
+			}
+
+			/* table styling */
+			.compalint-with table thead th,
+			.compalint-against table thead th {
+				padding: 20px;
+				vertical-align: top;
+				font-weight: 400;
+				background-color: #fff;
+			}
+
+			.compalint-against {
+				table-layout: fixed;
+				border-collapse: collapse;
+			}
+
+			/* .compalint-against tbody{
+			display: block;
+      width: 100%;
+      overflow: auto;
+      height: 200px;
+		} */
+			/* .compalint-against thead tr {
+      display: block;
+    } */
+			.compalint-against th,
+			.compalint-against td {
+				width: 200px;
+			}
+
+			.compalint-with table tbody tr td,
+			.compalint-against table tbody tr td {
+				text-align: right;
+				padding: 20px;
+			}
+
+			.compalint-with table thead tr th div {
+				min-height: 200px;
+			}
+
+			.compalint-with table thead tr th div p:last-child {
+				margin-top: auto;
+			}
+
+			.compalint-against table tbody tr td:first-child,
+			.compalint-against table tbody tr td:nth-child(2) {
+				text-align: left;
+			}
+
+
+
+			/* .compalint-against table,
+		.compalint-against table thead,
+		.compalint-against table tbody,
+		.compalint-against table tfoot,
+		.compalint-against table thead tr th,
+		.compalint-against table tbody tr td{
+			display: block !important;
+			border: none ;
+		}
+		.compalint-against table thead tr,
+		.compalint-against table tbody tr{
+			display: flex !important;
+			align-items: stretch !important;
+			width: auto !important;
+
+		}
+		.compalint-against table thead tr th,
+		.compalint-against table tbody tr td{
+			border: 1px solid rgb(97, 97, 97) ;
+		}
+
+		.compalint-against table thead{
+			padding-right: 6px;
+
+		}
+
+		.compalint-against table tbody{
+			max-height:  300px !important;
+			overflow-y:auto ;
+
+		}
+		.compalint-against table tbody::-webkit-scrollbar{
+			width: 6px;
+		}
+		.compalint-against table tbody::-webkit-scrollbar-thumb{
+			background-color: gray;
+		} */
+
+
+			/* .compalint-against table tbody{
+			max-height:  300px !important;
+			overflow-y:auto ;
+
+		} */
+
+
+
+
+			/* dropdown style */
+
+
+
+			/* Tab Styles */
+			.disputes-section__wraper .disputes__header .nav .nav-item .nav-link {
+				height: 100%;
+				border: none;
+				outline: none;
+				padding: 16px 8px;
+				border-bottom: 2px solid transparent;
+				transition: color 0.2s ease-in-out, border 0.2s ease-in-out;
+			}
+
+			.disputes-section__wraper .disputes__header .nav .nav-item .nav-link.active {
+				color: #00a6ca;
+				border-bottom: 2px solid #00a6ca;
+			}
+
+			.sort-btn button {
+				width: min(90%, 220px);
+				min-height: 56px;
+				border: none;
+				border-radius: 12px;
+				background: #F5F5F5;
+				padding: 8px 16px;
+				text-align: left;
+				color: #2F2F2F;
+				font-size: 14px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 20px;
+				flex-grow: 1;
+				/* 142.857% */
+			}
+
+			.sort-btn button.active {
+				background: #00A6CA;
+				color: #fff;
+			}
+
+			button:focus {
+				outline: 1px solid transparent;
+			}
+
+			button:focus-visible {
+				/* outline: 1px solid black; */
+			}
+		</style>
+	</head>
+
+	<body onload="setTableData('2024-25','compalint-against4')">
+
+		<!------------------------------------------->
+		<!-- Header -->
+		<!------------------------------------------->
+
+		<div class="container" style="padding-top: 80px;padding-bottom: 124px;">
+			<div class="header" style="padding-bottom: 32px;">
+				<h1 style="color: #181818;
+		font-size: 32px;
+		font-style: normal;
+		font-weight: 700;
+		line-height: 130%; /* 52px */">Regulatory Disclosures</h1>
+				<p style="color: #2C2C2C;
+		font-size: 16px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: 150%; /* 24px */margin-bottom: 0;">Please select relevant financial year to view details in the tables
+					below. You can also download the PDF to view the data.</p>
+			</div>
+
+
+			<div class="disputes-section">
+				<div class="disputes-section__wraper">
+					<div class="disputes">
+						<!--------------------------------------------------------->
+						<!-- Tabs -->
+						<!--------------------------------------------------------->
+						<div class="container disputes__header" style="padding-left: 0;padding-right: 0;">
+							<ul class="nav" id="pills-tab" role="tablist">
+								<li class="nav-item" role="presentation" style="margin-right: 32px;">
+									<button class="nav-link active" id="pills-open-tab" data-bs-toggle="pill" data-bs-target="#pills-open" type="button" role="tab" aria-controls="pills-open" aria-selected="true" style="background-color: transparent;
+
+									" onclick="setTableData('2024-25','compalint-against4')">2024-25</button>
+								</li>
+								<li class="nav-item" role="presentation" style="margin-right: 32px;">
+									<button class="nav-link" id="pills-closed-tab" data-bs-toggle="pill" data-bs-target="#pills-closed" type="button" role="tab" aria-controls="pills-closed" aria-selected="false" style="background-color: transparent;
+
+									" onclick="setTableData('2023-24','compalint-against1')">2023-24</button>
+								</li>
+								<li class="nav-item" role="presentation" style="margin-right: 32px;">
+									<button class="nav-link" id="pills-closed-tab" data-bs-toggle="pill" data-bs-target="#pills-warning" type="button" role="tab" aria-controls="pills-closed" aria-selected="false" style="background-color: transparent;
+
+									" onclick="setTableData('2022-23','compalint-against2')">2022-23
+									</button>
+								</li>
+								<li class="nav-item" role="presentation">
+									<button class="nav-link" id="pills-closed-tab" data-bs-toggle="pill" data-bs-target="#pills-failed" type="button" role="tab" aria-controls="pills-failed-tab" aria-selected="false" style="background-color: transparent;
+
+									" onclick="setTableData('2021-22','compalint-against3')">2021-22
+									</button>
+								</li>
+							</ul>
+						</div>
+						<!--------------------------------------------------------->
+						<!-- Tabs End -->
+						<!--------------------------------------------------------->
+						<div class="d-flex justify-content-between align-items-center flex-wrap" style="padding: 16px;border-radius: 8px;gap: 1rem;
+					background: #F9F9F9;margin-bottom: 40px;">
+							<p class="mb-0">Download below tables in PDF format for the selected financial year. </p>
+							<a style="padding: 13px 24px;border-radius: 500px;background: #FCD800;outline: none;border: none;text-decoration: none;color: #181818;" href="http://www.cibil.com/content/dam/cibil/consumer/regulatory/2023-24.pdf" download onclick="downloadPDF(this)">Download
+								.PDF &nbsp; <img src="http://www.cibil.com/content/dam/cibil/consumer/regulatory/download_image.png" alt=""></a>
+						</div>
+						<div class="disputes__body">
+							<div class="container wraper" style="padding-left: 0;padding-right: 0;">
+								<div class="tab-content" id="pills-tabContent">
+									<!--------------------------------------------------------->
+									<!-- 2024-25 Tab -->
+									<!--------------------------------------------------------->
+
+									<div class="tab-pane fade tabpanel show active" id="pills-open" role="tabpanel" aria-labelledby="pills-open-tab">
+										<div style="margin-bottom: 48px;">
+											<div class="table-title " style="margin-bottom: 24px;">
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered with CICs during the year ended March 31, 2025</h2>
+
+											</div>
+
+											<div class="note-section" style="padding: 16px 0;margin-bottom: 24px;">
+												<p style="color: #181818;
+										font-family: 'intro';
+										font-size: 20px;
+										font-style: normal;
+										font-weight: 400;
+										line-height: 150%; /* 30px */">Please Note:</p>
+												<p style="color:#595959;
+											font-family: 'intro';
+										font-size: 16px;
+										font-style: normal;
+										font-weight: 400;
+										line-height: 150%;">Complaints registered with CICs:</p>
+												<div>
+
+													<ol style="font-size:16px;color:black;font-family:intro;">
+														<li style="margin-left: 1.5rem;color: #595959;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+															TAT (Turn Around Time) for resolution of complaints is 30 days as per Credit Information Companies Regulation Act, 2005.
+														</li>
+														<li style="margin-left:1.5rem;color: #595959;
+
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+															Complaints Data provided in column B and D is updated up to March 31, 2025.
+
+														</li>
+													</ol>
+												</div>
+											</div>
+											<div class="table-title " style="margin-bottom: 24px;">
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered with CICs during the year ended March 31, 2025</h2>
+
+											</div>
+											<div class="table-responsive compalint-with">
+												<table border="1">
+													<thead>
+														<tr>
+															<th style="vertical-align: top;border-bottom: none;">Financial Year</th>
+															<th style="vertical-align: top;border-bottom: none;">Total number of complaints received by
+																the Credit
+																Information Company (CIC)</th>
+															<th colspan="2" style="vertical-align: top;">Complaints pertaining to issues at Credit
+																Institutions (CIs) level</th>
+															<th colspan="2" style="vertical-align: top;">Complaints pertaining to issues at CIC end</th>
+														</tr>
+														<tr>
+															<th style="vertical-align: top;border-top: none;"></th>
+															<th style="vertical-align: bottom;border-top: none;">A = B + D</th>
+															<th style="vertical-align: top;">
+																<div class="d-flex flex-column">
+																	<p style="text-transform: capitalize;" class="mb-0">Total number of complaints received
+																	</p>
+																	<p class="mb-0">(B)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">number of complaints unresolved with
+																		TAT</p>
+																	<p class="mb-0">(C)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">Total number of complaints received
+																	</p>
+																	<p class="mb-0">(D)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">number of complaints unresolved with
+																		TAT</p>
+																	<p class="mb-0">(E)</p>
+																</div>
+															</th>
+														</tr>
+													</thead>
+													<tbody id="compalint-with">
+														<tr>
+															<td>2024-25</td>
+															<td>22,94,855</td>
+															<td>17,14,596</td>
+															<td>14,396</td>
+															<td>5,80,259</td>
+															<td>30,979</td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+
+										<!------------------------------------------------->
+										<!-- Second Table -->
+										<!------------------------------------------------->
+										<div>
+											<div class="table-title" style="margin-bottom: 24px;">
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered against the CIs with CICs during the year ended March 31,
+													2025
+												</h2>
+
+											</div>
+
+											<div>
+												<p style="color: #181818;
+										font-family: 'intro';
+										font-size: 20px;
+										font-style: normal;
+										font-weight: 400;
+										line-height: 150%; /* 30px */">Please Note:</p>
+												<ol style="font-size:16px;color:black;font-family:intro;">
+
+													<li style="margin-left:1.5rem;color: #595959;
+
+font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+
+														Certain CIs who had submitted data in the previous years may not have data submitted in the subsequent years either due to merger, amalgamation, or termination of Certificate of Registration (COR) by the Reserve Bank of India (RBI).
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+
+														The data contains the total number of records ingested into respective repository maintained by TU CIBIL for the reporting cycle month.
+														month.
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+
+
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+
+														Records for the month of March 2025 are not included in column B of the table.
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+
+														This information is extracted on April 01, 2025 and any submissions / uploaded post the cut-off date of April 01, 2025 is not considered
+													</li>
+												</ol>
+											</div>
+											<div class="d-flex sort-btn flex-wrap" style="gap: 1rem;margin-bottom: 24px;" id="2024-25">
+												<button class="complaint-cta active complaint-againt-2024-25" value="All" onclick="sortComplaint(this,'compalint-against4','2024-25')">All</button>
+												<button class="complaint-cta" value="Total number of complaints registered against the CI during the year" onclick="sortComplaint(this,'compalint-against4','2024-25')">Top 10 CIs with most
+													number of complaints</button>
+												<button class="complaint-cta" value="Complaints as percentage of total records submitted by the CI" onclick="sortComplaint(this,'compalint-against4','2024-25')">Top 10 CIs with
+													highest percentage of total records</button>
+												<button class="complaint-cta" value="Complaints unresolved within TAT as a percentage of total complaints registered against the CI" onclick="top_10_CI_basedOn_outside(this,'compalint-against4')">Top 10 CIs with
+													most unresolved complaints within TAT</button>
+											</div>
+											<div class="table-responsive compalint-against" style="border: 1px solid #2C2C2C;">
+												<table border="1">
+													<thead>
+														<tr>
+															<th style="border-bottom: none;">SI. No.</th>
+															<th style="border-bottom: none;">Name of the CI</th>
+															<th style="border-bottom: none;">Number of records submitted by the CI during the year </th>
+															<th style="border-bottom: none;">Total number of complaints registered against the CI during
+																the year</th>
+															<th style="border-bottom: none;">Complaints as percentage of total records submitted by the
+																CI</th>
+															<th style="border-bottom: none;">Number of complaints unresolved within TAT by the CI as on
+																reference
+																date</th>
+															<th style="border-bottom: none;">Complaints unresolved within TAT as a percentage of total
+																complaints
+																registered against the CI</th>
+														</tr>
+														<tr>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;"></th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(A)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(B)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(C)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(D)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(E)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(F)</th>
+														</tr>
+														<tr>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;">[C as a % of B]</th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;">[E as a % of C]</th>
+														</tr>
+													</thead>
+													<tbody id="compalint-against4">
+														<tr>
+															<td colspan="2" style="text-align: center;">Total</td>
+															<td>8,802,422,955</td>
+															<td>1,714,596</td>
+															<td></td>
+															<td>14,396</td>
+															<td></td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+
+									</div>
+
+									<!--------------------------------------------------------->
+									<!-- 2024-25 Tab End-->
+									<!--------------------------------------------------------->
+
+
+									<!--------------------------------------------------------->
+									<!-- 2023-24 Tab -->
+									<!--------------------------------------------------------->
+
+									<div class="tab-pane fade tabpanel fade" id="pills-closed" role="tabpanel" aria-labelledby="pills-closed-tab">
+										<div class="table-title " style="margin-bottom: 24px;">
+											<b>
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered with CICs during the year ended March 31, 2024</h2>
+											</b>
+
+										</div>
+										<div class="note-section" style="padding: 16px 0;margin-bottom: 24px;">
+											<p style="color: #181818;
+										font-family: 'intro';
+										font-size: 20px;
+										font-style: normal;
+										font-weight: 400;
+										line-height: 150%; /* 30px */">Please Note:</p>
+											<p style="color:#595959;
+											font-family: 'intro';
+										font-size: 16px;
+										font-style: normal;
+										font-weight: 400;
+										line-height: 150%;">Complaints registered with CICs:</p>
+											<div>
+
+												<ol style="font-size:16px;color:black;font-family:intro;">
+													<li style="margin-left: 1.5rem;color: #595959;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+														TAT (Turn Around Time) for resolution of complaints is 30 days as per Credit Information
+														Companies
+														Regulation Act, 2005.
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+														Complaints Data provided in column B and D is updated up to March 31, 2024. However, data is column C and E will be revised by mid-May 2024 for complaints received during March 2024 and closed during April 2024.
+
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+														For complaints pertaining to issues at CIC end:
+														<ul style="margin-left: 1.5rem;list-style: disc;">
+															<li>
+																Most of these complaints pertain to Enquiry
+																section (credit application history of loans &amp; credit cards). These could be
+																because some Consumers are unaware / do not recollect that such credit applications will
+																add an
+																enquiry in their CIR (Credit
+																Information Report).
+															</li>
+															<li>
+																Various consumer education initiatives are carried out which has enabled to reduce these
+																types of
+																complaints in FY 23-24.
+															</li>
+
+														</ul>
+													</li>
+												</ol>
+											</div>
+										</div>
+
+										<div style="margin-bottom: 48px;">
+											<div class="table-title " style="margin-bottom: 24px;">
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered with CICs during the year ended March 31, 2024</h2>
+
+											</div>
+											<div class="table-responsive compalint-with">
+												<table border="1">
+													<thead>
+														<tr>
+															<th style="vertical-align: top;border-bottom: none;">Financial Year</th>
+															<th style="vertical-align: top;border-bottom: none;">Total number of complaints received by
+																the Credit
+																Information Company (CIC)</th>
+															<th colspan="2" style="vertical-align: top;">Complaints pertaining to issues at Credit
+																Institutions (CIs) level</th>
+															<th colspan="2" style="vertical-align: top;">Complaints pertaining to issues at CIC end</th>
+														</tr>
+														<tr>
+															<th style="vertical-align: top;border-top: none;"></th>
+															<th style="vertical-align: bottom;border-top: none;">A = B + D</th>
+															<th style="vertical-align: top;">
+																<div class="d-flex flex-column">
+																	<p style="text-transform: capitalize;" class="mb-0">Total number of complaints received
+																	</p>
+																	<p class="mb-0">(B)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">number of complaints unresolved with
+																		TAT</p>
+																	<p class="mb-0">(C)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">Total number of complaints received
+																	</p>
+																	<p class="mb-0">(D)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">number of complaints unresolved with
+																		TAT</p>
+																	<p class="mb-0">(E)</p>
+																</div>
+															</th>
+														</tr>
+													</thead>
+													<tbody id="compalint-with">
+														<tr>
+															<td>2023-24</td>
+															<td>2,796,261</td>
+															<td>613,385</td>
+															<td>43,171</td>
+															<td>2,182,876</td>
+															<td>18,217</td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+
+										<!------------------------------------------------->
+										<!-- Second Table -->
+										<!------------------------------------------------->
+										<div>
+											<div class="table-title" style="margin-bottom: 24px;">
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered against the CIs with CICs during the year ended March 31,
+													2024
+												</h2>
+
+											</div>
+											<div>
+												<p style="color: #181818;
+										font-family: 'intro';
+										font-size: 20px;
+										font-style: normal;
+										font-weight: 400;
+										line-height: 150%; /* 30px */">Please Note:</p>
+												<ol style="font-size:16px;color:black;font-family:intro;">
+													<p style="font-size: 16px;font-weight: 600;margin-top: 16px;color: #595959;
+				font-family: 'intro';
+				font-size: 16px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">Number of records submitted by the CI during the year (B):
+													</p>
+													<li style="margin-left:1.5rem;color: #595959;
+
+font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+
+														Certain CIs who had submitted data in the previous years may not have data submitted in the
+														subsequent years either due to
+														merger, amalgamation, or termination of Certificate of Registration (COR) by the Reserve
+														Bank of
+														India (RBI).
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+
+
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+
+														The data contains the total number of records ingested into respective repository maintained
+														by TU
+														CIBIL for the reporting cycle
+														month.
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+
+
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+
+														Records for the month of March 2024 are not included in column B of the table and will be revised by mid-May 2024.
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+
+				font-style: normal;
+				font-weight: 400;
+				line-height: 150%;">
+
+														This information is extracted on April 01, 2024 and any submissions / uploaded post the
+														cut-off date
+														of April 01, 2024 is not
+														considered
+													</li>
+												</ol>
+											</div>
+											<div class="d-flex sort-btn flex-wrap" style="gap: 1rem;margin-bottom: 24px;" id="2023-24">
+												<button class="complaint-cta active " value="All" onclick="sortComplaint(this,'compalint-against1','2023-24')">All</button>
+												<button class="complaint-cta" value="Total number of complaints registered against the CI during the year" onclick="sortComplaint(this,'compalint-against1','2023-24')">Top 10 CIs based on total number of
+													complaints received</button>
+												<button class="complaint-cta" value="Complaints as percentage of total records submitted by the CI" onclick="sortComplaint(this,'compalint-against1','2023-24')">Top 10 CIs based on complaints
+													received as a percentage of total records submitted by the CI</button>
+												<button class="complaint-cta" value="Complaints unresolved within TAT as a percentage of total complaints registered against the CI" onclick="sortComplaint(this,'compalint-against1','2023-24')">Top 10 CIs based on unresolved
+													complaints within TAT as a percentage of total complaints registered against the CI</button>
+											</div>
+											<div class="table-responsive compalint-against" style="border: 1px solid #2C2C2C;;">
+												<table border="1">
+													<thead>
+														<tr>
+															<th style="border-bottom: none;">SI. No.</th>
+															<th style="border-bottom: none;">Name of the CI</th>
+															<th style="border-bottom: none;">Number of records submitted by the CI during the year </th>
+															<th style="border-bottom: none;">Total number of complaints registered against the CI during
+																the year</th>
+															<th style="border-bottom: none;">Complaints as percentage of total records submitted by the
+																CI</th>
+															<th style="border-bottom: none;">Number of complaints unresolved within TAT by the CI as on
+																reference
+																date</th>
+															<th style="border-bottom: none;">Complaints unresolved within TAT as a percentage of total
+																complaints
+																registered against the CI</th>
+														</tr>
+														<tr>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;"></th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(A)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(B)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(C)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(D)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(E)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(F)</th>
+														</tr>
+														<tr>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;">[C as a % of B]</th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;">[E as a % of C]</th>
+														</tr>
+													</thead>
+													<tbody id="compalint-against1">
+														<tr>
+															<td colspan="2" style="text-align: center;">Total</td>
+															<td>6,499,820,432</td>
+															<td>613,368</td>
+															<td></td>
+															<td>43,171</td>
+															<td></td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+
+									</div>
+
+									<!--------------------------------------------------------->
+									<!-- 2023-24 Tab End-->
+									<!--------------------------------------------------------->
+
+
+
+									<!--------------------------------------------------------->
+									<!-- 2022-23 Tab -->
+									<!--------------------------------------------------------->
+									<div class="tab-pane tabpanel fade" id="pills-warning" role="tabpanel" aria-labelledby="pills-warning-tab">
+										<div class="table-title " style="margin-bottom: 24px;">
+											<b>
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered with CICs during the year ended March 31, 2023</h2>
+											</b>
+
+										</div>
+										<div style="margin-bottom: 48px;">
+											<div class="note-section" style="padding: 16px 0;margin-bottom: 24px;">
+												<p style="color: #181818;
+											font-family: 'intro';
+											font-size: 20px;
+											font-style: normal;
+											font-weight: 400;
+											line-height: 150%; /* 30px */">Please Note:</p>
+												<p style="color:#595959;
+												font-family: 'intro';
+											font-size: 16px;
+											font-style: normal;
+											font-weight: 400;
+											line-height: 150%;">Complaints registered with CICs:</p>
+												<div>
+
+													<ol style="font-size:16px;color:black;font-family:intro;">
+														<li style="margin-left: 1.5rem;color: #595959;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 150%;">
+															TAT (Turn Around Time) for resolution of complaints is 30 days as per Credit Information
+															Companies
+															Regulation Act, 2005.
+														</li>
+														<li style="margin-left:1.5rem;color: #595959;
+
+					font-style: normal;
+					font-weight: 400;
+					line-height: 150%;">
+															For complaints pertaining to issues at CIC end:
+															<ul style="margin-left: 1.5rem;list-style: disc;">
+																<li>
+																	Most of these complaints pertain to Enquiry
+																	section (credit application history of loans &amp; credit cards). These could be
+																	because some Consumers are unaware / do not recollect that such credit applications will
+																	add an
+																	enquiry in their CIR (Credit
+																	Information Report).
+																</li>
+																<li>
+																	Various consumer education initiatives are carried out which has enabled to reduce these
+																	types of
+																	complaints in FY 23-24.
+																</li>
+
+															</ul>
+														</li>
+													</ol>
+												</div>
+											</div>
+											<div class="table-title " style="margin-bottom: 24px;">
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered with CICs during the year ended March 31, 2023</h2>
+
+											</div>
+											<div class="table-responsive compalint-with">
+												<table border="1">
+													<thead>
+														<tr>
+															<th>Financial Year</th>
+															<th>Total number of complaints received by the Credit Information Company (CIC)</th>
+															<th colspan="2">Complaints pertaining to issues at Credit Institutions (CIs) level</th>
+															<th colspan="2">Complaints pertaining to issues at CIC end</th>
+														</tr>
+														<tr>
+															<th></th>
+															<th style="vertical-align: bottom;">A = B + D</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">Total number of complaints received
+																	</p>
+																	<p class="mb-0">(B)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">number of complaints unresolved with
+																		TAT</p>
+																	<p class="mb-0">(C)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">Total number of complaints received
+																	</p>
+																	<p class="mb-0">(D)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">number of complaints unresolved with
+																		TAT</p>
+																	<p class="mb-0">(E)</p>
+																</div>
+															</th>
+														</tr>
+													</thead>
+													<tbody id="compalint-with">
+														<tr>
+															<td>2022-23</td>
+															<td>5,541,001</td>
+															<td>450,056</td>
+															<td>37,653</td>
+															<td>5,090,945</td>
+															<td>15,571</td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+
+										<!------------------------------------------------->
+										<!-- Second Table -->
+										<!------------------------------------------------->
+										<div>
+											<div class="table-title" style="margin-bottom: 24px;">
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered against the CIs with CICs during the year ended March 31,
+													2023
+												</h2>
+
+											</div>
+											<div>
+												<p style="color: #181818;
+											font-family: 'intro';
+											font-size: 20px;
+											font-style: normal;
+											font-weight: 400;
+											line-height: 150%; /* 30px */">Please Note:</p>
+												<ol style="font-size:16px;color:black;font-family:intro;">
+
+													<p style="font-size: 16px;font-weight: 600;margin-top: 16px;color: #595959;
+					font-family: 'intro';
+					font-size: 16px;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 150%;">Number of records submitted by the CI during the year (B):
+													</p>
+													<li style="margin-left:1.5rem;color: #595959;
+
+	font-style: normal;
+					font-weight: 400;
+					line-height: 150%;">
+
+														Certain CIs who had submitted data in the previous years may not have data submitted in
+														the
+														subsequent years either due to
+														merger, amalgamation, or termination of Certificate of Registration (COR) by the Reserve
+														Bank of
+														India (RBI).
+													</li>
+													<li style="margin-left:1.5rem;color: #595959;
+
+
+					font-style: normal;
+					font-weight: 400;
+					line-height: 150%;">
+
+														The data contains the total number of records ingested into respective repository
+														maintained by TU
+														CIBIL for the reporting cycle
+														month.
+													</li>
+												</ol>
+											</div>
+											<div class="d-flex sort-btn flex-wrap" style="gap: 1rem;margin-bottom: 24px;" id="2022-23">
+												<button class="complaint-cta active complaint-againt-2022-23" value="All" onclick="sortComplaint(this,'compalint-against2','2022-23')">All</button>
+												<button class="complaint-cta" value="Total number of complaints registered against the CI during the year" onclick="sortComplaint(this,'compalint-against2','2022-23')">Top 10 CIs based on total number of
+													complaints received</button>
+												<button class="complaint-cta" value="Complaints as percentage of total records submitted by the CI" onclick="sortComplaint(this,'compalint-against2','2022-23')">Top 10 CIs based on complaints
+													received as a percentage of total records submitted by the CI</button>
+												<button class="complaint-cta" value="Complaints unresolved within TAT as a percentage of total complaints registered against the CI" onclick="sortComplaint(this,'compalint-against2','2022-23')">Top 10 CIs based on unresolved
+													complaints within TAT as a percentage of total complaints registered against the CI</button>
+											</div>
+
+											<div class="table-responsive compalint-against" style="border: 1px solid #2C2C2C;;">
+												<table border="1">
+													<thead>
+														<tr>
+															<th style="border-bottom: none;">SI. No.</th>
+															<th style="border-bottom: none;">Name of the CI</th>
+															<th style="border-bottom: none;">Number of records submitted by the CI during the year </th>
+															<th style="border-bottom: none;">Total number of complaints registered against the cI during
+																the year</th>
+															<th style="border-bottom: none;">Complaints as percentage of total records submitted by the
+																CI</th>
+															<th style="border-bottom: none;">Number of complaints unresolved within TAT by the CI as on
+																reference
+																date</th>
+															<th style="border-bottom: none;">Complaints unresolved within TAT as a percentage of total
+																complaints
+																registered against the CI</th>
+														</tr>
+														<tr>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;"></th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(B)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(A)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(C)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(D)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(E)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(F)</th>
+														</tr>
+														<tr>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;">[C as a % of B]</th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;">[E as a % of C]</th>
+														</tr>
+													</thead>
+													<tbody id="compalint-against2">
+
+														<tr>
+															<td colspan="2" style="border-right: none;text-align: center;">Total</td>
+															<td>5,944,046,058</td>
+															<td>450,056</td>
+															<td></td>
+															<td>37653</td>
+															<td></td>
+														</tr>
+
+													</tbody>
+												</table>
+											</div>
+										</div>
+									</div>
+									<!--------------------------------------------------------->
+									<!-- 2022-23 Tab End-->
+									<!--------------------------------------------------------->
+
+
+									<!--------------------------------------------------------->
+									<!-- 2021-22 Tab -->
+									<!--------------------------------------------------------->
+									<div class="tab-pane tabpanel fade" id="pills-failed" role="tabpanel" aria-labelledby="pills-failed-tab">
+										<!-- Dispute starts here -->
+										<div style="margin-bottom: 48px;">
+											<div class="table-title " style="margin-bottom: 24px;">
+												<b>
+													<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered with CICs during the year ended March 31, 2022</h2>
+												</b>
+
+											</div>
+											<div class="table-responsive compalint-with">
+												<div class="note-section" style="padding: 16px 0;margin-bottom: 24px;">
+													<p style="color: #181818;
+												font-family: 'intro';
+												font-size: 20px;
+												font-style: normal;
+												font-weight: 400;
+												line-height: 150%; /* 30px */">Please Note:</p>
+													<p style="color:#595959;
+													font-family: 'intro';
+												font-size: 16px;
+												font-style: normal;
+												font-weight: 400;
+												line-height: 150%;">Complaints registered with CICs:</p>
+													<div>
+
+														<ol style="font-size:16px;color:black;font-family:intro;">
+															<li style="margin-left: 1.5rem;color: #595959;
+						font-style: normal;
+						font-weight: 400;
+						line-height: 150%;">
+																TAT (Turn Around Time) for resolution of complaints is 30 days as per Credit Information
+																Companies
+																Regulation Act, 2005.
+															</li>
+															<li style="margin-left:1.5rem;color: #595959;
+
+						font-style: normal;
+						font-weight: 400;
+						line-height: 150%;">
+																For complaints pertaining to issues at CIC end:
+																<ul style="margin-left: 1.5rem;list-style: disc;">
+																	<li>
+																		Most of these complaints pertain to Enquiry
+																		section (credit application history of loans & credit cards). These could be
+																		because some Consumers are unaware / do not recollect that such credit applications
+																		will add an
+																		enquiry in their CIR (Credit
+																		Information Report).
+																	</li>
+																	<li>
+																		Various consumer education initiatives are carried out which has enabled to reduce
+																		these types of
+																		complaints in FY 23-24.
+																	</li>
+
+																</ul>
+															</li>
+														</ol>
+													</div>
+												</div>
+												<table border="1">
+													<thead>
+														<tr>
+															<th>Financial Year</th>
+															<th>Total number of complaints received by the Credit Information Company (CIC)</th>
+															<th colspan="2">Complaints pertaining to issues at Credit Institutions (CIs) level</th>
+															<th colspan="2">Complaints pertaining to issues at CIC end</th>
+														</tr>
+														<tr>
+															<th></th>
+															<th style="vertical-align: bottom;">A = B + D</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">Total number of complaints received
+																	</p>
+																	<p class="mb-0">(B)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">number of complaints unresolved with
+																		TAT</p>
+																	<p class="mb-0">(C)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">Total number of complaints received
+																	</p>
+																	<p class="mb-0">(D)</p>
+																</div>
+															</th>
+															<th>
+																<div class="d-flex flex-column" style="gap: 3rem;">
+																	<p style="text-transform: capitalize;" class="mb-0">number of complaints unresolved with
+																		TAT</p>
+																	<p class="mb-0">(E)</p>
+																</div>
+															</th>
+														</tr>
+													</thead>
+													<tbody id="compalint-with">
+														<tr>
+															<td>2021-22</td>
+															<td>3,265,009</td>
+															<td>278,504</td>
+															<td>40,709</td>
+															<td>2,986,505</td>
+															<td>178,424</td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+
+										<!------------------------------------------------->
+										<!-- Second Table -->
+										<!------------------------------------------------->
+										<div>
+											<div class="table-title" style="margin-bottom: 24px;">
+												<h2 style="color: #181818;
+											font-size: 20px;
+											font-family: 'intro';
+											font-style: normal;
+											font-weight: 400;
+											line-height: 130%; /* 26px */
+											text-transform: capitalize;">Complaints registered against the CIs with CICs during the year ended March 31,
+													2022
+												</h2>
+
+											</div>
+
+											<div>
+												<p style="color: #181818;
+												font-family: 'intro';
+												font-size: 20px;
+												font-style: normal;
+												font-weight: 400;
+												line-height: 150%; /* 30px */">Please Note:</p>
+
+												<ol style="font-size:16px;color:black;font-family:intro;">
+													<p style="font-size: 16px;font-weight: 600;margin-top: 16px;color: #595959;
+						font-family: 'intro';
+						font-size: 16px;
+						font-style: normal;
+						font-weight: 400;
+						line-height: 150%;">Number of records submitted by the CI during the year (B):
+														<li style="margin-left:1.5rem;color: #595959;
+
+		font-style: normal;
+						font-weight: 400;
+						line-height: 150%;">
+
+															Certain CIs who had submitted data in the previous years may not have data submitted in
+															the
+															subsequent years either due to
+															merger, amalgamation, or termination of Certificate of Registration (COR) by the Reserve
+															Bank of
+															India (RBI).
+														</li>
+														<li style="margin-left:1.5rem;color: #595959;
+
+
+						font-style: normal;
+						font-weight: 400;
+						line-height: 150%;">
+
+															The data contains the total number of records ingested into respective repository
+															maintained by TU
+															CIBIL for the reporting cycle
+															month.
+														</li>
+												</ol>
+											</div>
+
+											<div class="d-flex sort-btn flex-wrap" style="gap: 1rem;margin-bottom: 24px;" id="2021-22">
+												<button class="complaint-cta active complaint-againt-2021-22" value="All" onclick="sortComplaint(this,'compalint-against3','2021-22')">All</button>
+												<button class="complaint-cta" value="Total number of complaints registered against the CI during the year" onclick="sortComplaint(this,'compalint-against3','2021-22')">Top 10 CIs based on total number of
+													complaints received</button>
+												<button class="complaint-cta" value="Complaints as percentage of total records submitted by the CI" onclick="sortComplaint(this,'compalint-against3','2021-22')">Top 10 CIs based on complaints
+													received as a percentage of total records submitted by the CI</button>
+												<button class="complaint-cta" value="Complaints unresolved within TAT as a percentage of total complaints registered against the CI" onclick="sortComplaint(this,'compalint-against3','2021-22')">Top 10 CIs based on unresolved
+													complaints within TAT as a percentage of total complaints registered against the CI</button>
+											</div>
+
+											<div class="table-responsive compalint-against" style="border: 1px solid #2C2C2C;;">
+												<table border="1">
+													<thead>
+														<tr>
+															<th style="border-bottom: none;">SI. No.</th>
+															<th style="border-bottom: none;">Name of the CI</th>
+															<th style="border-bottom: none;">Number of records submitted by the CI during the year </th>
+															<th style="border-bottom: none;">Total number of complaints registered against the CI during
+																the year</th>
+															<th style="border-bottom: none;">Complaints as percentage of total records submitted by the
+																CI</th>
+															<th style="border-bottom: none;">Number of complaints unresolved within TAT by the CI as on
+																reference
+																date</th>
+															<th style="border-bottom: none;">Complaints unresolved within TAT as a percentage of total
+																complaints
+																registered against the CI</th>
+														</tr>
+														<tr>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;"></th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(A)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(B)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(C)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(D)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(E)</th>
+															<th style="padding-bottom: 14px;border-top: none;border-bottom: none;">(F)</th>
+														</tr>
+														<tr>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;">[C as a % of B]</th>
+															<th style="border-top: none;padding-top: 0;"></th>
+															<th style="border-top: none;padding-top: 0;">[E as a % of C]</th>
+														</tr>
+													</thead>
+													<tbody id="compalint-against3">
+														<tr>
+															<td colspan="2" style="border-right: none;text-align: center;">Total</td>
+															<td id="total-records">4,990,174,817</td>
+															<td id="total-complaints">278,504</td>
+															<td></td>
+															<td id="total-unresolved">40,709</td>
+															<td></td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+									</div>
+
+									<!--------------------------------------------------------->
+									<!-- 2021-22 Tab End-->
+									<!--------------------------------------------------------->
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+
+		</div>
+
+
+
+
+		<!-- script Files -->
+
+
+		<script src="../documents/finacial_year_data.js"></script>
+
+		<script>
+
+			var currentYearSelected;  //track the current tab
+			let sumOfRecords = 0;
+			let sumOfComplaints = 0;
+			let sumOfUnresolved = 0;
+
+
+			// change the button color and sort the table
+			function sortComplaint(element, tableName, year) {
+				clearAllActive();
+				element.classList.add('active');
+				sortDataBasedOn(element.value, tableName, year);
+			}
+
+
+			// set the table data to the respected year or sorted manner and active the first button
+			function setTableData(year, tableName) {
+				clearAllActive();
+				document.getElementById(year).children[0].classList.add('active');    //set first child active
+				this.currentYearSelected = year;
+				let tableInfo = complaintAgaintJSON[year];
+				let tableBody = document.getElementById(tableName);
+				let firstRow = tableBody.rows[0];
+
+
+				tableBody.innerHTML = '';
+				tableBody.appendChild(firstRow);
+				if (year === "2023-24") {
+
+					firstRow.children[1].innerHTML = "6,499,820,432";
+					firstRow.children[2].innerHTML = "613,368";
+					firstRow.children[4].innerHTML = "43,171";
+
+
+				} else if (year === "2022-23") {
+					firstRow.children[1].innerHTML = "5,944,046,058";
+					firstRow.children[2].innerHTML = "450,0560";
+					firstRow.children[4].innerHTML = "37653";
+
+
+				} else if (year === "2021-22") {
+					firstRow.children[1].innerHTML = "4,990,174,817";
+					firstRow.children[2].innerHTML = "278,504";
+					firstRow.children[4].innerHTML = "40,709";
+
+
+				} else if (year === "2024-25") {
+					firstRow.children[1].innerHTML = "8,802,422,955";
+					firstRow.children[2].innerHTML = "1,714,596";
+					firstRow.children[4].innerHTML = "14,396";
+
+
+				}
+
+				tableInfo.forEach((complaint, i) => {
+					//	if (i > 0) {
+					//let tableRow = document.createElement('tr');
+					//createRowData(complaint, tableRow, i);
+					//tableBody.appendChild(tableRow);
+					//}
+					let tableRow = document.createElement('tr');
+					createRowData(complaint, tableRow, i);
+					tableBody.appendChild(tableRow);
+				})
+			}
+
+			// create table data,insert table data and append all table data to table Row
+			function createRowData(complaint, tableRow, index) {
+				let tableData1 = document.createElement('td');
+				tableData1.innerText = index + 1;
+				let tableData2 = document.createElement('td');
+				tableData2.innerText = complaint["Name of the CI"] !== undefined ? complaint["Name of the CI"] : " ";
+				let tableData3 = document.createElement('td');
+				tableData3.innerText = complaint["Number of records submitted by the CI during the year"] !== undefined ? Math.round(complaint["Number of records submitted by the CI during the year"]) : " ";
+				let tableData4 = document.createElement('td');
+				tableData4.innerText = complaint["Total number of complaints registered against the CI during the year"] !== undefined ? complaint["Total number of complaints registered against the CI during the year"] : " ";
+				let tableData5 = document.createElement('td');
+				// format the data
+				if (complaint["Complaints as percentage of total records submitted by the CI"] !== undefined) {
+					let percentage = complaint["Complaints as percentage of total records submitted by the CI"] * 100;
+					percentage = percentage.toFixed(3);
+					tableData5.innerText = percentage + "%";
+				}
+				else {
+					tableData5.innerText = " ";
+				}
+				let tableData6 = document.createElement('td');
+				tableData6.innerText = complaint["Number of complaints unresolved withing TAT by the CI as on reference date"] !== undefined ? complaint["Number of complaints unresolved withing TAT by the CI as on reference date"] : " ";
+				let tableData7 = document.createElement('td');
+				// formate the data
+				if (complaint["Complaints unresolved within TAT as a percentage of total complaints registered against the CI"] !== undefined) {
+					let percentage = complaint["Complaints unresolved within TAT as a percentage of total complaints registered against the CI"] * 100;
+					if (Number.isInteger(percentage)) {
+						// If the percentage is a whole number, display it without decimal places
+						tableData7.innerText = percentage + "%";
+					} else {
+						// If the percentage has a decimal part, display it with 2 decimal places
+						tableData7.innerText = percentage.toFixed(3) + "%";
+					}
+
+				}
+				else {
+					tableData7.innerText = " ";
+				}
+				sumOfRecords = sumOfRecords + parseInt(tableData3.innerHTML);
+				sumOfComplaints = sumOfComplaints + parseInt(tableData4.innerHTML);
+				sumOfUnresolved = sumOfUnresolved + parseInt(tableData6.innerHTML);
+				tableRow.appendChild(tableData1);
+				tableRow.appendChild(tableData2);
+				tableRow.appendChild(tableData3);
+				tableRow.appendChild(tableData4);
+				tableRow.appendChild(tableData5);
+				tableRow.appendChild(tableData6);
+				tableRow.appendChild(tableData7);
+			}
+
+
+			// clear all the active class in the button
+			function clearAllActive() {
+				document.querySelectorAll(".complaint-cta").forEach((btn) => {
+					btn.classList.remove('active')
+				})
+			}
+
+
+
+			// sort the table based on the selected button
+			function sortDataBasedOn(sortString, tableName, year) {
+				sumOfRecords = 0;
+				sumOfComplaints = 0;
+				sumOfUnresolved = 0;
+				console.log(sortString);
+				if (sortString === 'All') {
+					setTableData(year, tableName);
+					return
+				}
+				let tableInfo = complaintAgaintJSON[year];
+				let stringSortValue = sortString.toString();
+				const copiedData = tableInfo.slice();
+				// let copiedData = JSON.parse(JSON.stringify(tableInfo))
+
+				console.log(copiedData[0][sortString]);
+
+				copiedData.sort((a, b) => {
+					if (!b[sortString]) {
+						b[sortString] = 0;
+					}
+					if (!a[sortString]) {
+						a[sortString] = 0;
+					}
+					return b[sortString] - a[sortString];
+				});
+
+				console.log(copiedData)
+
+				const top10 = copiedData.slice(0, 10);
+
+				let tableBody = document.getElementById(tableName);
+				let firstRow = tableBody.rows[0];
+
+				tableBody.innerHTML = '';
+				tableBody.appendChild(firstRow);
+
+				top10.forEach((complaint, i) => {
+					let tableRow = document.createElement('tr');
+					createRowData(complaint, tableRow, i);
+
+					tableBody.appendChild(tableRow);
+
+				})
+				firstRow.children[1].innerHTML = sumOfRecords;
+				firstRow.children[2].innerHTML = sumOfComplaints;
+				firstRow.children[4].innerHTML = sumOfUnresolved;
+				sumOfRecords = 0;
+				sumOfComplaints = 0;
+				sumOfUnresolved = 0;
+			}
+
+			//sort the last table for the FY 2024-25
+			function top_10_CI_basedOn_outside(element, tableName) {
+				clearAllActive();
+				element.classList.add('active');
+				let tableBody = document.getElementById(tableName);
+				let firstRow = tableBody.rows[0];
+
+				tableBody.innerHTML = '';
+				tableBody.appendChild(firstRow);
+
+				top10Outside.forEach((complaint, i) => {
+					let tableRow = document.createElement('tr');
+					createRowData(complaint, tableRow, i);
+
+					tableBody.appendChild(tableRow);
+
+				})
+				firstRow.children[1].innerHTML = '109, 871';
+				firstRow.children[2].innerHTML = 27;
+				firstRow.children[4].innerHTML = 27;
+				sumOfRecords = 0;
+				sumOfComplaints = 0;
+				sumOfUnresolved = 0;
+			}
+
+			// change the href to download the respected finacial year pdf
+			function downloadPDF(btn) {
+
+				let pdfFile = "https://www.cibil.com/content/dam/cibil/consumer/regulatory/" + currentYearSelected + ".pdf";
+				btn.setAttribute('href', pdfFile);
+			}
+		</script>
+	</body>
+
+</html>

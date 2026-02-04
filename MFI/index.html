@@ -1,0 +1,2015 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title></title>
+        <link rel="stylesheet" href="https://www.cibil.com/etc.clientlibs/transunion/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.css" type="text/css">
+        <link rel="stylesheet" href="https://www.cibil.com/etc.clientlibs/transunion/clientlibs/clientlib-site.lc-fb59ca1c64f455537eaffda0a9a476b5-lc.min.css" type="text/css">
+        <style>
+            .contactQuestions {
+                font-size: 16px;
+                min-height: 300px;
+                margin-bottom: 50px
+            }
+
+            .levelHolder {
+                border: 1px solid #eee;
+                padding: 15px 15px 5px;
+                margin-bottom: 25px;
+                border-radius: 5px;
+                background: #fff;
+                box-shadow: -2px 0 0 rgba(0, 0, 0, .15)
+            }
+
+            .levelHolder p {
+                margin-bottom: 20px;
+                margin-right: 65px;
+                font-size: 14px;
+                font-weight: 600
+            }
+
+            .bot-tabs {
+                width: 100%;
+                display: block
+            }
+
+            .contactQuestions .nav:after {
+                clear: both;
+                display: table;
+                content: "";
+            }
+
+            .bot-tabs li {
+                float: left;
+                margin: 0 15px 10px 0 !important
+            }
+
+            .bot-tabs li>a,
+            .bot-tabs li>a:hover {
+                text-decoration: none;
+                color: #fff;
+                border: 1px solid #ccc;
+                background: #00A6CA;
+                padding: 6px 15px;
+                border-radius: 50rem;
+                outline: none;
+                font-size: 15px
+            }
+
+            .bot-tabs li.active>a,
+            .bot-tabs li.active>a:hover,
+            .bot-tabs li.active>a:focus {
+                color: #333;
+                border: 1px solid #FCD800;
+                background: #FCD800;
+                color: #000;
+                outline: none;
+                pointer-events: auto
+            }
+
+            .bot-tabs li.disabled>a {
+                pointer-events: none;
+                background: #f6f6f6;
+                color: #333;
+                border: 1px solid #eaeaea
+            }
+
+            .resetBtn {
+                border: 0;
+                background: #eee;
+                float: right;
+                padding: 0 5px;
+                font-size: 12px;
+                font-weight: 700
+            }
+
+            .contactAside li>a {
+                text-decoration: none;
+                color: #333
+            }
+
+            .contactAside .gray li>a {
+                color: #fff
+            }
+
+            .contactAside li>a:hover {
+                color: #00A6CA
+            }
+
+            .contactAside .gray li>a:hover {
+                color: #FCD800
+            }
+
+            .tab-pane {
+                transition-delay: .75s
+            }
+
+            .lastStepContent {
+                padding: 20px;
+                border: 1px solid #00A6CA;
+                border-radius: 4px
+            }
+
+            .lastStepContent p {
+                line-height: 1.5;
+                margin-bottom: 20px
+            }
+
+            .lastStepContent ul,
+            .lastStepContent ol {
+                margin: 0;
+                padding: 0
+            }
+
+            .lastStepContent ul>li {
+                line-height: 1.5;
+                padding-left: 20px;
+                margin-bottom: 20px;
+                position: relative
+            }
+
+            .lastStepContent ul>li:before {
+                content: "\2022";
+                width: auto;
+                font-size: 22px;
+                color: #00A6CA;
+                line-height: 1;
+                display: block;
+                position: absolute;
+                top: 0;
+                left: 0
+            }
+
+            .lastStepContent ol>li {
+                line-height: 1.5;
+                margin-bottom: 15px;
+                margin-left: 20px
+            }
+
+            .lastStepContent ol>li {
+                list-style-type: decimal
+            }
+
+            .lastStepContent .stepFlow {
+                background: #00A6CA;
+                color: #fff;
+                margin: -20px -20px 20px;
+                padding: 15px 20px 10px
+            }
+
+            .lastStepContent .stepFlow strong {
+                font-size: 12px;
+                display: block;
+                color: #333;
+                line-height: 1
+            }
+
+            .breadcrum>span:not(:first-child):before {
+                content: '\276F';
+                padding: 0 7px;
+                color: #FCD800
+            }
+
+            .contentBox_n {
+                border-width: 3px;
+                background-color: rgba(0, 0, 0, 0.04);
+                border: 2px solid #00A6CA;
+                padding: 25px 20px;
+                margin-bottom: 60px
+            }
+
+            .contentBox_n.gray {
+                border: none;
+                background-color: #494949;
+                color: #fff
+            }
+
+            .snh_txt {
+                border-top: 1px solid #ddd;
+                padding-top: 15px;
+                margin-top: 20px
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="contactQuestions">
+            <div class="qLevel_1 tab-pane">
+                <div class="levelHolder level_1Q">
+                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                        <p>Please select from any of the following options:</p>
+                    </div>
+                    <ul class="nav nav-pills bot-tabs">
+                        <li><a href="#consumer" role="button">Consumer</a></li>
+                        <li><a href="#commercial" role="button">Commercial</a></li>
+                        <li><a href="#mfi" role="button">MFI</a></li>
+                    </ul>
+                </div>
+
+                <div class="tab-content">
+                    <div role="tabpanel" class="tab-pane second-lvl" id="consumer">
+                        <div class="levelHolder level_2Q">
+                            <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                <p>Great! Please help us to understand more about your query by selecting one of the below
+                                    options:</p>
+                            </div>
+                            <ul class="nav nav-pills bot-tabs">
+                                <li><a href="#consumer_A" role="button">Dispute</a></li>
+                                <li><a href="#consumer_B" role="button">MyCIBIL related</a></li>
+                                <li><a href="#consumer_C" role="button">General Information</a></li>
+                                <li><a href="#consumer_D" role="button">Score related</a></li>
+                            </ul>
+                        </div>
+                        <div class="tab-content">
+                            <div role="tabpanel" class="tab-pane third-lvl" id="consumer_A">
+                                <div class="levelHolder level_3Q">
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#consumer_A1" role="button">Status of Dispute</a></li>
+                                        <li><a href="#consumer_A2" role="button">How to raise Dispute</a></li>
+                                        <li><a href="#consumer_A3" role="button">Dispute - Account Section</a></li>
+                                        <li><a href="#consumer_A4" role="button">Dispute - Enquiry Section</a></li>
+                                        <li><a href="#consumer_A5" role="button">Dispute - Personal Section</a></li>
+                                        <li><a href="#consumer_A6" role="button">Dispute - Contact Section</a></li>
+                                        <li><a href="#consumer_A7" role="button">Dispute - Employment Section</a></li>
+                                    </ul>
+                                </div>
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_A1">
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Dispute</span><span class="level_3A">Status of
+                                                        Dispute</span></div>
+                                            </div>
+                                            <ul>
+                                                <li>Please <a href="https://www.cibil.com/choose-subscription" target="_blank">click here</a> to login to your 'MyCIBIL' portal to view
+                                                    the latest status of your disputes.</li>
+                                                <li>If you do not have access to 'MyCIBIL portal, please <a href="https://myscore.cibil.com/CreditView/enrollShort_new.page?enterprise=CIBIL&offer=FACRA" target="_blank">click here</a> to avail your Free Annual Credit Report
+                                                    and get access.</li>
+                                                <li>The turnaround time for dispute resolution is approximately 30 days, subject
+                                                    to the time taken by the credit institution from the date of dispute
+                                                    initiation. We are not authorized to delete or modify any records reflecting
+                                                    in the Credit Information Report without written confirmation from the
+                                                    respective credit institution(s).</li>
+                                                <li>The dispute will be taken up with the concerned Bank or Credit Institution
+                                                    based on the type of dispute. Please be assured that we have written to the
+                                                    relevant Credit Institution(s), to help confirm the accuracy of the
+                                                    information in your report.<br></li>
+                                                <li><strong>Please note</strong>, the disputed field(s) under relevant
+                                                    section(s) in your CIBIL Report will be marked as 'Under Dispute' until your
+                                                    dispute(s) is (are) resolved.</li>
+                                                <li>You will regularly receive updated status of your disputes from email id
+                                                    noreply-cibil@support.transunion.com on your registered email id. We request you to kindly
+                                                    check your emails for the updated status of your dispute.</li>
+                                                <li>If the concerned Bank/Credit Institution agrees to the changes which you
+                                                    have raised, an email communication intimating the same shall be sent to you
+                                                    and corrections would be made in your report.</li>
+                                                <li>A complimentary report will be sent on your registered email Id within 5
+                                                    working days wherein 'Under Dispute' flag will be removed from the disputed
+                                                    field.</li>
+                                                <li>For more information on dispute resolution please click on video link <a href="https://youtu.be/qHU-uKKaRjs" target="_blank">https://youtu.be/qHU-uKKaRjs</a></li>
+                                                <li>If you wish to raise a another/additional dispute please refer to the
+                                                    information under section "How to Raise a Dispute"</li>
+                                                <li>If you need further assistance with regards to dispute status, we request
+                                                    you to chat with us for more information.</li>
+                                            </ul>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd1f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+                                        </div>
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_A2">
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Dispute</span><span class="level_3A">How to raise
+                                                        Dispute</span></div>
+                                            </div>
+                                            <ul>
+                                                <li>If you find any information to be incomplete or inaccurate in your Credit
+                                                    Information Report, we can help you resolve the same. To initiate a dispute,
+                                                    submit the duly completed 'Dispute Form' available on <a href="https://www.cibil.com/consumer-dispute-resolution" target="_blank">https://www.cibil.com/consumer-dispute-resolution</a>.
+                                                </li>
+                                                <li>Further you can also raise dispute by logging to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                <li>Kindly, follow the below mentioned steps to initiate dispute/s.
+                                                    <ol>
+                                                        <li>Login to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                        <li>Go to Credit Reports Section, navigate to dispute Center & Click on
+                                                            dispute an item</li>
+                                                        <li>Select the relevant section you want to dispute</li>
+                                                        <li>If disputing Ownership/ Dispute – Select the dispute type</li>
+                                                        <li>If disputing Data Inaccuracies - Enter value for disputed field</li>
+                                                        <li>Click on submit – you will receive dispute summary along with field
+                                                            name, details of dispute, status of dispute along with dispute Id as
+                                                            an email confirmation.</li>
+                                                    </ol>
+                                                </li>
+                                                <li>You can dispute multiple fields and information on your report in a single
+                                                    dispute by navigating each section of the report (i.e. Personal, Contact,
+                                                    Employment, Account Details and Enquiry).</li>
+                                                <li>Also you can refer to dispute resolution process video which will address
+                                                    all your query & concern by clicking <a href="https://youtu.be/qHU-uKKaRjs" target="_blank">here</a></li>
+                                                <li>Once dispute is raised you can also track the status of your dispute, please
+                                                    refer to information available under section "Status of Dispute"</li>
+                                            </ul>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd2f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+                                        </div>
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_A3">
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Dispute</span><span class="level_3A">Dispute - Account
+                                                        Section</span></div>
+                                            </div>
+                                            <ul>
+                                                <li>You can now initiate a dispute online with CIBIL for inaccuracies, account
+                                                    ownership and duplication of information that reflect in your Credit Report.
+                                                </li>
+                                                <li>Please note, you can dispute multiple fields and information on your report
+                                                    in a single dispute by navigating each section of the report.</li>
+                                                <li>You can raise account related dispute, by submitting the duly completed
+                                                    'Dispute Form' available on <a href="https://www.cibil.com/consumer-dispute-resolution" target="_blank">https://www.cibil.com/consumer-dispute-resolution</a>.
+                                                </li>
+                                                <li>Further you can also raise dispute by logging to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                <li>Kindly, follow the below mentioned steps to initiate dispute/s.
+                                                    <ol>
+                                                        <li>Login to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                        <li>Go to Credit Reports Section, navigate to dispute Center & Click on
+                                                            dispute an item</li>
+                                                        <li>Select the Account section</li>
+                                                    </ol>
+                                                </li>
+                                                <li>Also you can refer to dispute resolution process video which will address
+                                                    all your query & concern by clicking <a href="https://youtu.be/qHU-uKKaRjs" target="_blank"> here</a></li>
+                                                <li>Once dispute is raised you can also track the status of your dispute, please
+                                                    refer to information available under section "Status of Dispute"</li>
+                                                <li>The turnaround time for dispute resolution is approximately 30 days, subject
+                                                    to the time taken by the credit institution from the date of dispute
+                                                    initiation. We are not authorized to delete or modify any records reflecting
+                                                    in the Credit Information Report without written confirmation from the
+                                                    respective credit institution(s).</li>
+                                            </ul>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd3f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+                                        </div>
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_A4">
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Dispute</span><span class="level_3A">Dispute - Enquiry
+                                                        Section</span></div>
+                                            </div>
+                                            <ul>
+                                                <li>Enquiry is created on your CIBIL Report every time a Credit Institution
+                                                    requests TransUnion CIBIL for your Credit Report. The enquiries reflecting
+                                                    in your CIBIL Report are not credit facilities availed by you.</li>
+                                                <li>To further understand enquiries and how they impact your CIBIL score you can
+                                                    refer to consumer awareness videos by clicking on <a href="https://www.cibil.com/faq/consumer-awareness" target="_blank">https://www.cibil.com/faq/consumer-awareness</a></li>
+                                                <li>You can now initiate a dispute online with CIBIL for inaccuracies, enquiries
+                                                    and duplication of enquiry that reflect in your Credit Report.</li>
+                                                <li>Please note, you can dispute multiple fields and information on your report
+                                                    in a single dispute by navigating each section of the report.</li>
+                                                <li>You can raise enquiry related dispute, by submitting the duly completed
+                                                    'Dispute Form' available on <a href="https://www.cibil.com/consumer-dispute-resolution" target="_blank">https://www.cibil.com/consumer-dispute-resolution</a>.
+                                                </li>
+                                                <li>Further you can also raise dispute by logging to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                <li>Kindly, follow the below mentioned steps to initiate dispute/s.
+                                                    <ol>
+                                                        <li>Login to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                        <li>Go to Credit Reports Section, navigate to dispute Center & Click on
+                                                            dispute an item</li>
+                                                        <li>Select the Enquiry section</li>
+                                                    </ol>
+                                                </li>
+                                                <li>Also you can refer to dispute resolution process video which will address
+                                                    all your query & concern by clicking <a href="https://youtu.be/qHU-uKKaRjs" target="_blank">here</a></li>
+                                                <li>Once dispute is raised you can also track the status of your dispute, please
+                                                    refer to information available under section "Status of Dispute"</li>
+                                                <li>The turnaround time for dispute resolution is approximately 30 days, subject
+                                                    to the time taken by the credit institution from the date of dispute
+                                                    initiation. We are not authorized to delete or modify any records reflecting
+                                                    in the Credit Information Report without written confirmation from the
+                                                    respective credit institution(s).</li>
+                                            </ul>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd4f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+                                        </div>
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_A5">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Dispute</span><span class="level_3A">Dispute - Personal
+                                                        Section</span></div>
+                                            </div>
+                                            <ul>
+                                                <li>You can now initiate a dispute online with CIBIL for inaccuracies, Personal
+                                                    information that reflect in your Credit Report.</li>
+                                                <li>Please note, you can dispute multiple fields, personal information on your
+                                                    report in a single dispute by navigating each section of the report.</li>
+                                                <li>You can raise personal information related dispute, by submitting the duly
+                                                    completed 'Dispute Form' available on <a href="https://www.cibil.com/consumer-dispute-resolution" target="_blank">https://www.cibil.com/consumer-dispute-resolution</a>.
+                                                </li>
+                                                <li>Further you can also raise dispute by logging to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                <li>Kindly, follow the below mentioned steps to initiate dispute/s.
+                                                    <ol>
+                                                        <li>Login to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                        <li>Go to Credit Reports Section, navigate to dispute Center & Click on
+                                                            dispute an item</li>
+                                                        <li>Select the personal information section</li>
+                                                    </ol>
+                                                </li>
+                                                <li>Also you can refer to dispute resolution process video which will address
+                                                    all your query & concern by clicking <a href="https://youtu.be/qHU-uKKaRjs" target="_blank">here</a></li>
+                                                <li>Once dispute is raised you can also track the status of your dispute, please
+                                                    refer to information available under section "Status of Dispute"</li>
+                                                <li>The turnaround time for dispute resolution is approximately 30 days, subject
+                                                    to the time taken by the credit institutionfrom the date of dispute
+                                                    initiation. We are not authorized to delete or modify any records reflecting
+                                                    in the Credit Information Report without written confirmation from the
+                                                    respective credit institution(s).</li>
+                                            </ul>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd5f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+                                        </div>
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_A6">
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Dispute</span><span class="level_3A">Dispute - Contact
+                                                        Section</span></div>
+                                            </div>
+                                            <ul>
+                                                <li>You can now initiate a dispute online with CIBIL for inaccuracies, contact
+                                                    information that reflect in your Credit Report.</li>
+                                                <li>Please note, you can dispute multiple fields, contact information on your
+                                                    report in a single dispute by navigating each section of the report.</li>
+                                                <li>You can raise personal information related dispute, by submitting the duly
+                                                    completed 'Dispute Form' available on <a href="https://www.cibil.com/consumer-dispute-resolution" target="_blank"> https://www.cibil.com/consumer-dispute-resolution</a>.
+                                                </li>
+                                                <li>Further you can also raise dispute by logging to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                <li>Kindly, follow the below mentioned steps to initiate dispute/s.
+                                                    <ol>
+                                                        <li>Login to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                        <li>Go to Credit Reports Section, navigate to dispute Center & Click on
+                                                            dispute an item</li>
+                                                        <li>Select the personal information section</li>
+                                                    </ol>
+                                                </li>
+                                                <li>Also you can refer to dispute resolution process video which will address
+                                                    all your query & concern by clicking <a href="https://youtu.be/qHU-uKKaRjs" target="_blank">here</a></li>
+                                                <li>Once dispute is raised you can also track the status of your dispute, please
+                                                    refer to information available under section "Status of Dispute"</li>
+                                                <li>The turnaround time for dispute resolution is approximately 30 days, subject
+                                                    to the time taken by the credit institution from the date of dispute
+                                                    initiation. We are not authorized to delete or modify any records reflecting
+                                                    in the Credit Information Report without written confirmation from the
+                                                    respective credit institution(s).</li>
+                                            </ul>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd6f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+                                        </div>
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_A7">
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Dispute</span><span class="level_3A">Dispute -
+                                                        Employment Section</span></div>
+                                            </div>
+                                            <ul>
+                                                <li>You can now initiate a dispute online with CIBIL for inaccuracies,
+                                                    employment information that reflect in your Credit Report.</li>
+                                                <li>Please note, you can dispute multiple fields, employment information on your
+                                                    report in a single dispute by navigating each section of the report.</li>
+                                                <li>You can raise personal information related dispute, by submitting the duly
+                                                    completed 'Dispute Form' available on <a href="https://www.cibil.com/consumer-dispute-resolution" target="_blank">https://www.cibil.com/consumer-dispute-resolution</a>.
+                                                </li>
+                                                <li>Further you can also raise dispute by logging to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                <li>Kindly, follow the below mentioned steps to initiate dispute/s.
+                                                    <ol>
+                                                        <li>Login to <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">myCIBIL</a></li>
+                                                        <li>Go to Credit Reports Section, navigate to dispute Center & Click on
+                                                            dispute an item</li>
+                                                        <li>Select the personal information section</li>
+                                                    </ol>
+                                                </li>
+                                                <li>Also you can refer to dispute resolution process video which will address
+                                                    all your query & concern by clicking <a href="https://youtu.be/qHU-uKKaRjs" target="_blank">here</a></li>
+                                                <li>Once dispute is raised you can also track the status of your dispute, please
+                                                    refer to information available under section "Status of Dispute"</li>
+                                                <li>The turnaround time for dispute resolution is approximately 30 days, subject
+                                                    to the time taken by the credit institution from the date of dispute
+                                                    initiation. We are not authorized to delete or modify any records reflecting
+                                                    in the Credit Information Report without written confirmation from the
+                                                    respective credit institution(s).</li>
+                                            </ul>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd7f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div role="tabpanel" class="tab-pane third-lvl" id="consumer_B">
+                                <div class="levelHolder level_3Q">
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#consumer_B1" role="button">User Name & Password Assistance</a></li>
+                                        <li><a href="#consumer_B2" role="button">System Error - Unable to Login</a></li>
+                                        <li><a href="#consumer_B3" role="button">Features of MyCIBIL Portal</a></li>
+                                        <li><a href="#consumer_B4" role="button">Unable to print/ download report</a></li>
+                                        <li><a href="#consumer_B5" role="button">Unable to refresh Report</a></li>
+                                        <li><a href="#consumer_B6" role="button">Unable to renew subcription</a></li>
+                                    </ul>
+                                </div>
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_B1">
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">MyCIBIL related</span><span class="level_3A">User Name
+                                                        & Password Assistance</span></div>
+                                            </div>
+                                            <p><strong>Forgot Password</strong></p>
+                                            <p>If you have lost the password to your myCIBIL portal, getting a new one is easy.
+                                                To access your report, please follow the steps below:</p>
+                                            <ol>
+                                                <li>Log on to <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL" target="_blank">https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL</a>
+                                                </li>
+                                                <li>Please enter your 'user name' and then click on 'Continue'</li>
+                                                <li>You will receive an e-mail from noreply-cibil@support.transunion.com on your registered e-mail
+                                                    id with the subject line – 'Your password has been reset'</li>
+                                                <li>Enter the temporary password and set a new password. 'Confirm' your new
+                                                    password entered and click on 'Change Password'</li>
+                                                <li>Click on 'Continue' to proceed further.</li>
+                                            </ol>
+                                            <p>If you are facing any other login/system related issue and need further
+                                                assistance, we request you to chat with us for more information.</p>
+
+                                            <p><strong>User Name Assistance</strong></p>
+                                            <p>If you have lost the username to your myCIBIL portal, to access your report,
+                                                please follow the steps below:</p>
+                                            <ol>
+                                                <li>Log on to <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL" target="_blank">https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL</a>
+                                                </li>
+                                                <li>Please enter your mobile number, email address and date of birth as
+                                                    mentioned while applying for CIBIL report then click on 'Continue'</li>
+                                                <li>You will receive an e-mail from noreply-cibil@support.transunion.com on your registered e-mail
+                                                    id and follow the instructions as communicated in the email</li>
+                                            </ol>
+                                            <p>If you are facing any other login/system related issue and need further
+                                                assistance, we request you to chat with us for more information.</p>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_B2">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">MyCIBIL related</span><span class="level_3A">System
+                                                        Error - Unable to Login</span></div>
+                                            </div>
+
+                                            <p>We understand that you are unable to login to your mycibil account and facing "We
+                                                are unable to obtain credit info" we request you to use the latest version of
+                                                browsers like IE (Internet Explorer) version 9 and above, Mozilla Firefox 35 and
+                                                above, Google Chrome 40 and above.</p>
+                                            <p>Also, we recommend to clear cache, cookies and to try again.</p>
+                                            <p>If you getting an error "Account already exist" it is because you have applied
+                                                for a product from CIBIL earlier, we would have created a myCIBIL account. To
+                                                access your account please follow the forgot password - <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL" target="_blank">click here</a></p>
+                                            <p>If you are unable to complete to complete your identity verification, please contact our Customer Support Helpline at 022-61404300 between 10 AM and 6 PM (Monday to Saturday).</p>
+                                            <p>To ensure a smooth verification process, we suggest you keep your credit card and
+                                                loan account details handy.</p>
+                                            <p>If the payment was successful and the amount is deducted from your account
+                                                however you are unable to login, we suggest you follow the above mentioned steps
+                                            </p>
+                                            <p>If you are facing any other login/system related issue and need further
+                                                assistance, we request you to chat with us for more information.</p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cmc1f4" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_B3">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">MyCIBIL related</span><span class="level_3A">Features
+                                                        of MyCIBIL Portal</span></div>
+                                            </div>
+
+                                            <p><strong>Score Simulator</strong></p>
+                                            <p>The Score Simulator is a tool that allows you to simulate different credit
+                                                behaviours on your existing CIBIL Report, and generates simulated CIBIL Score.
+                                                This feature is designed to help you understand how various credit behaviours
+                                                can affect your existing CIBIL Score thus empowering you to take informed
+                                                decisions.</p>
+                                            <p>Score Simulator allows you to choose from various simulations – such as</p>
+                                            <ul>
+                                                <li>Opening/ closing or new loan accounts</li>
+                                                <li>Paying off outstanding amounts on Credit Cards</li>
+                                                <li>Adding Late Payments to your active loan accounts</li>
+                                                <li>On choosing a particular simulation, you will be asked for some additional
+                                                    details needed for the simulation for e.g. if you choose to add a new credit
+                                                    card, you will be asked for a 'Credit Limit'. On entering the additional
+                                                    details you will be able to check your simulated CIBIL Score.</li>
+                                            </ul>
+
+                                            <p><strong>Alert</strong></p>
+                                            <p>Your CIBIL Score and Report may change whenever a credit institution accesses
+                                                your report or submits new and/or updated data on the credit facilities you have
+                                                availed. The new Alerts feature monitors your CIBIL Score and Report and sends
+                                                you real-time email notifications that your CIBIL Score and Report has undergone
+                                                a change.</p>
+                                            <p>You will get an email alert if there is any change that can impact/influence your
+                                                CIBIL Score and Report, such as:</p>
+                                            <ul>
+                                                <li>New Enquiry added</li>
+                                                <li>New Account added</li>
+                                                <li>Change in Utilization</li>
+                                                <li>Delinquency Change</li>
+                                                <li>New Address added</li>
+                                                <li>New Phone Number added</li>
+                                                <li>Change in CIBIL Score</li>
+                                            </ul>
+
+                                            <p>This feature is designed to deliver real time CIBIL Score and Report Alerts,
+                                                straight into your mailbox.</p>
+
+                                            <p><strong>Credit Summary</strong></p>
+                                            <p>The credit summary feature is designed to provide a quick summary of the most
+                                                important aspects of your CIBIL Report.</p>
+
+                                            <p><strong>Score Analysis</strong></p>
+                                            <p>Your new CIBIL Score comes with Score Analysis. Score Analysis provides an
+                                                explanation of for specific factors impacting your CIBIL Score that can
+                                                potentially be improved. As the algorithm used to calculate the new CIBIL Score
+                                                takes more factors into account to calculate the score, the Score Analysis
+                                                provided with the new CIBIL Score will include explanations on more factors to
+                                                help you understand the score better.</p>
+
+                                            <p><strong>Personalized Loan Offers section</strong></p>
+                                            <p>Personalized Loan Offers section on your dashboard provides loan offers from
+                                                lenders basis your credit eligibility. One of the factors used to calculate your
+                                                credit eligibility is your CIBIL Score. The criteria for the loan offers
+                                                available in this section have been revised to incorporate the new score
+                                                cut-offs provided by participating members based on the new CIBIL Score.</p>
+
+                                            <p>If you need to know more about the features available under MyCIBIL kindly watch
+                                                the video <a href="https://youtu.be/qHU-uKKaRjs" target="_blank">this</a></p>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_B4">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">MyCIBIL related</span><span class="level_3A">Unable to
+                                                        print/ download report</span></div>
+                                            </div>
+
+                                            <p>We request you to login to your online account by visiting <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL" target="_blank">https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL</a>
+                                                and experience the enhanced version of 'myCIBIL' portal.</p>
+                                            <p>To download/ print your CIBIL report, follow the steps below:</p>
+                                            <ul>
+                                                <li>Login to your account</li>
+                                                <li>Under "Credit Report" option click on "print the report"</li>
+                                                <li>Post clicking on the print option, the CIBIL report will open in the
+                                                    printable format.</li>
+                                                <li>Please click on the 'Print' option and select 'Save as PDF' to download your document.</li>
+                                                </li>
+                                                <p>If you are facing any other login/system related issue and need further
+                                                    assistance, we request you to chat with us for more information.</p>
+
+                                                <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cmc2f4" target="_blank">clicking here</a>. Please allow 2 days to
+                                                    respond to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_B5">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">MyCIBIL related</span><span class="level_3A">Unable to
+                                                        refresh Report</span></div>
+                                            </div>
+
+                                            <p>We request you to login to your online account by visiting <a href="https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL" target="_blank">https://myscore.cibil.com/CreditView/login.page?enterprise=CIBIL</a>
+                                                and experience the enhanced version of 'myCIBIL' portal.</p>
+                                            <p>For your security, we request you to complete the enrolment process displayed on
+                                                screen before continuing to your account.</p>
+                                            <p>To refresh your CIBIL report, follow the steps below:</p>
+                                            <ol>
+                                                <li>Login to your account</li>
+                                                <li>Visit the Home section</li>
+                                                <li>In the 'Refresh Center' on your Home page, click on 'Refresh Now'</li>
+                                                <li>Tick 'I agree & confirm' and click on 'Continue'</li>
+                                                <li>You will get a confirmation regarding successful refresh on screen</li>
+                                                <li>Your latest CIBIL score will be displayed on your Home page and you can
+                                                    access your report</li>
+                                            </ol>
+
+                                            <p>You can check your CIBIL Score & Report every 24 hours within your subscription
+                                                period (1 month, 6 months, 12 months) in the Refresh Center.</p>
+                                            <p>If you are facing any other login/system related issue and need further
+                                                assistance, we request you to chat with us for more information.</p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cmc3f4" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_B6">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">MyCIBIL related</span><span class="level_3A">Unable to
+                                                        renew subcription</span></div>
+                                            </div>
+
+                                            <p>We request you to login to your online account by visiting <a href="https://myscore.cibil.com/CreditView/login.page" target="_blank">https://myscore.cibil.com/CreditView/login.page</a> and
+                                                experience the enhanced version of 'myCIBIL' portal.</p>
+                                            <p>For your security, we request you to complete the enrolment process displayed on
+                                                screen before continuing to your account.</p>
+                                            <p>To renew your subscription, follow the steps below:</p>
+                                            <ol>
+                                                <li>Login to your account</li>
+                                                <li>Visit the Home section</li>
+                                                <li>In the 'Refresh Center' on your Home page, click on 'Buy Credit Reports'
+                                                </li>
+                                                <li>Select one product out of the available options</li>
+                                                <li>Click on 'Proceed Payment'</li>
+                                                <li>Complete the payment process</li>
+                                                <li>Post successful payment, click on 'Go to Dashboard'</li>
+                                                <li>You will be directed to the Home page where your latest CIBIL score will be
+                                                    displayed and you can access your report</li>
+                                            </ol>
+                                            <p>You can check your CIBIL Score & Report every 24 hours within your subscription
+                                                period (1 month, 6 months, 12 months).</p>
+                                            <p>If you are facing any other login/system related issue and need further
+                                                assistance, we request you to chat with us for more information.</p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cmc4f4" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div role="tabpanel" class="tab-pane third-lvl" id="consumer_C">
+
+                                <div class="levelHolder level_3Q">
+
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#consumer_C1" role="button">About CIBIL</a></li>
+                                        <li><a href="#consumer_C2" role="button">Purchase of CIBIL Report</a></li>
+                                        <li><a href="#consumer_C3" role="button">FACR - Free Annual Credit Report</a></li>
+                                        <li><a href="#consumer_C4" role="button">Authentication Process - Identity Verification
+                                                Online</a></li>
+                                        <li><a href="#consumer_C5" role="button">Understanding CIBIL Report</a></li>
+                                        <li><a href="#consumer_C6" role="button">When does credit institution report data to
+                                                CIBIL</a></li>
+                                        <li><a href="#consumer_C7" role="button">Denial of Credit</a></li>
+                                        <li><a href="#consumer_C8" role="button">Clarification of Account</a></li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_C1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">General Information</span><span class="level_3A">About
+                                                        CIBIL</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>TransUnion CIBIL collects credit history of consumers and maintains it in
+                                                    the form of Credit Information Reports, using credit information as obtained
+                                                    from Credit Institutions (Banks and financial institutions).</li>
+                                                <li>Globally, we maintain one of the largest collections of consumer credit
+                                                    information and as a pioneer and trusted leader in the credit information
+                                                    industry we are committed to providing complete and reliable information.
+                                                </li>
+                                                <li>We collate credit histories into TransUnion CIBIL Credit Information Reports
+                                                    and provide them to credit institutions and consumers upon request. However,
+                                                    we are not authorized to delete or modify any records reflecting in the
+                                                    Credit Information Report without written confirmation from the respective
+                                                    credit institution/s.</li>
+                                                <li>If you need further assistance, we request you to chat with us for more
+                                                    information.</li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_C2">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">General Information</span><span class="level_3A">Purchase of CIBIL Report</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>You can now get unlimited access to your CIBIL report by clicking on <a href="https://www.cibil.com/choose-subscription" target="_blank">https://www.cibil.com/choose-subscription</a> and opt
+                                                    for one month/ 6 month/ 12 months of subscription</li>
+                                                <li>Consumer to enter personal details name, telephone no, email address and
+                                                    specific identifiers in the online application form which are available in
+                                                    the drop down list like PAN details, date of birth, gender etc.</li>
+                                                <li>Thereafter complete the system generate authentication process</li>
+                                                <li>If the authentication is not complete, consumer to call the contact center to complete the identity verification</li>
+                                                <li>Post that consumer to make necessary payments and get unlimited access to their CIBIL Report.</li>
+                                                <li>If you are facing any other login/system related issue and need further assistance, we request you to chat with us for more information.</li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_C3">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">General Information</span><span class="level_3A">FACR -
+                                                        Free Annual Credit Report</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>You can now get your Free Annual CIBIL Score and Report online by
+                                                    clicking on <a href="https://myscore.cibil.com/CreditView/enrollShort_new.page?enterprise=CIBIL&offer=FACRA" target="_blank">https://myscore.cibil.com/CreditView/enrollShort_new.page?enterprise=CIBIL&offer=FACRA</a>
+                                                </li>
+                                                <li>Consumer to enter personal details name, telephone no, email address and
+                                                    specific identifiers in the online application form which are available in
+                                                    the drop-down list like PAN details, date of birth, gender etc.</li>
+                                                <li>Thereafter complete the system generated authentication process</li>
+                                                <li>If the authentication is not complete, consumer to call the contact center to complete the identity verification</li>
+                                                <li>Post successful identity verification, consumer can login and access the FACR online</li>
+                                                <li>If you are facing any other login/system related issue and need further assistance, we request you to chat with us for more information.</li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_C4">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">General Information</span><span class="level_3A">Authentication Process - Identity Verification
+                                                        Online</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>CIBIL report consists of confidential information about your loan/ credit
+                                                    details, in view of the same consumers applying for CIBIL report online to
+                                                    follow the below mentioned process</li>
+                                                <li>Consumer to enter personal details name, telephone no, email address and
+                                                    specific identifiers in the online application form which are available in
+                                                    the drop down list like PAN details, date of birth, gender etc.</li>
+                                                <li>Thereafter complete the system generate authentication process</li>
+                                                <li>If the authentication is not complete, consumer to call the contact center <a href="tel:+912261404300" style="display:inline-block">+91-22-6140 4300</a> from 10am to 6pm (Mon to Sat) to complete the identity verification.</li>
+                                                <li>To ensure a smooth verification process, we suggest you keep your credit card and loan account details handy.</li>
+                                                <li>If you are facing any other login/system related issue and need further assistance, we request you to chat with us for more information.</li>
+                                            </ul>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cgi1f5" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_C5">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">General Information</span><span class="level_3A">Understanding CIBIL Report</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>CIBIL Score is a three-digit numeric summary of your credit history. The
+                                                    score is derived using the credit history found in the CIBIL Report (also
+                                                    known as CIR i.e Credit Information Report). A CIR is an individual's credit
+                                                    payment history across loan types and credit institutions over a period of
+                                                    time. A CIR does not contain details of your savings, investments or fixed
+                                                    deposits.</li>
+                                                <li>Your CIBIL Score and Report is more than just a credit score and report -
+                                                    there's so much more you can do with your Score.</li>
+                                                <li>Click the below video to know more.</li>
+                                                <li>If you need further assistance in understanding your CIBIL Report, we
+                                                    request you to chat with us for more information.</li>
+                                                <li>Watch this video to know more about the CIBIL score and the factors that can
+                                                    impact your CIBIL Score - <a href="https://www.youtube.com/watch?v=Eyl3vDROmuY" target="_blank">https://www.youtube.com/watch?v=Eyl3vDROmuY</a></li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_C6">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">General Information</span><span class="level_3A">When
+                                                        does credit institution report data to CIBIL</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>The information available on your CIBIL Report is as reported to CIBIL by
+                                                    Credit Institutions (CIs). The onus lies with the CIs to report the facts
+                                                    accurately to CIBIL. CIBIL's responsibility lies in accurately updating and
+                                                    accumulating this information across CI's</li>
+                                                <li>Credit Institutions submit data every 30-45 days to CIBIL and if you happen
+                                                    to purchase your CIBIL Score and Report within 45 days of closure / pay-off
+                                                    of your accounts it may not be updated in CIBIL records.</li>
+                                                <li>If you find any discrepancy with regards to the payment history and the same
+                                                    is not reported in your CIBIL report, you can raise a dispute to know more
+                                                    please refer to section "how to raise a dispute"</li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_C7">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">General Information</span><span class="level_3A">Denial
+                                                        of Credit</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>The CIBIL Score plays a critical role in the loan application process. After
+                                                    an applicant fills out the application form and hands it over to the lender,
+                                                    the lender first checks the CIBIL Score and Report of the applicant.</li>
+                                                <li>If the CIBIL Score is low, the lender may not even consider the application
+                                                    further and reject it at that point. If the CIBIL Score is high, the lender
+                                                    will look into the application and consider other details to determine if
+                                                    the applicant is credit-worthy.</li>
+                                                <li>The CIBIL Score works as a first impression for the lender, the higher the
+                                                    score, the better are your chances of the loan being reviewed and approved.
+                                                    The decision to lend is solely dependent on the lender and CIBIL does not in
+                                                    any manner decide if the loan/credit card should be sanctioned or not.</li>
+                                                <li>Watch this video to know more about the CIBIL score and the factors that can
+                                                    impact your CIBIL Score - <a href="https://www.youtube.com/watch?v=Eyl3vDROmuY" target="_blank">https://www.youtube.com/watch?v=Eyl3vDROmuY</a></li>
+                                            </ul>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cgi2f5" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_C8">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">General Information</span><span class="level_3A">Clarification of Account</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>The information available on your CIBIL Report is as reported to CIBIL by
+                                                    Credit Institutions (CIs). The onus lies with the CIs to report the facts
+                                                    accurately to CIBIL. CIBIL's responsibility lies in accurately updating and
+                                                    accumulating this information across CI's</li>
+                                                <li>If you have got your CIBIL report from the credit institution and need
+                                                    clarify on the accounts reported on your CIBIL, we request you to chat with
+                                                    us for more information.</li>
+                                                <li>To know the account details and credit history in your CIBIL report,
+                                                    consumers can now avail Free Annual CIBIL Score and Report online by
+                                                    clicking on <a href="https://myscore.cibil.com/CreditView/enrollShort_new.page?enterprise=CIBIL&offer=FACRA" target="_blank">https://myscore.cibil.com/CreditView/enrollShort_new.page?enterprise=CIBIL&offer=FACRA</a>
+                                                </li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div role="tabpanel" class="tab-pane third-lvl" id="consumer_D">
+
+                                <div class="levelHolder level_3Q">
+
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#consumer_D1" role="button">Why CIBIL Score is low</a></li>
+                                        <li><a href="#consumer_D2" role="button">How to improve my CIBIL score</a></li>
+                                        <li><a href="#consumer_D3" role="button">Factors impacting CIBIL Score</a></li>
+                                        <li><a href="#consumer_D4" role="button">Why CIBIL score is NA/NH</a></li>
+                                        <li><a href="#consumer_D5" role="button">Why is my new CIBIL Score different from my old
+                                                CIBIL Score</a></li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_D1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Score related</span><span class="level_3A">Why CIBIL
+                                                        Score is low</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>Factors like credit utilization, payment history (instances of late payments
+                                                    and magnitude of overdue payments)</li>
+                                                <li>Depth of credit (i.e. the duration of your existing credit history as
+                                                    calculated from the date when your oldest credit account was opened)</li>
+                                                <li>Long term trend of outstanding balances</li>
+                                                <li>Transaction history on credit cards</li>
+                                                <li>Ratio of actual repayment amount to total amount due</li>
+                                                <li>Number of new accounts opened and number of accounts closed</li>
+                                                <li>The absolute values as well as qualitative characteristics of these factors
+                                                    in your credit report, can either have a positive or negative impact on your
+                                                    CIBIL Score.</li>
+                                                <li>Watch this video to know more about the CIBIL score and the factors that can
+                                                    impact your CIBIL Score - <a href="https://www.youtube.com/watch?v=Eyl3vDROmuY" target="_blank">https://www.youtube.com/watch?v=Eyl3vDROmuY</a></li>
+                                                <li>Visit our blogs to know more about CIBIL score and Credit Myths <a href="https://www.cibil.com/blog/main" target="_blank">https://www.cibil.com/blog/main</a></li>
+                                                <li>If you find any information to be incomplete or inaccurate in your Credit
+                                                    Information Report, we can help you resolve the same. Kindly refer to
+                                                    section how to raise dispute</li>
+                                                <li>If you need further assistance with regards to your CIBIL score, we request
+                                                    you to chat with us for more information. </li>
+                                            </ul>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/csr1f6" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_D2">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Score related</span><span class="level_3A">How to
+                                                        improve my CIBIL score</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>You can improve your CIBIL Score by maintaining a good credit history, which
+                                                    is essential for loan approvals by lenders. Follow these 6 steps which will
+                                                    help you better your score:
+                                                    <ol>
+                                                        <li>Always pay your dues on time: Late payments are viewed negatively by
+                                                            lenders.</li>
+                                                        <li>Keep your balances low: Always be prudent to not use too much
+                                                            credit, control your utilization.</li>
+                                                        <li>Maintain a healthy credit mix: It is better to have a healthy mix of
+                                                            secured (such as home loan, auto loan) and unsecured loans (such as
+                                                            personal loan, credit cards). Too many unsecured loans may be viewed
+                                                            negatively.</li>
+                                                        <li>Apply for new credit in moderation: You don't want to reflect that
+                                                            you are continuously seeking excessive credit; apply for new credit
+                                                            cautiously.</li>
+                                                        <li>Monitor you're co-signed, guaranteed and joint accounts monthly: In
+                                                            co-signed, guaranteed or jointly held accounts, you are held equally
+                                                            liable for missed payments. Your joint holder's (or the guaranteed
+                                                            individual) negligence could affect your ability to access credit
+                                                            when you need it.</li>
+                                                        <li>Review you credit history frequently throughout the year: Monitor
+                                                            your CIBIL Score and Report regularly to avoid unpleasant surprises
+                                                            in the form of a rejected loan application.</li>
+                                                    </ol>
+                                                </li>
+                                                <li>Visit our blogs to know more about CIBIL score and Credit Myths - <a href="https://www.cibil.com/blog/main" target="_blank">https://www.cibil.com/blog/main</a></li>
+                                                <li>If you need further assistance with regards to your CIBIL score, we request
+                                                    you to chat with us for more information.</li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_D3">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Score related</span><span class="level_3A">Factors
+                                                        impacting CIBIL Score</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>Factors like credit utilization, payment history (instances of late payments
+                                                    and magnitude of overdue payments)</li>
+                                                <li>Depth of credit (i.e. the duration of your existing credit history as
+                                                    calculated from the date when your oldest credit account was opened)</li>
+                                                <li>Long term trend of outstanding balances</li>
+                                                <li>Transaction history on credit cards</li>
+                                                <li>Ratio of actual repayment amount to total amount due</li>
+                                                <li>Number of new accounts opened and number of accounts closed</li>
+                                                <li>The absolute values as well as qualitative characteristics of these factors
+                                                    in your credit report, can either have a positive or negative impact on your
+                                                    CIBIL Score.</li>
+                                                <li>Watch this video to know more about the CIBIL score and the factors that can
+                                                    impact your CIBIL Score - <a href="https://www.youtube.com/watch?v=Eyl3vDROmuY" target="_blank">https://www.youtube.com/watch?v=Eyl3vDROmuY</a></li>
+                                                <li>If you need further assistance with regards to your CIBIL score, we request
+                                                    you to chat with us for more information.</li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_D4">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Score related</span><span class="level_3A">Why CIBIL
+                                                        score is NA/NH</span></div>
+                                            </div>
+
+                                            <p>A Score of "NA" or "NH" is not a bad thing at all. These mean one of the below:
+                                            </p>
+
+                                            <ul>
+                                                <li>You do not have a credit history or you do not have enough of a credit
+                                                    history to be scored, i.e. you are new to the credit system</li>
+                                                <li>You do not have any credit activity in the last couple of years</li>
+                                                <li>You have all add-on credit cards and have no credit exposure</li>
+                                                <li>It is important to note that while these Scores are not viewed negatively by
+                                                    a lender, some lenders' credit policy prevents them from providing loans to
+                                                    an applicant with Scores of "NA" or "NH" (applicants with no credit track
+                                                    record). Hence, you may have better chances applying for a loan elsewhere.
+                                                </li>
+                                            </ul>
+
+                                            <p>Visit our website to know about CIBIL score - <a href="https://www.cibil.com/faq/consumer-awareness" target="_blank">https://www.cibil.com/faq/consumer-awareness</a></p>
+                                            <p>If you need further assistance with regards to your CIBIL score, we request you
+                                                to chat with us for more information.</p>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="consumer_D5">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Consumer</span><span class="level_2A">Score related</span><span class="level_3A">Why is my
+                                                        new CIBIL Score different from my old CIBIL Score</span></div>
+                                            </div>
+
+                                            <p>The new CIBIL Score ranges between 300 and 900, the same range as the old CIBIL
+                                                Score. However, as the scoring algorithm which generates the CIBIL Score has
+                                                been revised, the numeric value generated for the new CIBIL Score may be
+                                                different from the numeric value generated for the old CIBIL Score.</p>
+                                            <p><strong>New CIBIL Score</strong></p>
+                                            <ul>
+                                                <li>Based on 36 months of credit history</li>
+                                                <li>Scores consumers with less than 6 months of credit history as well</li>
+                                            </ul>
+                                            <p><strong>Old CIBIL Score</strong></p>
+                                            <ul>
+                                                <li>Based on only 24 months of credit history</li>
+                                                <li>Consumers had to build six months of credit history before they could get a
+                                                    numeric score</li>
+                                            </ul>
+                                            <p>If you need further assistance with regards to your CIBIL score, we request you
+                                                to chat with us for more information. </p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/csr2f6" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div role="tabpanel" class="tab-pane second-lvl" id="commercial">
+
+                        <div class="levelHolder level_2Q">
+
+                            <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                <p>Great! Please help us to understand more about your query by selecting one of the below
+                                    options:</p>
+                            </div>
+
+                            <ul class="nav nav-pills bot-tabs">
+                                <li><a href="#commercial_A" role="button">General Query</a></li>
+                                <li><a href="#commercial_B" role="button">Account Information</a></li>
+                                <li><a href="#commercial_C" role="button">Dispute Resolution</a></li>
+                                <li><a href="#commercial_D" role="button">CIBIL Rank</a></li>
+                                <li><a href="#commercial_E" role="button">Login Related</a></li>
+                            </ul>
+
+                        </div>
+
+                        <div class="tab-content">
+
+                            <div role="tabpanel" class="tab-pane third-lvl" id="commercial_A">
+
+                                <div class="levelHolder level_3Q">
+
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#commercial_A1" role="button">Purchase of CIBIL Rank & Company Credit
+                                                Report</a></li>
+                                        <li><a href="#commercial_A2" role="button">Status of CIBIL Rank & Company Credit
+                                                Report</a></li>
+                                        <li><a href="#commercial_A3" role="button">Company Credit Report Document Upload</a></li>
+                                        <li><a href="#commercial_A4" role="button">Commercial - Login Portal features</a></li>
+                                        <li><a href="#commercial_A5" role="button">Procedure for applying for Commercial Report
+                                                via Demand Draft (DD)</a></li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_A1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">General Query</span><span class="level_3A">Purchase of
+                                                        CIBIL Rank & Company Credit Report</span></div>
+                                            </div>
+
+                                            <ul>
+                                                <li>CIBIL Rank is a numerical summary of your CCR and Company Credit Report
+                                                    (CCR) is the record of your company's credit history. Both are an indication
+                                                    of your loan eligibility.</li>
+                                                <li>We are glad to inform you that companies can now purchase their own CIBIL
+                                                    Company Credit Report. In order to avail a copy of your CIBIL CCIR, kindly
+                                                    visit the following link: <a href="https://www.cibil.com/cibilrank" target="_blank">https://www.cibil.com/cibilrank</a>
+                                                </li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_A2">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">General Query</span><span class="level_3A">Status of
+                                                        CIBIL Rank & Company Credit Report</span></div>
+                                            </div>
+
+                                            <p>The time required to process your request is 10 business days from the date of
+                                                receipt of the documents at TransUnion CIBIL. This is subject to receipt of
+                                                complete and valid documentation. If there will be any additional requirements
+                                                to the documents, it will be communicated to you through email.</p>
+                                            <p>To know the status of your CIBIL Rank & Company Credit Report we request you to
+                                                provide us the below details as filled while applying for the report:-</p>
+                                            <ul>
+                                                <li>Company Name</li>
+                                                <li>Applicant Name</li>
+                                                <li>Company ID Value {Company PAN/Corporate Identification Number(CIN)/Company
+                                                    registration number (CRN)/ Tax Identification Number (TIN)}</li>
+                                                <li>Email ID</li>
+                                                <li>CIBIL Registration number {The Registration number is mentioned in the auto
+                                                    acknowledgement received post making the payment}</li>
+                                            </ul>
+                                            <p>If you have not uploaded your documents, kindly click on the following link to
+                                                upload the documents <a href="https://documentupload.cibil.com" target="_blank">https://documentupload.cibil.com/</a></p>
+                                            <p>To know the list of documents to be submitted <a href="https://www.cibil.com/document-checklist" target="_blank">click
+                                                    here</a></p>
+                                            <p>For Public / Private Limited Company, all the documents need to be attested by
+                                                Company Secretary<br>
+                                                For Partnership firms, all the documents need to be self-attested by the partner
+                                                submitting the request for Company Credit Report<br>
+                                                For Proprietorship, all the documents need to be attested by the Proprietor.</p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cogq1f7" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_A3">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">General Query</span><span class="level_3A">Company
+                                                        Credit Report Document Upload</span></div>
+                                            </div>
+
+                                            <p>Had an unsuccessful authentication process while trying to purchase your CIBIL
+                                                Rank and Company Credit Report (CCR) online? Are you planning to send a Demand
+                                                Draft (DD) along with the physical form while purchasing your Company Credit
+                                                Report (CCR)? To simplify the entire process, make sure you go through the
+                                                checklist of document here: <a href="https://www.cibil.com/document-checklist" target="_blank">https://www.cibil.com/document-checklist</a></p>
+                                            <p>The time required to process your request is 10 business days from the date of
+                                                receipt of the documents at TransUnion CIBIL. This is subject to receipt of
+                                                complete and valid documentation. If there will be any additional requirements
+                                                to the documents, it will be communicated to you through email.</p>
+                                            <p>Please upload the acceptable documents as mentioned below by accessing the link:
+                                                <a href="https://documentupload.cibil.com/" target="_blank">https://documentupload.cibil.com/</a>
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_A4">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">General Query</span><span class="level_3A">Commercial -
+                                                        Login Portal features</span></div>
+                                            </div>
+
+                                            <p>CIBIL Rank is a numerical summary of your CCR and Company Credit Report (CCR) is
+                                                the record of your company's credit history. Both are an indication of your loan
+                                                eligibility.</p>
+                                            <p>We are glad to inform you that companies can now purchase their own CIBIL Company
+                                                Credit Report. In order to avail a copy of your CIBIL CCIR, kindly visit the
+                                                following link:
+                                                <a href="https://cibilrank.cibil.com/?_ga=2.197661161.775844428.1612177105-2059973475.1612171729" target="_blank">https://cibilrank.cibil.com/?_ga=2.197661161.775844428.1612177105-2059973475.1612171729</a>
+                                            </p>
+
+                                            <p><strong>Benefits of the portal</strong></p>
+                                            <ul>
+                                                <li>Option to download PDF copy of report from Login Portal</li>
+                                                <li>Repurchase the report for the same company through Login Portal without
+                                                    documents</li>
+                                                <li>Add multiple companies to the same login id (if you own more than one
+                                                    company)</li>
+                                                <li>Share the report to secondary user</li>
+                                            </ul>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_A5">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">General Query</span><span class="level_3A">Procedure
+                                                        for applying for Commercial Report via Demand Draft (DD)</span></div>
+                                            </div>
+
+                                            <p>To avail your Company Credit Report, you can send us the request application by
+                                                following below mentioned steps:</p>
+                                            <ol>
+                                                <li>Download the Company Credit Report request form from the link - <a href="https://www.cibil.com/resources/docs/commercial-request-form.pdf" target="_blank">https://www.cibil.com/resources/docs/commercial-request-form.pdf</a>
+                                                </li>
+                                                <li>Demand Draft for an amount of Rs. 3000/- in favor of 'TransUnion CIBIL' and
+                                                    payable in Mumbai.</li>
+                                                <li>Following list of documents along with the application form and Demand
+                                                    draft. <a href="https://www.cibil.com/document-checklist" target="_blank">https://www.cibil.com/document-checklist</a></li>
+                                                <li>Mail Company Credit Report request form, Demand draft and the documents
+                                                    to the below address:<br>
+                                                    <strong>TransUnion CIBIL Limited</strong>,<br>
+                                                    (Formerly: Credit Information Bureau (India) Limited)<br>
+                                                    One World Centre, Tower 2A, 19th Floor,<br>
+                                                    Senapati Bapat Marg, Elphinstone Road,<br>
+                                                    Mumbai - 400 013.
+                                                </li>
+                                            </ol>
+
+                                            <p>Please note, in order to ensure the privacy of you and your company's
+                                                information, we would require the documents for verification.</p>
+                                            <p>Further, The time required to process your request is 10 business days from the
+                                                date of receipt of the documents at TransUnion CIBIL. This is subject to
+                                                complete and valid documentation.</p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cogq2f8" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div role="tabpanel" class="tab-pane third-lvl" id="commercial_B">
+
+                                <div class="levelHolder level_3Q">
+
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topic to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#commercial_B1" role="button">Clarification of Accounts</a></li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_B1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">Account Information</span><span class="level_3A">Clarification of Accounts</span></div>
+                                            </div>
+
+                                            <p>For requesting certain account details reflecting in your CIBIL Company Credit
+                                                Report we urge you to provide following details:</p>
+
+                                            <ol>
+                                                <li><strong>Report Order number:</strong> It is printed on top right hand side
+                                                    of your CCR. In case you are referring to a CCR which is obtained by your
+                                                    credit institution, we request you to kindly check with the relevant Credit
+                                                    Institution and inform us.</li>
+                                                <li><strong>Company's details:</strong> Kindly provide us with your company
+                                                    details such as Full Name of the company, Company's Address, Contact number
+                                                    and PAN.</li>
+                                                <li><strong>Dispute Account identifiers:</strong> Kindly share the information
+                                                    on disputed account i.e. Account number, Sanction Amount, Outstanding
+                                                    Balance, Loan Type, Sanction Date etc.</li>
+                                                <li>The information you seek is confidential and sensitive. In order to ensure
+                                                    that this information is provided only to its legitimate and rightful
+                                                    owners, we request you to kindly share the list of documents with us. <a href="/resources/docs/kyc-requirement.pdf" target="_blank">Please refer
+                                                        the document Checklist.</a> </li>
+                                            </ol>
+                                            <p>We wish to inform you that you can even purchase your own CIBIL Commercial Credit
+                                                Report along with CIBIL Rank. This report will have details of all your credit
+                                                facilities along with the details as reported by the credit institutions. Please
+                                                visit: <a href="https://www.cibil.com/company-credit-report" target="_blank">https://www.cibil.com/company-credit-report</a></p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/coai1f9" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div role="tabpanel" class="tab-pane third-lvl" id="commercial_C">
+
+                                <div class="levelHolder level_3Q">
+
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#commercial_C1" role="button">Raising a Dispute</a></li>
+                                        <li><a href="#commercial_C2" role="button">Status of Dispute</a></li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_C1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">Dispute Resolution</span><span class="level_3A">Raising
+                                                        a Dispute</span></div>
+                                            </div>
+
+                                            <p>We understand your concern and are eager to assist you.</p>
+                                            <p>You are requested to fill and submit an Online dispute resolution form on: <a href="https://www.cibil.com/online/file-company-dispute.do" target="_blank">
+                                                    https://www.cibil.com/online/file-company-dispute.do</a> for any inaccuracy
+                                                of data reflecting in your CIBIL report.</p>
+                                            <p>We shall take up your dispute with the relevant bank/ financial institution and
+                                                follow up till it is resolved. Please note that once the dispute has been
+                                                submitted, dispute resolution may take up to 30 days from the date of submission
+                                                subject to the time taken by the bank/ financial institution who had reported
+                                                your information.</p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/codr2f10" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_C2">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">Dispute Resolution</span><span class="level_3A">Status
+                                                        of Dispute</span></div>
+                                            </div>
+
+                                            <p>Please note that once the dispute has been submitted, dispute resolution may take
+                                                up to 30 days from the date of submission subject to the time taken by the bank/
+                                                financial institution who had reported your information. With reference to your
+                                                concern, would request you to provide following details to assist you further:
+                                            </p>
+                                            <ul>
+                                                <li>Company name</li>
+                                                <li>Email ID</li>
+                                                <li>Dispute SR: (The service request number is mentioned in the subject line of
+                                                    the email received from noreply-cibil@support.transunion.com, please check your mailbox
+                                                    (including SPAM and Junk folders) for the same)</li>
+                                                <li>Company PAN</li>
+                                                <li>Contact number</li>
+                                                <li>Address</li>
+                                            </ul>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/codr1f10" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div role="tabpanel" class="tab-pane third-lvl" id="commercial_D">
+
+                                <div class="levelHolder level_3Q">
+
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#commercial_D1" role="button">Rank Explanation/ Factors Affecting Rank</a>
+                                        </li>
+                                        <li><a href="#commercial_D2" role="button">Low Rank</a></li>
+                                        <li><a href="#commercial_D3" role="button">CIBIL Rank is NA</a></li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_D1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">CIBIL Rank</span><span class="level_3A">Rank
+                                                        Explanation/ Factors Affecting Rank</span></div>
+                                            </div>
+
+                                            <p>TU CIBIL collects and maintains credit history of consumers obtained from Credit
+                                                Institutions. This information is collated into CIBIL Credit Information Report
+                                                and provided to CIBIL's members & consumers at their request. TU CIBIL is not
+                                                authorized to make any changes in credit information without confirmation from
+                                                them.</p>
+                                            <p>CIBIL Rank is a risk indicator for Micro, Small and Medium Enterprises (MSMEs)
+                                                having aggregated credit exposure in the range of INR 10 lakhs - 50 crores.
+                                                CIBIL Rank distinguishes MSMEs on a scale of 1 to 10. CIBIL Rank 1 being the
+                                                best grade (having the least probability of default). To know more: <a href="https://www.cibil.com/faq/company-credit-report" target="_blank">https://www.cibil.com/faq/company-credit-report</a></p>
+                                            <p>The major parameters that are used to calculate the CIBIL Rank are past
+                                                re-payment behavior and credit utilization.</p>
+                                            <p>You can improve your CIBIL Rank by maintaining a good credit history. This will
+                                                be viewed favorably by lenders and it can be done with 2 simple rules:</p>
+                                            <ol>
+                                                <li>CIBIL Rank can improve by maintaining regular payment status.</li>
+                                                <li>A No NPA (Non-performing asset) / No Delinquent borrower will get a better
+                                                    CIBIL Rank than one with a delinquent or NPA history.</li>
+                                            </ol>
+                                            <p>Also you can visit the below links to know more: CIBIL Rank │ Ultimate Guide to
+                                                Business Loan: <a href="https://www.youtube.com/watch?v=B6Kljmf6c5I" target="_blank">https://www.youtube.com/watch?v=B6Kljmf6c5I</a></p>
+                                            <p>10 Steps To Streamline Your Business Finance: <a href="https://www.youtube.com/watch?v=zO3CfCBpGks" target="_blank">https://www.youtube.com/watch?v=zO3CfCBpGks</a> </p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cocr2f11" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_D2">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">CIBIL Rank</span><span class="level_3A">Low Rank</span>
+                                                </div>
+                                            </div>
+
+                                            <p>The CIBIL Rank is derived from your Company Credit Report (CCR) which summarizes
+                                                your CCR in the form of one number. It is provided from a scale of 10 to 1,
+                                                where 1 is the best rank that can be achieved. The rank is now available for
+                                                companies with current credit exposure of up to Rs. 50 crores. To know more: <a href="https://www.cibil.com/faq/company-credit-report" target="_blank">https://www.cibil.com/faq/company-credit-report</a></p>
+                                            <p>With reference to your concern regarding low rank, would request you to provide
+                                                following details to assist you further:</p>
+                                            <ol>
+                                                <li><strong>Report Order number:</strong> It is printed on top right hand side
+                                                    of your CCR. In case you are referring to a CCR which is obtained by your
+                                                    credit institution, we request you to kindly check with the relevant Credit
+                                                    Institution and inform us.</li>
+                                                <li><strong>Company's details:</strong> Kindly provide us with your company
+                                                    details such as Full Name of the company, Company's Address, Phone numbers
+                                                    and PAN.</li>
+                                                <li><strong>Dispute Rank</strong> i.e. current company rank</li>
+                                            </ol>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cocr1f11" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_D3">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">CIBIL Rank</span><span class="level_3A">CIBIL Rank is
+                                                        NA</span></div>
+                                            </div>
+                                            <p>There can be three possible reasons for the same:</p>
+                                            <ul>
+                                                <li>The aggregated exposure of the entity is not in the range of MSME exposure
+                                                    definition</li>
+                                                <li>The entity belongs to any of the following legal constitutions – Self Help
+                                                    Group, Association of Persons, Business entities created by statute</li>
+                                                <li>There is no live credit facility in the past 24 months</li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div role="tabpanel" class="tab-pane third-lvl" id="commercial_E">
+
+                                <div class="levelHolder level_3Q">
+
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#commercial_E1" role="button">Non-receipt of registration Link while opting
+                                                of commercial report</a></li>
+                                        <li><a href="#commercial_E2" role="button">Login Related - User name and Password
+                                                issue</a></li>
+                                        <li><a href="#commercial_E3" role="button">System Error - Unable to apply for Commercial
+                                                Report online</a></li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_E1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">Login related</span><span class="level_3A">Non-receipt
+                                                        of registration Link while opting of commercial report</span></div>
+                                            </div>
+                                            <p>In order to access your commercial report online kindly complete the first time
+                                                registration process.</p>
+                                            <p>To proceed with the same, login to the unique link which is sent on your email
+                                                id. Please check your mailbox (including SPAM and Junk folders) from
+                                                cibilreport@cibil.com. This link is unique and specific to your company profile
+                                                only.</p>
+                                            <p>If you are still unable to locate the said email, provide us the below details as
+                                                filled while applying for the report. We shall arrange to send a fresh link:</p>
+                                            <ul>
+                                                <li>Company Name</li>
+                                                <li>Applicant Name</li>
+                                                <li>Company ID Value {Company PAN/Corporate Identification Number(CIN)/Company
+                                                    registration number (CRN)/ Tax Identification Number (TIN)}</li>
+                                                <li>Email ID</li>
+                                                <li>CIBIL Registration number {The Registration number is mentioned in the auto
+                                                    acknowledgement received post making the payment}</li>
+                                            </ul>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/colr1f12" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_E2">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">Login related</span><span class="level_3A">Login
+                                                        Related - User name and Password issue</span></div>
+                                            </div>
+                                            <p>Please follow the below steps to reset the password.</p>
+                                            <ol>
+                                                <li>Visit to www.cibil.com</li>
+                                                <li>Go to 'Credit report products' section</li>
+                                                <li>Select 'CIBIL Rank and Company report'</li>
+                                                <li>Click on 'Log in now' </li>
+                                                <li>Enter your email ID registered with CIBIL</li>
+                                                <li>Click on 'Next'</li>
+                                                <li>Click on 'Forgot password'</li>
+                                                <li>Click on 'Request reset link'</li>
+                                                <li>You will receive an e-mail from 'cibilreport@cibil.com' on your registered
+                                                    e-mail id with the subject line – 'Your password Reset Request'</li>
+                                                <li>Click on the 'Reset password' to proceed further.</li>
+                                            </ol>
+                                            <p>Password reset link in the email will expire within an hour, access the link
+                                                within 1 hour.</p>
+                                            <p>Request you to use a recent version of Google Chrome to login to the online
+                                                portal.</p>
+                                            <p>If the issue still persists, please provide us the below details as filled while
+                                                applying for the report along with error screenshot</p>
+                                            <ul>
+                                                <li>Company Name</li>
+                                                <li>Applicant Name</li>
+                                                <li>Company ID Value {Company PAN/Corporate Identification Number(CIN)/Company
+                                                    registration number (CRN)/ Tax Identification Number (TIN)}</li>
+                                                <li>Email ID</li>
+                                                <li>CIBIL Registration number {The Registration number is mentioned in the auto
+                                                    acknowledgement received post making the payment}</li>
+                                            </ul>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/colr2f12" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="commercial_E3">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">Commercial</span><span class="level_2A">Login related</span><span class="level_3A">System Error
+                                                        - Unable to apply for Commercial Report online</span></div>
+                                            </div>
+
+                                            <p>To avail your Company Credit Report, you can send us the request application by
+                                                following below mentioned steps:</p>
+                                            <ol>
+                                                <li>Download the Company Credit Report request form from the link. <a href="https://www.cibil.com/resources/docs/commercial-request-form.pdf" target="_blank">https://www.cibil.com/resources/docs/commercial-request-form.pdf</a>
+                                                </li>
+                                                <li>Demand Draft for an amount of Rs. 3000/- in favor of 'TransUnion CIBIL' and
+                                                    payable in Mumbai.</li>
+                                                <li>Following list of documents along with the application form and Demand
+                                                    draft. <a href="https://www.cibil.com/document-checklist" target="_blank">https://www.cibil.com/document-checklist</a></li>
+                                                <li>Mail Company Credit Report request form, Demand draft and the documents
+                                                    to the below address:<br>
+                                                    <strong>TransUnion CIBIL Limited</strong><br>
+                                                    (Formerly: Credit Information Bureau (India) Limited)<br>
+                                                    One World Centre, Tower 2A, 19th Floor,<br>
+                                                    Senapati Bapat Marg, Elphinstone Road,<br>
+                                                    Mumbai - 400 013.
+                                                </li>
+                                            </ol>
+
+                                            <p>Please note, in order to ensure the privacy of you and your company's
+                                                information, we would require the documents for verification.</p>
+                                            <p>Further, the time required to process your Company Credit Report (CCR) is 10
+                                                business days from the date of receipt of your request at CIBIL. This is subject
+                                                to complete and valid documentation.</p>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/colr3f12" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div role="tabpanel" class="tab-pane second-lvl" id="mfi">
+                        <div class="levelHolder level_2Q">
+
+                            <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                <p>Great! Please help us to understand more about your query by selecting one of the below
+                                    options:</p>
+                            </div>
+
+                            <ul class="nav nav-pills bot-tabs">
+                                <li><a href="#mfi_A" role="button">Dispute Resolution</a></li>
+                                <li><a href="#mfi_B" role="button">General Queries</a></li>
+                                <li><a href="#mfi_C" role="button">Score Related</a></li>
+                            </ul>
+                        </div>
+                        <div class="tab-content">
+                            <div role="tabpanel" class="tab-pane fourth-lvl" id="mfi_A">
+
+                                <div class="lastStepContent">
+                                    <div class="stepFlow"><strong>Your query:</strong>
+                                        <div class="breadcrum"><span class="level_1A">MFI</span><span class="level_2A">Dispute Resolution</span></div>
+                                    </div>
+
+                                    <p>Your CIBIL Microfinance Report (also known as MFI CIR i.e. credit information report) is a record of borrowers’ financial history compiled from information received from banks/financial institutions. It includes credit enquiries, open and closed credit accounts, personal &amp; employment information and payment history across Microfinance loans.</p>
+                                    <p><b>Your CIBIL Microfinance Score &amp; Report includes:</b></p>
+                                    <p>CIBIL Microfinance Score &amp; Report is your all-in-one solution for tracking credit health and staying credit ready. Here’s what you get:</p>
+                                    <ul>
+                                        <li>Consumer Information shows the data available in the microfinance bureau
+                                            such as names, date of birth, gender, govt identifiers and addresses, as
+                                            provided by the banks/financial institutions.</li>
+                                        <li>Score section shows the CIBIL Microfinance Score.</li>
+                                        <li>Account Information section shows the account details such as delinquency, bank name, current outstanding balance etc.</li>
+                                        <li>Recent Enquiries section shows the enquiries done by banks/financial
+                                            institutions up to the past 36 months</li>
+                                    </ul>
+                                    <p>To more about MFI report, <a href="">click here</a></p>
+                                    <p><b>What Can I Dispute in My MFI CIR?</b></p>
+                                    <ul>
+                                        <li>Account Information</li>
+                                        <li>Personal Information (Name / DOB / Gender)</li>
+                                        <li>Contact Information (Phone / Email ID)</li>
+                                        <li>Enquiry Information</li>
+                                    </ul>
+                                    <p>To initiate a dispute, submit the duly completed 'Dispute Form' <a href="https://ssp.cibil.com/contact-us/validateSr/cd2f3?">available here</a>. Please allow 2 days to respond to your query</p>
+                                    <p>Turnaround Time for dispute: 30 days</p>
+                                </div>
+
+                            </div>
+                            <div role="tabpanel" class="tab-pane third-lvl" id="mfi_B">
+
+                                <div class="levelHolder level_3Q">
+
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#mfi_B1" role="button">What is Microfinance (MFI) Lending?</a></li>
+                                        <li><a href="#mfi_B2" role="button">What is the CIBIL Microfinance Score?</a></li>
+                                        <li><a href="#mfi_B3" role="button">What is a MFI Report?</a></li>
+                                        <li><a href="#mfi_B4" role="button">How does MFI CIR help the borrowers in getting credit?</a></li>
+                                        <li><a href="#mfi_B5" role="button">Is the CIBIL Microfinance Report free or payable for individuals?</a></li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="mfi_B1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">MFI</span><span class="level_2A">General Queries</span><span class="level_3A">What is Microfinance (MFI) Lending?</span></div>
+                                            </div>
+
+                                            <p>It is small ticket collateral-free loan given in group, usually comprising women from rural and low-income households (under Rs. 3,00,000 annual HouseHold income)</p>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd1f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="mfi_B2">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">MFI</span><span class="level_2A">General Queries</span><span class="level_3A">What is the CIBIL Microfinance Score?</span></div>
+                                            </div>
+
+                                            <p>Your CIBIL MFI Score is a 3-digit numeric summary of your credit history that indicates your creditworthiness and demonstrates your ability to repay a loan. CIBIL MFI score ranges from 300 to 900. The closer your score is to 900, higher the chances of your loan application getting approved.</p>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd1f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="mfi_B3">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">MFI</span><span class="level_2A">General Queries</span><span class="level_3A">What is a MFI Report?</span></div>
+                                            </div>
+
+                                            <p>Your CIBIL Microfinance Report (also known as MFI CIR i.e. credit information report) is a record of borrowers' financial history compiled from information received from banks and financial institutions. It includes credit enquiries, open and closed credit accounts, personal & employment information and payment history across Microfinance tradelines.</p>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd1f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="mfi_B4">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">MFI</span><span class="level_2A">General Queries</span><span class="level_3A">How does MFI CIR help the borrowers in getting credit?</span></div>
+                                            </div>
+                                            <p>MFI CIR helps the borrowers in getting credit by:</p>
+                                            <ul>
+                                                <li>Credit History: The MFI CIR provides a detailed credit history of the borrower, including past loans, repayment behavior, and any defaults. This helps lenders assess the creditworthiness of the borrower.</li>
+                                                <li>Transparency: It ensures transparency in the lending process. Borrowers with a good credit history can leverage their positive record to negotiate better terms and interest rates.</li>
+                                                <li>Access to Credit: Borrowers with a positive MFI CIR are more likely to get approved for loans, as lenders have confidence in their ability to repay. This can be particularly beneficial for individuals who may not have access to traditional banking services.</li>
+                                                <li>Financial Inclusion: By maintaining a record of microfinance activities, the MFI CIR promotes financial inclusion, allowing more people to participate in the formal financial system.</li>
+                                            </ul>
+
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd1f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="mfi_B5">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">MFI</span><span class="level_2A">General Queries</span><span class="level_3A">Is the CIBIL Microfinance Report free or payable for individuals?</span></div>
+                                            </div>
+
+                                            <p>You can access your CIBIL MFI Score & Report for free from the CIBIL website. Simply download the form, fill in all the required information, and mail it back to CIBIL at the provided address. Once CIBIL verifies your details, your MFI score and report will be sent to you within xx days from the date your request is received.</p>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd1f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div role="tabpanel" class="tab-pane third-lvl" id="mfi_C">
+                                <div class="levelHolder level_3Q">
+                                    <div class="clearfix levelTxt"> <button type="button" class="resetBtn">Reset</button>
+                                        <p>We found the following topics to help you with your query:</p>
+                                    </div>
+
+                                    <ul class="nav nav-pills bot-tabs">
+                                        <li><a href="#mfi_C1" role="button">What is CIBIL Microfinance Score and Report?</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane fourth-lvl" id="mfi_C1">
+
+                                        <div class="lastStepContent">
+                                            <div class="stepFlow"><strong>Your query:</strong>
+                                                <div class="breadcrum"><span class="level_1A">MFI</span><span class="level_2A">Score Related</span><span class="level_3A">What is CIBIL Microfinance Score and Report?</span></div>
+                                            </div>
+                                            <ul>
+                                                <li>Your CIBIL Microfinance Score is a 3-digit numeric summary of your credit history that indicates your creditworthiness and demonstrates your ability to repay a loan. CIBIL Microfinance Score ranges from 300 to 900. The closer your score is to 900, higher the chances of your loan application getting approved.</li>
+                                            </ul>
+                                            <p>Your CIBIL Microfinance Report (also known as MFI CIR i.e. credit information report) is a record of borrowers financial history compiled from information received from banks/financial institutions. It includes credit enquiries, open and closed credit accounts, personal & employment information and payment history across Microfinance loans.</p>
+                                            <p>Score details in MFI report: “Score” section contains our proprietary CIBIL Microfinance Score. MFI Score is a better way to predict a borrower's probability of default and credit
+                                                worthiness using trended credit behavioral aspects instead of looking at only snapshot view. The score effectively predicts the structural risk of a MFI borrower - whether a borrower is likely to default (90+ days past due (DPD)) on one or more tradelines in the next 12 months.
+                                                CIBIL Microfinance Score ranges from 300 to 900 and reflects the risk profile of the borrower where low CIBIL Microfinance Score means high risk. This score for MFI Borrowers is exclusively based on MFI tradelines.
+                                                The Score Output for -1 is provided for individuals who have no credit or have only SHG
+                                                trades footprint on the TransUnion CIBIL MFI bureau.
+                                                Major scoring factors such as “Missed Payment Behavior”, “Presence of delinquency in open trade as of recent update”, “Presence of severe delinquency in recent past” etc. are also provided for understanding the basic parameters behind the scoring of the borrower.
+                                            </p>
+                                            <div class="snh_txt">Still need help? Write to us by <a href="https://ssp.cibil.com/contact-us/validateSr/cd1f3" target="_blank">clicking here</a>. Please allow 2 days to respond
+                                                to your query.</div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+        <script src="./js/jquery.min.js"></script>
+        <script src="./js/bootstrap.min.js"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                $("ul.bot-tabs a").on('click', function (e) {
+                    e.preventDefault();
+                    $('#' + this.href.split('#')[1]).show();
+                    $(this).closest("li").siblings().addClass("disabled");
+                    $(this).closest("li").css({
+                        "opacity": "1"
+                    });
+                    var scrollTarget2 = $(this).offset().top - 100;
+                    // $('body, html').animate({
+                    //     scrollTop: scrollTarget2
+                    // }, 500);
+                    return false;
+                });
+
+                $(".resetBtn").hide();
+                $(".bot-tabs a").on('click', function (e) {
+                    $(this).parents(".bot-tabs").siblings("div").find(".resetBtn").show();
+                });
+
+                $(".resetBtn").on('click', function (e) {
+                    $(this).closest(".tab-pane").find(" * ").removeClass("active disabled in");
+                    $(this).closest(".tab-pane").find(".resetBtn").hide();
+                    $(this).hide();
+
+                    if ($(this).closest(".tab-pane").hasClass('qLevel_1')) {
+                        $(".second-lvl").hide();
+                        $(".third-lvl").hide();
+                        $(".fourth-lvl").hide();
+                    } else if ($(this).closest(".tab-pane").hasClass('second-lvl')) {
+                        $(".third-lvl").hide();
+                        $(".fourth-lvl").hide();
+                    } else {
+                        $(".fourth-lvl").hide();
+                    }
+                });
+            });
+        </script>
+    </body>
+
+</html>

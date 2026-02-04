@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Get Your Free CIBIL Score & Report</title>
+        <link href="./css/bootstrap.min.css" rel="stylesheet">
+        <style>
+            @font-face {
+                font-family: Intro Bold;
+                src: url("./font/Intro-Bold.eot");
+                src: local("☺"), url("./fonts/Intro-Bold.woff") format("woff"), url("./fonts/Intro-Bold.ttf") format("truetype"), url("./fonts/Intro-Bold.svg") format("svg");
+                font-weight: bold;
+                font-style: normal;
+            }
+
+            @font-face {
+                font-family: Intro Book;
+                src: url("./fonts/Intro-Book.eot");
+                src: local("☺"), url("./fonts/Intro-Book.woff") format("woff"), url("./fonts/Intro-Book.ttf") format("truetype"), url("./fonts/Intro-Book.svg") format("svg");
+                font-weight: normal;
+                font-style: normal;
+            }
+
+            @font-face {
+                font-family: "Intro-Light";
+                src: url("./fonts/Intro-Light.eot");
+                src: local("☺"), url("./fonts/Intro-Light.woff") format("woff"), url("./fonts/Intro-Light.ttf") format("truetype"), url("./fonts/Intro-Light.svg") format("svg");
+                font-weight: normal;
+                font-style: normal;
+            }
+
+            @font-face {
+                font-family: Intro Regular;
+                src: url("./fonts/Intro-Regular.eot");
+                src: local("☺"), url("./fonts/Intro-Regular.woff") format("woff"), url("./fonts/Intro-Regular.ttf") format("truetype"), url("./fonts/Intro-Regular.svg") format("svg");
+                font-weight: normal;
+                font-style: normal;
+            }
+
+            :root {
+                --white: #fff;
+                --sky-blue: #00a6ca;
+                --light: #f5f5f5;
+                --light-blue: #f3f0ff;
+                --grey: #eee;
+                --dark-grey: #666;
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Intro Book;
+            }
+
+            body {
+                background-color: #f5f5f5;
+                max-width: 1440px;
+                margin: auto;
+            }
+
+            .header {
+                background-color: #00324e;
+                color: white;
+
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .header-text {
+                width: 50%;
+                padding: 62px 0px 62px 120px;
+
+                @media screen and (max-width:992px) {
+                    padding: 56px 16px 0px;
+                }
+            }
+
+            .header-text h1 {
+                font-size: 44px;
+                margin-bottom: 32px;
+                font-weight: 700;
+
+                @media screen and (max-width:480px) {
+                    font-size: 24px;
+                }
+            }
+
+            .header-image {
+                width: 40%;
+                text-align: right;
+                padding-right: 120px;
+
+                @media screen and (max-width:480px) {
+                    padding-right: 16px;
+                }
+            }
+
+            .header-image img {
+
+                /* width: 80%; */
+                /* max-width: 240px; */
+                @media screen and (max-width:768px) {
+                    width: 225px;
+                }
+            }
+
+            .btn {
+                font-family: 'Intro Regular';
+                background-color: #FFD700;
+                color: #000;
+                padding: 12px 24px;
+                border: none;
+                border-radius: 25px;
+                font-weight: 400;
+                cursor: pointer;
+                font-size: 14px;
+                text-transform: uppercase;
+                /* margin-top: 10px; */
+                display: inline-block;
+                text-decoration: none;
+            }
+
+            .btn:hover {
+                background-color: #FFD700 !important;
+                color: #000 !important;
+            }
+
+            .login-link {
+                margin-top: 32px;
+                color: white;
+                display: block;
+
+                @media screen and (max-width:480px) {
+                    font-size: 14 px;
+                }
+            }
+
+            .login-link a {
+                color: white;
+                text-decoration: underline;
+                text-decoration-skip-ink: none;
+
+                font-weight: bold;
+                margin-left: 5px;
+            }
+
+            .login-link a:hover {
+                text-decoration: underline;
+            }
+
+            .disclaimer {
+                background-color: #FFF3C0;
+                text-align: center;
+                padding: 10px;
+                font-size: 16px;
+                color: #6F4116;
+                font-weight: 400;
+                font-family: 'Intro Regular';
+
+                @media screen and (max-width:480px) {
+                    font-size: 12px;
+                }
+            }
+
+            .benefits-section {
+                padding: 62px 0;
+                background-color: #fff;
+            }
+
+            .benefits-heading {
+                margin-bottom: 40px;
+            }
+
+            .benefits-heading h2 {
+                font-size: 32px;
+                font-weight: 700;
+                color: #333;
+                width: min(480px, 100%);
+                line-height: 52px;
+
+                @media screen and (max-width:480px) {
+                    font-size: 18px;
+                    line-height: 24px;
+                    text-align: center;
+                }
+            }
+
+            .benefits-list {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .benefit-item {
+                display: flex;
+                align-items: flex-start;
+                gap: 20px;
+                padding: 15px 0;
+                width: min(566px, 100%);
+
+            }
+
+            .benefit-icon {
+                width: 40px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 50%;
+            }
+
+            .icon-score {
+                background-color: #e6f0ff;
+            }
+
+            .icon-payment {
+                background-color: #fff3e0;
+            }
+
+            .icon-personal {
+                background-color: #e0f2e9;
+            }
+
+            .icon-enquiries {
+                background-color: #e0f2f7;
+            }
+
+            .icon-accounts {
+                background-color: #ffe0e0;
+            }
+
+            .benefit-content h3 {
+                font-family: 'Intro Regular';
+                font-size: 14px;
+                font-weight: 400;
+                margin-bottom: 5px;
+            }
+
+            .benefit-content p {
+                font-size: 14px;
+                color: #555;
+                line-height: 1.5;
+            }
+
+            .highlighted {
+                font-family: 'Intro Bold';
+                font-weight: bold;
+            }
+
+            .center-btn {
+                text-align: center;
+                margin-top: 30px;
+            }
+
+            .footer-note {
+                margin-top: 20px;
+                font-size: 12px;
+                color: #666;
+            }
+
+
+            body .faq {
+                background-color: #F7F9FA;
+                padding: 80px 120px;
+
+                @media screen and (max-width:992px) {
+                    padding: 56px 16px;
+                }
+            }
+
+            body .faq .faq-header {
+                margin-bottom: 32px;
+                font-weight: 700;
+                font-size: 32px;
+                text-align: center;
+                font-family: 'Intro Bold';
+
+                @media screen and (max-width:480px) {
+                    font-size: 18px;
+                    text-align: left;
+                }
+            }
+
+            /* body .faq .faq-body {
+            padding: 32px;
+            @media screen and (max-width:480px) {
+                padding: 0px;
+            }
+            /* border-radius: 12px;
+            border: 1px solid #bfbfbf;
+            background-color: #ffffff;
+        }  */
+
+            body .faq .faq-body h2 {
+                font-family: Intro Bold;
+                font-size: 20px;
+                font-weight: 700;
+                line-height: 20px;
+                text-align: left;
+                color: #858585;
+                text-transform: uppercase;
+            }
+
+            body .faq .faq-body .tabs {
+                width: 100%;
+                /* background: var(--white); */
+                /* border-radius: 10px; */
+                padding: 0 32px;
+
+                @media screen and (max-width:480px) {
+                    padding: 0px;
+                }
+            }
+
+            body .faq .faq-body .wrapper {
+                display: flex;
+            }
+
+            body .faq .faq-body .indicator {
+                min-width: 350px;
+                max-width: 100%;
+                overflow: auto;
+                padding: 0;
+                border-left: 1px solid var(--grey);
+            }
+
+            body .faq .faq-body .indicator li {
+                position: relative;
+                display: flex;
+                align-items: center;
+                grid-gap: 0.5rem;
+                padding: 0.8rem 1rem;
+                padding-right: 6rem;
+                cursor: pointer;
+                font-size: 18px;
+                color: #595959;
+                border-left: 4px solid transparent;
+                font-family: Intro Bold;
+                width: 300px;
+            }
+
+            body .faq .faq-body .indicator li:hover {
+                background: var(--light-blue);
+            }
+
+            body .faq .faq-body .indicator li.active {
+                border-left-color: var(--sky-blue);
+                color: var(--sky-blue);
+                background: var(--light-blue);
+            }
+
+            body .faq .faq-body .indicator li.active::after {
+                content: url(../image/right_arrow.svg);
+                position: absolute;
+                right: 0;
+                top: 50%;
+                transform: translate(-50%, -50%);
+            }
+
+            body .faq .faq-body .content {
+                padding: 12px;
+                /* border: 1px solid #e1e1e1; */
+                /* border-radius: 8px; */
+                width: 100%;
+                /* max-height: 500px;
+                min-height: 500px; */
+                overflow: auto;
+
+                @media screen and (max-width:480px) {
+                    padding: 0px;
+                }
+            }
+
+            body .faq .faq-body .content li {
+                display: none;
+            }
+
+            .accordion,
+            .accordion-item {
+                background-color: transparent !important;
+            }
+
+            body .faq .faq-body .content li .accordion .accordion-item {
+                border-bottom: 1px solid #e1e1e1;
+                border-top: none !important;
+                border-left: none !important;
+                border-right: none !important;
+            }
+
+            body .faq .faq-body .content li .accordion .accordion-button {
+                position: relative !important;
+                padding: 1rem 2rem !important;
+                box-shadow: none !important;
+                background-color: transparent !important;
+                color: #181818 !important;
+            }
+
+            body .faq .faq-body .content li .accordion .accordion-button::after {
+                position: absolute;
+                content: url(./images/plus_circle.svg);
+                background-image: none !important;
+                left: 10px;
+                top: 50%;
+                transform: translate(-50%, -50%);
+            }
+
+            body .faq .faq-body .content li .accordion .accordion-button[aria-expanded=true]::after {
+                content: url(./images/minus_circle.svg);
+                background-image: none !important;
+            }
+
+            body .faq .faq-body .content li .accordion .accordion-body {
+                padding: 0.5rem 0 !important;
+                color: #595959;
+            }
+
+            body .faq .faq-body .content li.active {
+                display: block;
+            }
+
+            body .faq .faq-body .content li h1 {
+                font-size: 1.5rem;
+                font-weight: 600;
+                color: var(--black);
+                margin-bottom: 0.75rem;
+            }
+
+            body .faq .faq-body .content li p {
+                margin-bottom: 0.5rem;
+                color: var(--dark-grey);
+                font-size: 0.875rem;
+            }
+
+            @media screen and (max-width: 576px) {
+                body .faq .faq-body .wrapper {
+                    flex-direction: column;
+                }
+
+                body .faq .faq-body .indicator {
+                    border-right: none;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .header {
+                    flex-direction: column;
+                    text-align: center;
+                    /* padding: 30px 5%; */
+                }
+
+                .header-text,
+                .header-image {
+                    width: 100%;
+                }
+
+                .header-image {
+                    margin-top: 30px;
+                    /* text-align: center; */
+                }
+
+                .benefits-list {
+                    grid-template-columns: 1fr;
+                }
+
+                .benefit-item {
+                    padding: 10px 0;
+                }
+            }
+
+            .banner-container {
+                /* width: 100%; */
+                /* max-width: 1440px; */
+                /* margin: 0 auto; */
+                position: relative;
+                overflow: hidden;
+
+            }
+
+
+
+            .video-banner {
+                background-color: #fff9c4;
+                padding: 44px 120px 48px;
+                position: relative;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                overflow: hidden;
+                background-image: url(./images/banner.svg);
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+
+            .banner-content {
+                width: 750px;
+                z-index: 2;
+            }
+
+            .banner-heading {
+                font-size: 28px;
+                font-weight: 400;
+                color: #262626;
+                line-height: 44px;
+                margin-bottom: 24px;
+            }
+
+            .watch-btn {
+                background-color: #FFD700;
+                color: #000;
+                border: none;
+                border-radius: 25px;
+                cursor: pointer;
+                font-size: 12px;
+                text-transform: uppercase;
+                display: inline-block;
+                font-family: 'Intro Regular';
+                padding: 12px 24px;
+                font-size: 14px;
+            }
+
+            .banner-image {
+                width: 40%;
+                text-align: right;
+                position: relative;
+                z-index: 1;
+            }
+
+            .banner-image img {
+                max-width: 100%;
+                height: auto;
+            }
+
+            .circular-accent {
+                position: absolute;
+                width: 120px;
+                height: 120px;
+                background-color: rgba(255, 217, 0, 0.2);
+                border-radius: 50%;
+                z-index: 0;
+            }
+
+            .accent-1 {
+                top: 20px;
+                left: 20px;
+            }
+
+            .terms-section {
+                padding: 40px 120px;
+                background-color: white;
+                border-top: 1px solid #e0e0e0;
+
+                @media screen and (max-width:480px) {
+                    padding: 40px 16px;
+                }
+            }
+
+            .terms-heading {
+                text-align: center;
+                font-size: 32px;
+                font-weight: 700;
+                margin-bottom: 20px;
+                color: #333;
+            }
+
+            .terms-list {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .term-item {
+                flex: 1;
+                min-width: 200px;
+                font-size: 16px;
+                color: #595959;
+                /* color: #555; */
+                line-height: 24px;
+                position: relative;
+                font-weight: 600;
+                padding-left: 40px;
+            }
+
+            .term-item+.term-item {
+                padding-left: 40px;
+                margin-left: 24px;
+                border-left: 1px solid #e9e9e9;
+            }
+
+            .term-item::before {
+                content: "•";
+                color: #00A6CA;
+                font-size: 24px;
+                position: absolute;
+                left: 16px;
+                top: 0;
+            }
+
+            /* Yellow waves pattern */
+            .wave-pattern {
+                position: absolute;
+                right: 0;
+                top: 0;
+                bottom: 0;
+                width: 30%;
+                z-index: 0;
+                opacity: 0.6;
+                overflow: hidden;
+            }
+
+            .wave {
+                position: absolute;
+                background-color: rgba(255, 217, 0, 0.1);
+                border-radius: 50%;
+            }
+
+            .wave-1 {
+                width: 300px;
+                height: 300px;
+                right: -100px;
+                top: -150px;
+            }
+
+            .wave-2 {
+                width: 250px;
+                height: 250px;
+                right: -50px;
+                top: 0;
+            }
+
+            .wave-3 {
+                width: 200px;
+                height: 200px;
+                right: 50px;
+                bottom: -50px;
+            }
+
+            /* Responsive styles */
+            @media (max-width: 992px) {
+                .banner-heading {
+                    font-size: 16px;
+                }
+
+                .term-item {
+                    flex: 0 0 calc(50% - 20px);
+                }
+            }
+
+            @media (max-width: 768px) {
+                .video-banner {
+                    flex-direction: column;
+                    text-align: center;
+                    padding: 30px 20px;
+                }
+
+                .banner-content,
+                .banner-image {
+                    width: 100%;
+                }
+
+                .banner-image {
+                    margin-top: 30px;
+                    text-align: center;
+                }
+
+                .banner-heading {
+                    font-size: 16px;
+                }
+
+                .accent-1 {
+                    display: none;
+                }
+
+                .terms-list {
+                    flex-direction: column;
+                }
+
+                .term-item {
+                    padding-left: 20px;
+                }
+
+                .term-item+.term-item {
+                    padding-left: 20px;
+                    margin-left: 0;
+                    border-left: 0;
+                }
+
+                .term-item::before {
+                    left: 0;
+                }
+
+                .term-item {
+                    flex: 0 0 100%;
+                }
+
+                .wave-pattern {
+                    display: none;
+                }
+            }
+
+            @media (max-width: 480px) {
+                .video-banner {
+                    padding: 33px 16px;
+                }
+
+                .banner-heading {
+                    font-size: 20px;
+                    line-height: 28px;
+                }
+
+                .terms-heading {
+                    font-size: 18px;
+                }
+
+                .term-item {
+                    font-size: 14px;
+                }
+            }
+
+            .cibil_score_btn {
+                @media screen and (max-width:480px) {
+                    font-size: 14px;
+                    text-align: center;
+                }
+            }
+
+            .faq_container {
+                @media screen and (max-width:480px) {
+                    padding: 0px !important;
+                }
+            }
+
+            .desktop-only {
+                display: block;
+
+                @media (max-width: 768px) {
+                    /* Hide desktop-only elements */
+
+                    display: none;
+
+                }
+            }
+
+            .mobile-only {
+                display: none;
+
+                @media (max-width: 768px) {
+                    /* Hide desktop-only elements */
+
+                    display: block;
+
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="header">
+            <div class="header-text">
+                <h1>Get your Free CIBIL Score & Report instantly.</h1>
+                <a href="#" class="btn destop_btn">GET YOUR FREE CIBIL SCORE</a>
+                <div class="login-link">
+                    Already have a CIBIL account? <a href="#">Log In</a>
+                </div>
+                <p style="font-size: 16px; margin-top: 4px;">Don't worry checking your own credit score won't lower it.</p>
+            </div>
+            <div class="header-image" style="align-self: flex-end;">
+                <img src="./images/Summary.svg" alt="CIBIL Score Report">
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            FREE CIBIL Score & Report is available only once a calendar year.
+        </div>
+
+        <div class="benefits-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="benefits-heading">
+                            <h2>Here's What You Get In Your Free CIBIL Score & Report</h2>
+                            <div class="cibil_score_btn destop_btn desktop-only" style="margin-top: 32px; ">
+                                <a href="https://myscore.cibil.com/CreditView/enrollShort_new.page?enterprise=CIBIL&offer=FACRA" class="btn">GET YOUR FREE CIBIL SCORE</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="benefits-list">
+                            <div class="benefit-item">
+                                <div class="benefit-icon icon-score">
+                                    <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3366CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg> -->
+                                    <img src="./images/cibil_score.svg" alt="">
+                                </div>
+                                <div class="benefit-content">
+                                    <h3>Your latest <span class="highlighted">CIBIL Score</span>, a 3-digit numeric summary of your credit history (between 300 to 900).</h3>
+                                </div>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon icon-payment">
+                                    <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF9900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg> -->
+                                    <img src="./images/cibil_payment.svg" alt="">
+                                </div>
+                                <div class="benefit-content">
+                                    <h3>A summary of your <span class="highlighted">credit payment history</span>, gathered from information provided by lenders.</h3>
+                                </div>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon icon-personal">
+                                    <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#33CC99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg> -->
+                                    <img src="./images/personal_info.svg" alt="">
+                                </div>
+                                <div class="benefit-content">
+                                    <h3><span class="highlighted">Personal information</span> such as your name, date of birth and gender linked to your loan and credit cards.</h3>
+                                </div>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon icon-enquiries">
+                                    <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3399CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg> -->
+                                    <img src="./images/all_enquiry.svg" alt="">
+                                </div>
+                                <div class="benefit-content">
+                                    <h3>A list of <span class="highlighted">all enquiries</span> made by the lender for your loan and credit card applications.</h3>
+                                </div>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon icon-accounts">
+                                    <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF6666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg> -->
+                                    <img src="./images/loan_credit.svg" alt="">
+                                </div>
+                                <div class="benefit-content">
+                                    <h3>Details of all your active and inactive <span class="highlighted">loan and credit card accounts</span> for last 36 months.</h3>
+                                </div>
+                            </div>
+                            <div class="cibil_score_btn mobile-only" style="margin-top: 32px; ">
+                                <a href="#" class="btn">GET YOUR FREE CIBIL SCORE</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="banner-container ">
+
+
+            <div class="video-banner">
+                <!-- <div class="circular-accent accent-1"></div> -->
+
+                <div class="banner-content">
+                    <h2 class="banner-heading">Dive into our videos on CIBIL Score & understand scoring and take control of your financial future!</h2>
+                    <button class="watch-btn desktop-only">WATCH NOW</button>
+                </div>
+
+                <div class="banner-image" style="margin-bottom: 24px;">
+                    <img src="./images/Watch_and_learn.svg" alt="CIBIL Score Video">
+                </div>
+                <button class="watch-btn mobile-only" style="width: 100%;">WATCH NOW</button>
+
+                <!-- <div class="wave-pattern">
+                <div class="wave wave-1"></div>
+                <div class="wave wave-2"></div>
+                <div class="wave wave-3"></div>
+            </div> -->
+            </div>
+
+            <div class="terms-section">
+                <h3 class="terms-heading">Terms & Conditions</h3>
+
+                <div class="terms-list">
+                    <div class="term-item">
+                        CIBIL Score & Report is generated based on credit history and is not available for individuals without prior credit.
+                    </div>
+
+                    <div class="term-item">
+                        If an individual has already availed a free CIBIL Score & report previously from TransUnion CIBIL within an application or after January 1, 2020, they will be eligible for their next free report on January 1, 2026.
+                    </div>
+
+                    <div class="term-item">
+                        Individuals are entitled to a free CIBIL Score & Report once per calendar year.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+
+</html>

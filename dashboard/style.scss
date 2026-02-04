@@ -1,0 +1,99 @@
+.sakshamBanner {
+  padding: 32px 0 40px;
+
+  &-container {
+    background-color: #FFF9D9;
+    border-radius: 16px;
+    padding: 24px 40px;
+    position: relative;
+    z-index: 1;
+
+    @media(max-width: 575px) {
+      padding: 24px;
+    }
+
+    &:before {
+      content: '';
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      top: 0;
+      left: 0;
+      background-image: url(/banner-top-bg.svg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      z-index: -1;
+    }
+  }
+
+  &-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    z-index: -1;
+
+    @media(max-width: 768px) {
+      display: none;
+    }
+
+    img {
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-row {
+    display: flex;
+  }
+
+  &-left {
+    max-width: 650px;
+
+    @media(max-width: 575px) {
+      max-width: inherit;
+    }
+
+    .btn {
+      @media(max-width: 575px) {
+        width: 100%;
+      }
+    }
+  }
+
+  &-tag {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #262626;
+    margin-bottom: 8px;
+
+    @media(max-width: 575px) {
+      font-size: 12px;
+      flex-wrap: wrap;
+    }
+
+    span {
+      background-color: #00A6CA;
+      color: #fff;
+      border-radius: 50px;
+      font-family: intro-bold;
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 8px;
+    }
+  }
+
+  &-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #262626;
+    margin-bottom: 24px;
+  }
+}

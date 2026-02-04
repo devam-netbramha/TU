@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <title>CIBIL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/bootstrap.css" />
+
+    <style>
+      @font-face {
+        font-family: "Intro";
+        src: url("../fonts/2CA963-0-0.woff") format("woff");
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Intro";
+        src: url("../fonts/2CA963-6-0.woff") format("woff");
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Intro";
+        src: url("../fonts/2CA963-3-0.woff") format("woff");
+        font-weight: 300;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Intro";
+        src: url("../fonts/2CA963-9-0.woff") format("woff");
+        font-weight: 600;
+        font-style: normal;
+      }
+
+      html,
+      body {
+        padding: 0;
+        margin: 0;
+        font-family: "Intro";
+        font-size: 16px;
+        font-weight: 400;
+      }
+
+      body {
+        overflow-x: hidden;
+      }
+
+      .section-title {
+        font-size: 46px;
+        font-weight: 500;
+        color: #262626;
+        margin-bottom: 0;
+      }
+
+      @media (max-width: 768px) {
+        .section-title {
+          font-size: 24px;
+          line-height: 32px;
+          font-weight: 700;
+        }
+      }
+
+      .section-title+.section-description {
+        margin-top: 8px;
+      }
+
+      .section-description {
+        font-size: 20px;
+        line-height: 30px;
+        font-weight: 400;
+        color: #595959;
+      }
+
+      @media (max-width: 768px) {
+        .section-description {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+
+      .yellow-btn {
+        display: inline-block;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 600;
+        text-align: center;
+        text-transform: uppercase;
+        text-decoration: none;
+        background-color: #FCD800;
+        color: #000;
+        padding: 12px 24px;
+        border-radius: 50px;
+      }
+
+      .yellow-btn:hover {
+        text-decoration: none;
+        color: #000;
+      }
+
+      .banner {
+        position: relative;
+      }
+
+      .banner-left {
+        padding: 80px 0;
+      }
+
+      @media (max-width: 575px) {
+        .banner-left {
+          text-align: center;
+        }
+      }
+
+      .banner-info {
+        text-align: center;
+        color: #fff;
+        background-color: #004364;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        padding: 8px;
+      }
+
+      @media (max-width: 575px) {
+        .banner-info {
+          font-size: 14px;
+        }
+      }
+
+      .banner-title {
+        font-size: 28px;
+        line-height: 36px;
+        font-weight: 600;
+        color: #000;
+        margin-bottom: 16px;
+      }
+
+      @media (max-width: 575px) {
+        .banner-title {
+          font-size: 24px;
+          line-height: 32px;
+          font-weight: 700;
+          text-align: center;
+          margin-bottom: 12px;
+        }
+      }
+
+      .banner-desc {
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 400;
+        color: #595959;
+        margin-bottom: 32px;
+      }
+
+      @media (max-width: 575px) {
+        .banner-desc {
+          font-size: 16px;
+          line-height: 24px;
+          text-align: center;
+        }
+      }
+
+      .banner-image {
+        position: absolute;
+        right: 0;
+        top: 0;
+        bottom: 0;
+      }
+
+      @media (min-width: 1024px) {
+        .banner-image {
+          text-align: right;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .banner-image {
+          position: inherit;
+        }
+      }
+
+      .banner-image img {
+        width: 100%;
+      }
+
+      @media (min-width: 1024px) {
+        .banner-image img {
+          max-width: 85%;
+        }
+      }
+
+      .banner .cta {
+        display: flex;
+        align-items: center;
+      }
+
+      @media (max-width: 768px) {
+        .banner .cta {
+          flex-direction: column;
+          align-items: flex-start;
+          justify-content: center;
+        }
+      }
+
+      @media (max-width: 575px) {
+        .banner .cta {
+          align-items: center;
+        }
+      }
+
+      .banner .cta .right {
+        padding-left: 32px;
+        display: flex;
+        align-items: center;
+      }
+
+      @media (max-width: 768px) {
+        .banner .cta .right {
+          padding-left: 0;
+          padding-top: 32px;
+        }
+      }
+
+      .banner .cta .right a:not(:last-child) {
+        margin-right: 16px;
+      }
+
+      .banner .cta .right a img {
+        height: 30px;
+      }
+
+      .banner .with-bg {
+        background-color: #F7F9FA;
+      }
+
+      .banner .login-text {
+        margin-top: 32px;
+      }
+
+      .banner .login-text p {
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 400;
+        color: #595959;
+        margin-bottom: 0;
+      }
+
+      @media (max-width: 768px) {
+        .banner .login-text p {
+          font-size: 16px;
+          line-height: 22px;
+        }
+      }
+
+      .banner .login-text p:not(:last-child) {
+        margin-bottom: 8px;
+      }
+
+      @media (max-width: 768px) {
+        .banner .login-text p:not(:last-child) {
+          margin-bottom: 5px;
+        }
+      }
+
+      .banner .login-text p a {
+        font-weight: 600;
+        color: #004364;
+        text-decoration: underline;
+      }
+
+      .carousel-indicators {
+        position: inherit;
+      }
+
+      .carousel-indicators li {
+        background-color: #004364;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <section class="banner">
+      <div id="bannerCarousel" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="container">
+              <div class="col-lg-6 banner-left">
+                <h1 class="banner-title">Banks Check Your CIBIL Score Before Approving Your Loan</h1>
+                <a href="#" class="yellow-btn">Get Free Cibil Score & Report</a>
+                <div class="login-text">
+                  <p>Already have a CIBIL account? <a href="#">Log In</a></p>
+                  <p>Don’t worry checking your own credit score won’t lower it.</p>
+                </div>
+              </div>
+            </div>
+            <div class="banner-image">
+              <img srcSet="./images/banner-1-web.png 1920w,
+              ./images/banner-1-mob.png 769w,
+              ./images/banner-1-mob.png 575w" src="./images/banner-1-web.png" alt="Check Cibil" />
+            </div>
+          </div>
+          <div class="carousel-item with-bg">
+            <div class="container">
+              <div class="col-lg-6 banner-left">
+                <h1 class="banner-title">Access your Free CIBIL Score & Report on the go with CIBIL Mobile App</h1>
+                <p class="banner-desc">Secure & Quick Login.</p>
+                <div class="cta">
+                  <a href="#" class="yellow-btn">Download CIBIL App</a>
+                  <div class="right">
+                    <a href="#">
+                      <img class="img-fluid" src="./images/google-play.png" alt="google play store">
+                      <span class="sr-only">Play Store</span>
+                    </a>
+                    <a href="#">
+                      <img class="img-fluid" src="./images/app-store.png" alt="app store">
+                      <span class="sr-only">App Store</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="login-text">
+                  <p>Already have a CIBIL account? <a href="#">Log In</a></p>
+                  <p>Don’t worry checking your own credit score won’t lower it.</p>
+                </div>
+              </div>
+            </div>
+            <div class="banner-image">
+              <img srcSet="./images/banner-2-web.png 1920w,
+              ./images/banner-2-mob.png 768w" src="./images/banner-2-web.png" alt="Cibil App" />
+            </div>
+          </div>
+          <!-- <div class="carousel-item">
+            <div class="container">
+              <div class="col-lg-6 banner-left">
+                <h1 class="banner-title">Get Your FREE CIBIL SCORE & REPORT on the go</h1>
+                <a href="#" class="yellow-btn">Get FREE CIBIL SCORE & REPORT</a>
+                <div class="login-text">
+                  <p>Already have a CIBIL account? <a href="#">Log In</a></p>
+                  <p>Free CIBIL score and report is available once a calendar year.</p>
+                </div>
+              </div>
+            </div>
+            <div class="banner-image">
+              <img srcSet="./images/banner-3-web.png 1920w,
+              ./images/banner-3-mob.png 768w" src="./images/banner-3-web.png" alt="Cibil App" />
+            </div>
+          </div> -->
+        </div>
+        <p class="banner-info">You can also avail your CIBIL report without CIBIL score at Rs.118. Enroll Now!</p>
+        <ol class="carousel-indicators">
+          <li data-target="#bannerCarousel" data-slide-to="0" class="active"></li>
+          <li data-target="#bannerCarousel" data-slide-to="1"></li>
+        </ol>
+      </div>
+    </section>
+
+    <script src="./js/jquery.min.js"></script>
+    <script src="./js/carousel.js"></script>
+  </body>
+
+</html>
